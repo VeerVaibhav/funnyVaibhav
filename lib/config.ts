@@ -1,5 +1,5 @@
 export const defaults = {
- name:'Vaibhav', handle:'@vaibhav', bio:'A little curious. A little creative.\nWelcome to my corner of the internet.', tagline:'Somewhere between dreams & everyday life.', avatar:'', accent:'#b8a3e8', theme:'dusk', petals:true, intensity:55, status:'Taking it one day at a time', footer:'Stay a little. Find something you love.',
+ name:'Vaibhav Raj Singh', handle:'', bio:'A little curious. A little creative.\nWelcome to my corner of the internet.', tagline:'Somewhere between dreams & everyday life.', avatar:'https://www.vaibhav.ooguy.com/ghibli/ProfilePic.webp', accent:'#b8a3e8', theme:'dusk', petals:true, intensity:55, status:'Taking it one day at a time', footer:'Stay a little. Find something you love.',
  links:[
  {id:'linkedin',title:'LinkedIn',subtitle:'Let’s connect and build something meaningful',url:'https://www.linkedin.com/in/vaibhav-raj-singh-programmer/',icon:'linkedin',featured:true,visible:true},
  {id:'portfolio',title:'My portfolio',subtitle:'Projects, ideas, and the things I create',url:'https://www.vaibhav.ooguy.com/',icon:'globe',featured:false,visible:true},
@@ -10,7 +10,7 @@ export const defaults = {
 export type Config = typeof defaults;
 // Apply the requested links once to profiles saved before this revision.
 // Later admin saves retain their own links, including an intentionally empty list.
-export function currentConfig(stored: (Config & {linksRevision?:number}) | null): Config {
+export function currentConfig(stored: (Config & {linksRevision?:number;profileRevision?:number}) | null): Config {
  if (!stored) return defaults;
- return {...stored, links: stored.linksRevision === 2 ? stored.links : defaults.links};
+ return {...stored, ...(stored.profileRevision === 3 ? {} : {name:defaults.name,handle:defaults.handle,avatar:defaults.avatar}), links: stored.linksRevision === 2 ? stored.links : defaults.links};
 }

@@ -18,3 +18,5 @@
 .public-page .side-poem{display:none}
 .wordmark .wordmark-dot{margin-left:-7px}
 @media(max-width:540px){.public-page>.profile{margin:12px auto 30px;max-width:calc(100% - 24px);padding:28px 16px 24px}.wordmark{font-size:24px}.public-page .profile h1{font-size:33px}}
+.profile-intro h1{overflow-wrap:anywhere}.profile-intro h1+.bio{margin-top:18px}
+@media(max-width:540px){.public-page .profile h1{font-size:30px}.wordmark{font-size:20px;letter-spacing:-.7px}}
