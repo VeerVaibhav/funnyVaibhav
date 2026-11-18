@@ -1,7 +1,8 @@
-import {db,hash,authorized,sameOrigin} from '@/lib/server';
+import {db,hash,authorized,sameOrigin,missingVercelDatabase} from '@/lib/server';
 const passwordHash='ef0f9e8eb5edaf60405b317b83e0a6d57be79ddc39dec969ac355da25cbd85ca';
 export async function GET(req:Request){return Response.json({authenticated:await authorized(req)},{headers:{'Cache-Control':'no-store'}})}
 export async function POST(req:Request){
+ if(missingVercelDatabase())return Response.json({error:'Admin storage is not connected. Add the Cloudflare D1 environment variables in Vercel and redeploy.'},{status:503});
  if(!sameOrigin(req))return new Response(null,{status:403});
  const ip=await hash(req.headers.get('cf-connecting-ip')||'local');const now=Date.now();
  const attempt=await db().prepare('SELECT count,until FROM attempts WHERE ip=?').bind(ip).first<{count:number,until:number}>();
