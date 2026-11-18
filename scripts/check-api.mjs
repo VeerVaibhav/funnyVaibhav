@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 const request=async (...args)=>{await new Promise(r=>setTimeout(r,350));const response=await fetch(...args);if(response.status===503)console.log(await response.clone().text());return response};
-const base='http://127.0.0.1:5173';
+const base=process.env.TEST_BASE_URL||'http://127.0.0.1:5173';
 const original=await (await request(base+'/api/settings')).json();
 assert.equal(original.theme,'dusk');
 let r=await request(base+'/api/settings',{method:'PUT',headers:{Origin:base,'Content-Type':'application/json'},body:JSON.stringify(original)});assert.equal(r.status,401);await r.text();
@@ -13,6 +13,7 @@ r=await request(base+'/api/settings',{method:'PUT',headers,body:JSON.stringify({
 r=await request(base+'/api/settings',{method:'PUT',headers,body:JSON.stringify(original)});assert.equal(r.status,200);await r.text();
 await request(base+'/api/auth',{method:'DELETE',headers});assert.equal((await(await request(base+'/api/auth',{headers})).json()).authenticated,false);
 console.log('PASS: public read, unauthorized writes, wrong password, valid login, safe URLs, origin checks, persistence, restore, logout.');
+
 
 
 
