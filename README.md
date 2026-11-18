@@ -1,4 +1,4 @@
-# Yoru — Vaibhav’s link space
+# Vaibhav’s link space
 
 Anime-inspired link page built with React, Vinext, Cloudflare D1, and authentic Sakuga VFX web components.
 
@@ -9,9 +9,9 @@ Anime-inspired link page built with React, Vinext, Cloudflare D1, and authentic 
 - Apply the SQL migration with `node --import ./scripts/sites-env.mjs ./node_modules/wrangler/bin/wrangler.js d1 execute DB --local --config dist/server/wrangler.json --persist-to .wrangler/state --file drizzle/0000_slow_vengeance.sql`
 - `npm start -- --port 5173` (production preview), or `npm run dev` for editing.
 
-Visit `/editadmin` and enter the password supplied when this project was created. Authentication runs on the server; sessions use opaque tokens in HttpOnly cookies and expire after 24 hours. Failed sign-ins are rate limited. Data is saved in D1 and shared across visitors. Local and hosted databases are separate.
+Visit `/admin` and enter the password supplied when this project was created. Authentication runs on the server; sessions use opaque tokens in HttpOnly cookies and expire after 24 hours. Failed sign-ins are rate limited. Data is saved in D1 and shared across visitors. Local and hosted databases are separate.
 
-The editor supports profile text, avatar URL, link titles/descriptions/destinations/icons, ordering, visibility, featured links, theme, accent color, and petal density. Save changes to publish edits to the database. Starter destinations are examples; replace them with your actual links.
+The editor supports profile text, avatar URL, link titles/descriptions/destinations/icons, ordering, visibility, featured links, theme, accent color, and petal density. Save changes to publish edits to the database. LinkedIn is highlighted alongside the portfolio, GitHub, Instagram, and Kryfo links.
 
 ## Checks
 

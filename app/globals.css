@@ -7,3 +7,14 @@
 @media(max-width:850px){.side-poem{display:none}.ambient-bar{position:relative;left:auto;bottom:auto;width:max-content;margin:25px auto 0}.scene-caption{display:none}.admin-layout{display:block;max-width:620px}.preview-column{display:none}.preview-column.show-preview{display:block;position:fixed;inset:0;background:#25253ef5;padding:25px;overflow:auto;z-index:20}.show-preview .phone-preview{max-width:350px;margin:auto}.mobile-preview{display:inline-flex}.preview-label{justify-content:space-between}.slow-note{display:none}}
 @media(max-width:540px){.topbar{height:77px;padding:0 24px}.wordmark{font-size:25px}.round-button{width:33px;height:33px}.profile{margin-top:13px;max-width:calc(100% - 44px)}.profile-intro .eyebrow{font-size:7px;letter-spacing:1.9px;margin-bottom:24px}.profile h1{font-size:35px}.avatar{width:82px;height:82px}.bio{font-size:11px}.link-heading{margin-top:28px}.link-card{padding:16px;min-height:77px;gap:13px}.link-card.featured{min-height:92px}.link-copy strong{font-size:12px}.link-copy small{font-size:9px}.landscape{width:160%;left:-30%}.scene-shade{background:linear-gradient(#20213922,#20213977 50%,#172438cc)}.login-panel{margin-top:50px;padding:30px 25px}.admin-layout{padding:0 12px;margin-top:12px}.editor{padding:22px 16px}.editor-header h1{font-size:33px}.edit-link{padding:14px}.link-options{gap:12px}.theme-choices{flex-wrap:wrap}.theme-choices button{min-width:90px}.save-bar{padding:10px}.field sakuga-slider{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.petals{display:none}}
+/* The public profile shares the editor’s panel, typography, and control surfaces. */
+.public-page>.profile{width:590px;max-width:calc(100% - 40px);margin:30px auto 60px;padding:35px 30px 30px;background:#29283ee6;border:1px solid #dec9ef26;border-radius:22px;backdrop-filter:blur(20px)}
+.public-page .profile h1{font-weight:400;font-size:37px}
+.public-page .link-heading{padding-bottom:13px;border-bottom:1px solid #d0b9ed25}
+.public-page .link-card{background:#ffffff04;border:1px solid #dfc7fc1c;border-radius:13px;box-shadow:none;backdrop-filter:none}
+.public-page .link-card:hover{background:#ffffff0c;border-color:var(--accent)}
+.public-page .link-card.featured{background:color-mix(in srgb,var(--accent) 13%,#29283e);border-color:var(--accent)}
+.public-page .link-icon{background:#252337;border:1px solid #bca4d533;border-radius:8px}
+.public-page .side-poem{display:none}
+.wordmark .wordmark-dot{margin-left:-7px}
+@media(max-width:540px){.public-page>.profile{margin:12px auto 30px;max-width:calc(100% - 24px);padding:28px 16px 24px}.wordmark{font-size:24px}.public-page .profile h1{font-size:33px}}
