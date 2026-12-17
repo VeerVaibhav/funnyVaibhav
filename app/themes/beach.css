@@ -1,0 +1,478 @@
+.theme-swatch.beach {
+  background: linear-gradient(135deg, #218ce2 0%, #4ad0cf 54%, #f4dcad 100%);
+}
+
+.world.theme-beach .landscape {
+  filter: none;
+}
+
+.world.theme-beach .scene-shade {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 253, 246, 0.04) 0%,
+    rgba(255, 250, 238, 0.02) 60%,
+    rgba(246, 224, 184, 0.08) 100%
+  );
+}
+
+.world.theme-beach .grain {
+  opacity: 0.02;
+}
+
+.world.theme-beach.public-page {
+  color: #3f4f59;
+  background: #87d2f4;
+  --sk-ink: #155c78;
+  --sk-card: #faf6ed;
+  --sk-pri: #155c78;
+  --sk-acc: #e58367;
+  --sk-line: #ddd1ba;
+  --sk-muted: #5a6d77;
+}
+
+.world.theme-beach.public-page button:focus-visible,
+.world.theme-beach.public-page a:focus-visible {
+  outline: 2px solid #155c78;
+  outline-offset: 4px;
+}
+
+/* Public Topbar */
+.world.theme-beach.public-page .topbar {
+  color: #155c78;
+}
+
+.world.theme-beach.public-page .wordmark {
+  color: #155c78;
+  background: rgba(250, 246, 237, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  border-radius: 999px;
+  padding: 6px 15px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 20px rgba(21, 92, 120, 0.12);
+}
+
+.world.theme-beach.public-page .wordmark .wordmark-dot {
+  color: #e27f63;
+}
+
+.world.theme-beach.public-page .slow-note {
+  color: #1d5166;
+  background: rgba(250, 246, 237, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.84);
+  border-radius: 999px;
+  padding: 7px 13px;
+  margin-right: 4px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 16px rgba(21, 92, 120, 0.1);
+}
+
+.world.theme-beach.public-page .slow-note > span {
+  background: #23989e;
+}
+
+.world.theme-beach.public-page .round-button {
+  color: #155c78;
+  background: rgba(250, 246, 237, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 16px rgba(21, 92, 120, 0.12);
+}
+
+.world.theme-beach.public-page .round-button:hover {
+  background: rgba(255, 253, 248, 0.96);
+  border-color: #b7dfec;
+  transform: translateY(-1px);
+}
+
+/* Profile Card & Soft Palm-Frond Shadow Corner Motif */
+.world.theme-beach.public-page > .profile,
+.world.theme-beach .phone-preview .profile {
+  position: relative;
+  overflow: hidden;
+  color: #3f4f59;
+  background: #faf6edf5;
+  border: 1px solid rgba(226, 212, 184, 0.86);
+  border-radius: 22px;
+  box-shadow:
+    0 24px 60px rgba(20, 74, 98, 0.16),
+    0 4px 18px rgba(154, 120, 72, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.world.theme-beach.public-page > .profile {
+  padding: 36px 32px 32px;
+}
+
+.world.theme-beach .phone-preview .profile {
+  padding: 20px 14px 18px;
+  border-radius: 18px;
+}
+
+.world.theme-beach.public-page > .profile::before,
+.world.theme-beach .phone-preview .profile::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-position: top left;
+  background-size: 270px 230px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 270 230'%3E%3Cdefs%3E%3Cfilter id='b' x='-15%25' y='-15%25' width='130%25' height='130%25'%3E%3CfeGaussianBlur stdDeviation='2.4'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23b)' fill='rgba(176,158,128,0.23)'%3E%3Cpath d='M-12 -10 C42 2 98 32 146 74 C94 48 44 26 -8 10 Z'/%3E%3Cpath d='M-10 -6 C54 -8 118 8 176 34 C118 18 58 10 -4 14 Z'/%3E%3Cpath d='M-8 4 C34 32 76 76 106 132 C68 86 30 46 -8 22 Z'/%3E%3Cpath d='M18 -14 C82 -14 146 -4 206 14 C146 4 84 0 24 4 Z'/%3E%3Cpath d='M-14 18 C16 62 42 118 56 178 C30 122 8 74 -14 36 Z'/%3E%3Cpath d='M48 -14 C106 -2 158 24 208 62 C156 34 104 12 48 2 Z'/%3E%3Cpath d='M-14 48 C2 96 14 148 16 204 C4 150 -4 102 -14 64 Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.world.theme-beach.public-page > .profile > *,
+.world.theme-beach .phone-preview .profile > * {
+  position: relative;
+  z-index: 1;
+}
+
+.world.theme-beach.public-page .profile-intro .eyebrow,
+.world.theme-beach .phone-preview .profile-intro .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  margin-bottom: 22px;
+  border-radius: 999px;
+  background: #f5ebd4;
+  border: 1px solid #e4d3ae;
+  color: #776347;
+  font-weight: 600;
+  letter-spacing: 1.9px;
+}
+
+.world.theme-beach.public-page .eyebrow > span,
+.world.theme-beach .phone-preview .eyebrow > span {
+  margin-right: 0;
+  background: #d8835f;
+}
+
+.world.theme-beach.public-page .avatar,
+.world.theme-beach .phone-preview .avatar {
+  border: 3px solid #ffffff;
+  background: #e9f2e0;
+  box-shadow:
+    0 0 0 1px #dfd1b5,
+    0 10px 24px rgba(21, 92, 120, 0.14);
+}
+
+.world.theme-beach.public-page .online,
+.world.theme-beach .phone-preview .online {
+  border-color: #faf6ed;
+  background: #53b881;
+}
+
+.world.theme-beach.public-page .profile h1,
+.world.theme-beach .phone-preview .profile h1 {
+  color: #155c78;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.world.theme-beach.public-page .handle,
+.world.theme-beach .phone-preview .handle {
+  color: #5b727e;
+}
+
+.world.theme-beach.public-page .bio,
+.world.theme-beach .phone-preview .bio {
+  color: #3f4f59;
+  font-weight: 450;
+}
+
+.world.theme-beach.public-page .status,
+.world.theme-beach .phone-preview .status {
+  margin-top: 16px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #f6ecd7;
+  border: 1px solid #e4d3ae;
+  color: #5a4c3b;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.world.theme-beach.public-page .status > span,
+.world.theme-beach .phone-preview .status > span {
+  width: 5px;
+  height: 5px;
+  background: #d48c55;
+  box-shadow: 0 0 0 3px rgba(212, 140, 85, 0.18);
+}
+
+/* Link Heading */
+.world.theme-beach.public-page .link-heading,
+.world.theme-beach .phone-preview .link-heading {
+  color: #6a7c86;
+  font-weight: 600;
+  border-bottom: 1px solid #e9dfcf;
+  padding-bottom: 12px;
+}
+
+.world.theme-beach.public-page .link-heading > span:last-child,
+.world.theme-beach .phone-preview .link-heading > span:last-child {
+  color: #687b86;
+}
+
+.world.theme-beach.public-page .tiny-star,
+.world.theme-beach .phone-preview .tiny-star {
+  color: #e07f65;
+}
+
+/* Pastel Link Cards */
+.world.theme-beach.public-page .link-card,
+.world.theme-beach .phone-preview .link-card {
+  backdrop-filter: none;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(21, 92, 120, 0.05);
+}
+
+.world.theme-beach.public-page .link-card:hover,
+.world.theme-beach .phone-preview .link-card:hover {
+  transform: translateY(-3px) scale(1.008);
+  box-shadow: 0 10px 24px rgba(21, 92, 120, 0.12);
+}
+
+.world.theme-beach.public-page .link-card.featured,
+.world.theme-beach .phone-preview .link-card.featured {
+  min-height: 97px;
+  box-shadow: 0 6px 18px rgba(21, 92, 120, 0.09);
+}
+
+/* 1: Sky Blue (#e3f3f9) */
+.world.theme-beach.public-page .link-card:nth-child(4n + 1),
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 1) {
+  background: #e3f3f9;
+  border: 1px solid #b6dfed;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 1):hover,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 1):hover {
+  background: #d7eef7;
+  border-color: #7cc5de;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 1) .link-icon,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 1) .link-icon {
+  background: #cdeaf4;
+  border: 1px solid #aedbeb;
+  color: #186b89;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 1) .featured-label,
+.world.theme-beach.public-page .link-card:nth-child(4n + 1) .link-arrow,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 1) .featured-label,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 1) .link-arrow {
+  color: #267591;
+}
+
+/* 2: Warm Sand (#f7f0d9) */
+.world.theme-beach.public-page .link-card:nth-child(4n + 2),
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 2) {
+  background: #f7f0d9;
+  border: 1px solid #e4d4a8;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 2):hover,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 2):hover {
+  background: #f3e9cb;
+  border-color: #cfb675;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 2) .link-icon,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 2) .link-icon {
+  background: #ede0ba;
+  border: 1px solid #decb99;
+  color: #8a6c30;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 2) .featured-label,
+.world.theme-beach.public-page .link-card:nth-child(4n + 2) .link-arrow,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 2) .featured-label,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 2) .link-arrow {
+  color: #8f7237;
+}
+
+/* 3: Blush Peach (#fce8e4) */
+.world.theme-beach.public-page .link-card:nth-child(4n + 3),
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 3) {
+  background: #fce8e4;
+  border: 1px solid #f0c7be;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 3):hover,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 3):hover {
+  background: #f9ded9;
+  border-color: #e2a294;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 3) .link-icon,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 3) .link-icon {
+  background: #f7d6cf;
+  border: 1px solid #ecc0b7;
+  color: #b0594a;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 3) .featured-label,
+.world.theme-beach.public-page .link-card:nth-child(4n + 3) .link-arrow,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 3) .featured-label,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 3) .link-arrow {
+  color: #b35e4f;
+}
+
+/* 4: Coral (#fddfd6) */
+.world.theme-beach.public-page .link-card:nth-child(4n + 4),
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 4) {
+  background: #fddfd6;
+  border: 1px solid #f3baa9;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 4):hover,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 4):hover {
+  background: #fbd3c8;
+  border-color: #e7967f;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 4) .link-icon,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 4) .link-icon {
+  background: #f9cabd;
+  border: 1px solid #eeb3a2;
+  color: #b8523d;
+}
+
+.world.theme-beach.public-page .link-card:nth-child(4n + 4) .featured-label,
+.world.theme-beach.public-page .link-card:nth-child(4n + 4) .link-arrow,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 4) .featured-label,
+.world.theme-beach .phone-preview .link-card:nth-child(4n + 4) .link-arrow {
+  color: #bc5843;
+}
+
+/* Shared Link Typography & Arrow Hover */
+.world.theme-beach.public-page .link-copy strong,
+.world.theme-beach .phone-preview .link-copy strong {
+  color: #1f3947;
+  font-weight: 600;
+}
+
+.world.theme-beach.public-page .link-copy small,
+.world.theme-beach .phone-preview .link-copy small {
+  color: #4f626e;
+}
+
+.world.theme-beach.public-page .link-card:hover .link-arrow,
+.world.theme-beach .phone-preview .link-card:hover .link-arrow {
+  color: #155c78;
+}
+
+.world.theme-beach.public-page .featured-label,
+.world.theme-beach .phone-preview .featured-label {
+  font-weight: 600;
+}
+
+/* Socials & Footer */
+.world.theme-beach.public-page .socials,
+.world.theme-beach .phone-preview .socials {
+  color: #546c79;
+}
+
+.world.theme-beach.public-page .socials a:hover,
+.world.theme-beach .phone-preview .socials a:hover {
+  color: #155c78;
+}
+
+.world.theme-beach.public-page footer,
+.world.theme-beach .phone-preview footer {
+  color: #556873;
+}
+
+.world.theme-beach.public-page .footer-star,
+.world.theme-beach .phone-preview .footer-star {
+  color: #e08365;
+}
+
+.world.theme-beach.public-page footer small,
+.world.theme-beach .phone-preview footer small {
+  color: #74858f;
+}
+
+/* Light Frosted Ambient Bar */
+.world.theme-beach.public-page .ambient-bar {
+  background: rgba(250, 246, 237, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  color: #3a4c56;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 8px 24px rgba(42, 60, 72, 0.14);
+}
+
+.world.theme-beach.public-page .ambient-bar button {
+  color: #214557;
+  font-weight: 500;
+}
+
+.world.theme-beach.public-page .ambient-divider {
+  background: rgba(63, 79, 89, 0.22);
+}
+
+.world.theme-beach.public-page .sound-bars i {
+  background: #1b7895;
+}
+
+/* Dark Readable Scene Caption */
+.world.theme-beach.public-page .scene-caption {
+  color: #334048;
+  text-shadow: 0 1px 10px rgba(255, 249, 234, 0.92);
+}
+
+.world.theme-beach.public-page .scene-caption span {
+  font-weight: 500;
+}
+
+.world.theme-beach.public-page .scene-caption small {
+  color: #4a5860;
+}
+
+/* Sun-kissed Sea Breeze Petals / Sparkles */
+.world.theme-beach.public-page .petals i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50% 10% 50% 10%;
+  background: rgba(255, 250, 232, 0.88);
+  box-shadow: 0 0 6px rgba(255, 244, 198, 0.72);
+}
+
+.world.theme-beach.public-page .petals i:nth-child(3n) {
+  background: rgba(253, 217, 206, 0.85);
+}
+
+.world.theme-beach.public-page .loading {
+  color: #155c78;
+}
+
+/* Admin Phone Preview Shell */
+.world.theme-beach .phone-preview {
+  background: linear-gradient(155deg, #d8f1fc, #faf6ed);
+  border-color: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 20px 60px rgba(21, 92, 120, 0.18);
+}
+
+@media (max-width: 540px) {
+  .world.theme-beach.public-page .wordmark {
+    padding: 5px 12px;
+  }
+
+  .world.theme-beach.public-page .landscape {
+    width: 100%;
+    left: 0;
+  }
+
+  .world.theme-beach.public-page > .profile {
+    margin: 12px auto 30px;
+    max-width: calc(100% - 24px);
+    padding: 28px 16px 24px;
+  }
+
+  .world.theme-beach .scene-shade {
+    background: linear-gradient(180deg, rgba(255, 253, 246, 0.04), rgba(246, 224, 184, 0.1));
+  }
+}

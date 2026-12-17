@@ -1,23 +1,92 @@
-import {currentConfig} from './config';
-export function missingDatabase(){return !process.env.SUPABASE_URL || !(process.env.SUPABASE_SECRET_KEY||process.env.SUPABASE_SERVICE_ROLE_KEY)}
-async function request(table:string,query:string,method='GET',body?:unknown){
- const key=process.env.SUPABASE_SECRET_KEY||process.env.SUPABASE_SERVICE_ROLE_KEY;
- if(missingDatabase())throw new Error('Set SUPABASE_URL and SUPABASE_SECRET_KEY to connect admin storage.');
- const headers:Record<string,string>={apikey:key!,'Content-Type':'application/json',Prefer:'resolution=merge-duplicates,return=minimal'};
- if(!key!.startsWith('sb_secret_'))headers.Authorization='Bearer '+key;
- const response=await fetch(process.env.SUPABASE_URL+'/rest/v1/'+table+'?'+query,{method,headers,body:body===undefined?undefined:JSON.stringify(body),cache:'no-store'});
- if(!response.ok)throw new Error('Supabase storage request failed ('+response.status+'). Check environment variables and apply the Supabase migration.');
- return method==='GET'?response.json() as Promise<Record<string,any>[]>:[];
-}
-export const storage={
- async profile(){const rows=await request('settings','id=eq.profile&select=value');return currentConfig(rows[0]?.value?JSON.parse(rows[0].value):null)},
- saveProfile(value:unknown){return request('settings','on_conflict=id','POST',{id:'profile',value:JSON.stringify(value)})},
- async session(token:string){const rows=await request('sessions','token=eq.'+encodeURIComponent(token)+'&expires=gt.'+Date.now()+'&select=token');return !!rows.length},
- async attempt(ip:string){const rows=await request('attempts','ip=eq.'+ip+'&select=count,until');return rows[0] as {count:number;until:number}|undefined},
- saveAttempt(ip:string,count:number,until:number){return request('attempts','on_conflict=ip','POST',{ip,count,until})},
- clearAttempt(ip:string){return request('attempts','ip=eq.'+ip,'DELETE')},
- clearExpired(now:number){return request('sessions','expires=lt.'+now,'DELETE')},
- saveSession(token:string,expires:number){return request('sessions','','POST',{token,expires})},
- deleteSession(token:string){return request('sessions','token=eq.'+encodeURIComponent(token),'DELETE')}
-};
+import { neon } from '@neondatabase/serverless';
+import { currentConfig } from './config';
 
+export function missingDatabase() {
+  return !process.env.DATABASE_URL;
+}
+
+function getSql() {
+  const url = process.env.DATABASE_URL;
+  if (!url) {
+    throw new Error('Set DATABASE_URL to connect Neon Postgres admin storage.');
+  }
+  return neon(url);
+}
+
+export const storage = {
+  async profile() {
+    const sql = getSql();
+    const rows = await sql`SELECT value FROM settings WHERE id = 'profile' LIMIT 1`;
+    return currentConfig(rows[0]?.value ? JSON.parse(rows[0].value as string) : null);
+  },
+  async saveProfile(value: unknown) {
+    const sql = getSql();
+    await sql`
+      INSERT INTO settings (id, value)
+      VALUES ('profile', ${JSON.stringify(value)})
+      ON CONFLICT (id) DO UPDATE SET value = EXCLUDED.value
+    `;
+  },
+  async session(token: string) {
+    const sql = getSql();
+    const rows = await sql`
+      SELECT token FROM sessions
+      WHERE token = ${token} AND expires > ${Date.now()}
+      LIMIT 1
+    `;
+    return rows.length > 0;
+  },
+  async attempt(ip: string) {
+    const sql = getSql();
+    const rows = await sql`
+      SELECT count, until FROM attempts WHERE ip = ${ip} LIMIT 1
+    `;
+    if (!rows.length) return undefined;
+    return { count: Number(rows[0].count), until: Number(rows[0].until) };
+  },
+  async saveAttempt(ip: string, count: number, until: number) {
+    const sql = getSql();
+    await sql`
+      INSERT INTO attempts (ip, count, until)
+      VALUES (${ip}, ${count}, ${until})
+      ON CONFLICT (ip) DO UPDATE SET count = EXCLUDED.count, until = EXCLUDED.until
+    `;
+  },
+  async clearAttempt(ip: string) {
+    const sql = getSql();
+    await sql`DELETE FROM attempts WHERE ip = ${ip}`;
+  },
+  async clearExpired(now: number) {
+    const sql = getSql();
+    await sql`DELETE FROM sessions WHERE expires < ${now}`;
+  },
+  async saveSession(token: string, expires: number) {
+    const sql = getSql();
+    await sql`
+      INSERT INTO sessions (token, expires)
+      VALUES (${token}, ${expires})
+      ON CONFLICT (token) DO UPDATE SET expires = EXCLUDED.expires
+    `;
+  },
+  async deleteSession(token: string) {
+    const sql = getSql();
+    await sql`DELETE FROM sessions WHERE token = ${token}`;
+  },
+  async clearOtherSessions(keepToken: string) {
+    const sql = getSql();
+    await sql`DELETE FROM sessions WHERE token <> ${keepToken}`;
+  },
+  async passwordHash() {
+    const sql = getSql();
+    const rows = await sql`SELECT value FROM settings WHERE id = 'admin_password' LIMIT 1`;
+    return (rows[0]?.value as string | undefined) || null;
+  },
+  async savePasswordHash(value: string) {
+    const sql = getSql();
+    await sql`
+      INSERT INTO settings (id, value)
+      VALUES ('admin_password', ${value})
+      ON CONFLICT (id) DO UPDATE SET value = EXCLUDED.value
+    `;
+  },
+};

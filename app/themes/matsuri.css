@@ -1,0 +1,421 @@
+/* Matsuri theme: Warm Japanese Food & Street Festival */
+
+.theme-swatch.matsuri {
+  background: linear-gradient(135deg, #fbe7bc 0%, #f0a868 50%, #d9783e 100%);
+  border: 1px solid #d4b88c;
+}
+
+/* Transparent scene shade on public page & phone preview */
+.world.theme-matsuri.public-page .scene-shade {
+  background: transparent;
+}
+
+.world.theme-matsuri.public-page .grain {
+  opacity: 0.02;
+}
+
+/* Top navigation bar (public page only) */
+.world.theme-matsuri.public-page .topbar {
+  color: #47392e;
+}
+
+.world.theme-matsuri.public-page .wordmark {
+  color: #47392e;
+  text-shadow: 0 1px 10px rgba(255, 250, 240, 0.92);
+}
+
+.world.theme-matsuri.public-page .wordmark > span:first-child {
+  color: #7c5b43;
+}
+
+.world.theme-matsuri.public-page .wordmark .wordmark-dot {
+  color: #d9783e;
+}
+
+.world.theme-matsuri.public-page .slow-note {
+  color: #47392e;
+  background: rgba(253, 247, 232, 0.88);
+  border: 1px solid #d4b88c;
+  border-radius: 20px;
+  padding: 5px 12px;
+  box-shadow: 0 2px 10px rgba(71, 57, 46, 0.08);
+}
+
+.world.theme-matsuri.public-page .slow-note > span {
+  background: #d9783e;
+}
+
+.world.theme-matsuri.public-page .round-button {
+  background: rgba(253, 247, 232, 0.9);
+  border: 1.5px solid #d4b88c;
+  color: #47392e;
+  box-shadow: 0 2px 10px rgba(71, 57, 46, 0.1);
+}
+
+.world.theme-matsuri.public-page .round-button:hover {
+  background: #fff9eb;
+  border-color: #c28d52;
+  color: #b85826;
+}
+
+.world.theme-matsuri.public-page .round-button.is-active {
+  background: #fde9d2;
+  border-color: #d9783e;
+  color: #a94e1f;
+}
+
+/* Cream menu card .profile with warm tan double-ruled border */
+.world.theme-matsuri.public-page > .profile,
+.world.theme-matsuri .phone-preview .profile {
+  background: #fdf7e8f7;
+  border: 2px solid #d4b88c;
+  border-radius: 20px;
+  box-shadow:
+    inset 0 0 0 5px #fdf7e8,
+    inset 0 0 0 6.5px #d4b88c,
+    0 18px 46px rgba(71, 57, 46, 0.16);
+  backdrop-filter: blur(10px);
+  color: #47392e;
+}
+
+.world.theme-matsuri.public-page > .profile {
+  padding: 38px 32px 32px;
+}
+
+.world.theme-matsuri .phone-preview .profile {
+  padding: 18px 14px 16px;
+}
+
+/* Ribbon-style eyebrow */
+.world.theme-matsuri.public-page .profile-intro .eyebrow,
+.world.theme-matsuri .phone-preview .profile-intro .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #f5e6ca;
+  border: 1.5px solid #d4b88c;
+  border-radius: 999px;
+  padding: 6px 14px;
+  margin-bottom: 22px;
+  color: #5b4331;
+  box-shadow: 0 2px 6px rgba(140, 102, 62, 0.1);
+}
+
+.world.theme-matsuri .phone-preview .profile-intro .eyebrow {
+  padding: 4px 10px;
+  margin-bottom: 14px;
+}
+
+.world.theme-matsuri.public-page .eyebrow > span,
+.world.theme-matsuri .phone-preview .eyebrow > span {
+  background: #d9783e;
+  margin-right: 0;
+}
+
+/* Avatar */
+.world.theme-matsuri.public-page .avatar,
+.world.theme-matsuri .phone-preview .avatar {
+  border: 3px solid #d4b88c;
+  background: #f4dec0;
+  box-shadow: 0 6px 20px rgba(140, 96, 54, 0.18);
+}
+
+.world.theme-matsuri.public-page .online,
+.world.theme-matsuri .phone-preview .online {
+  border-color: #fdf7e8;
+  background: #72b35e;
+}
+
+/* Fredoka burnt-orange h1 with gentle cream/brown outline */
+.world.theme-matsuri.public-page .profile h1,
+.world.theme-matsuri .phone-preview .profile h1 {
+  font-family: 'Fredoka', 'Outfit', sans-serif;
+  color: #d9783e;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  text-shadow:
+    -1.5px -1.5px 0 #fffaf0,
+    1.5px -1.5px 0 #fffaf0,
+    -1.5px 1.5px 0 #fffaf0,
+    1.5px 1.5px 0 #fffaf0,
+    0 2px 0 #7c4424,
+    0 4px 10px rgba(71, 57, 46, 0.15);
+}
+
+.world.theme-matsuri.public-page .handle,
+.world.theme-matsuri .phone-preview .handle {
+  color: #7c624d;
+}
+
+.world.theme-matsuri.public-page .bio,
+.world.theme-matsuri .phone-preview .bio {
+  color: #47392e;
+}
+
+.world.theme-matsuri.public-page .status,
+.world.theme-matsuri .phone-preview .status {
+  color: #47392e;
+  background: #f7e9cf;
+  border: 1.5px solid #d4b88c;
+  padding: 6px 13px;
+}
+
+.world.theme-matsuri.public-page .status > span,
+.world.theme-matsuri .phone-preview .status > span {
+  background: #d9783e;
+  box-shadow: 0 0 5px rgba(217, 120, 62, 0.45);
+}
+
+/* Link heading */
+.world.theme-matsuri.public-page .link-heading,
+.world.theme-matsuri .phone-preview .link-heading {
+  color: #725945;
+  border-bottom: 1.5px dashed #d4b88c;
+  padding-bottom: 11px;
+  font-weight: 600;
+}
+
+.world.theme-matsuri.public-page .link-heading > span:last-child,
+.world.theme-matsuri .phone-preview .link-heading > span:last-child {
+  color: #725945;
+}
+
+/* Soft pastel bento cards */
+.world.theme-matsuri.public-page .links .link-card,
+.world.theme-matsuri .phone-preview .links .link-card {
+  border-radius: 14px;
+  backdrop-filter: none;
+  color: #47392e;
+  box-shadow: 0 3px 10px rgba(71, 57, 46, 0.06);
+}
+
+.world.theme-matsuri.public-page .link-copy strong,
+.world.theme-matsuri .phone-preview .link-copy strong {
+  color: #47392e;
+  font-weight: 600;
+}
+
+.world.theme-matsuri.public-page .link-copy small,
+.world.theme-matsuri .phone-preview .link-copy small {
+  color: #6b5748;
+}
+
+.world.theme-matsuri.public-page .link-arrow,
+.world.theme-matsuri .phone-preview .link-arrow {
+  color: #a8643c;
+}
+
+.world.theme-matsuri.public-page .links .link-card:hover,
+.world.theme-matsuri .phone-preview .links .link-card:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 8px 22px rgba(71, 57, 46, 0.13);
+}
+
+.world.theme-matsuri.public-page .links .link-card:hover .link-arrow,
+.world.theme-matsuri .phone-preview .links .link-card:hover .link-arrow {
+  color: #47392e;
+}
+
+/* Card 1: Sky */
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+1),
+.world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+1),
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+1),
+.world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+1) {
+  background: #e6f2fa;
+  border: 1.5px solid #96c1df;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+1):hover,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+1):hover {
+  background: #dceefa;
+  border-color: #639ec9;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+1) .link-icon,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+1) .link-icon {
+  background: #cbe3f5;
+  border: 1.5px solid #8bbad9;
+  color: #2f6994;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+1) .featured-label,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+1) .featured-label {
+  color: #2f6994;
+}
+
+/* Card 2: Matcha */
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+2),
+.world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+2),
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+2),
+.world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+2) {
+  background: #e6f3d8;
+  border: 1.5px solid #a0ca7b;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+2):hover,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+2):hover {
+  background: #dceecc;
+  border-color: #77ab4d;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+2) .link-icon,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+2) .link-icon {
+  background: #d1e7b8;
+  border: 1.5px solid #93c16c;
+  color: #456f28;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+2) .featured-label,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+2) .featured-label {
+  color: #456f28;
+}
+
+/* Card 3: Taro */
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+3),
+.world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+3),
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+3),
+.world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+3) {
+  background: #ede5f7;
+  border: 1.5px solid #bba4db;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+3):hover,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+3):hover {
+  background: #e5daf4;
+  border-color: #9376bf;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+3) .link-icon,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+3) .link-icon {
+  background: #dacdf0;
+  border: 1.5px solid #ae94d4;
+  color: #5e418f;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+3) .featured-label,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+3) .featured-label {
+  color: #5e418f;
+}
+
+/* Card 4: Strawberry */
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+4),
+.world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+4),
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+4),
+.world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+4) {
+  background: #fbe5eb;
+  border: 1.5px solid #e29eb1;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+4):hover,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+4):hover {
+  background: #f8d9e2;
+  border-color: #cc738c;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+4) .link-icon,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+4) .link-icon {
+  background: #f4cbd7;
+  border: 1.5px solid #da8ea4;
+  color: #a63d5c;
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+4) .featured-label,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+4) .featured-label {
+  color: #a63d5c;
+}
+
+/* Featured label pill */
+.world.theme-matsuri.public-page .featured-label,
+.world.theme-matsuri .phone-preview .featured-label {
+  display: inline-block;
+  width: fit-content;
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 999px;
+  padding: 2px 8px;
+  margin-bottom: 3px;
+  font-weight: 600;
+}
+
+/* Socials & Footer */
+.world.theme-matsuri.public-page .socials,
+.world.theme-matsuri .phone-preview .socials {
+  color: #7c5e48;
+}
+
+.world.theme-matsuri.public-page .socials a:hover,
+.world.theme-matsuri .phone-preview .socials a:hover {
+  color: #d9783e;
+}
+
+.world.theme-matsuri.public-page footer,
+.world.theme-matsuri .phone-preview footer {
+  color: #6b5341;
+}
+
+.world.theme-matsuri.public-page .footer-star,
+.world.theme-matsuri .phone-preview .footer-star {
+  color: #d9783e;
+}
+
+.world.theme-matsuri.public-page footer small,
+.world.theme-matsuri .phone-preview footer small {
+  color: #8b715c;
+}
+
+/* Warm cream ambient bar (public page only) */
+.world.theme-matsuri.public-page .ambient-bar {
+  background: linear-gradient(180deg, #fdf6e6f5 0%, #f5e5c8f5 100%);
+  border: 2px solid #c79f72;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 252, 245, 0.9),
+    0 6px 18px rgba(71, 47, 24, 0.16);
+  color: #47392e;
+}
+
+.world.theme-matsuri.public-page .ambient-bar button {
+  color: #47392e;
+  font-weight: 500;
+}
+
+.world.theme-matsuri.public-page .ambient-divider {
+  background: rgba(154, 110, 68, 0.35);
+}
+
+.world.theme-matsuri.public-page .sound-bars i {
+  background: #d9783e;
+}
+
+/* Scene caption over bottom-right grass (public page only) */
+.world.theme-matsuri.public-page .scene-caption {
+  color: #3e2f23;
+  text-shadow: 0 1px 8px rgba(255, 250, 240, 0.96);
+}
+
+.world.theme-matsuri.public-page .scene-caption span {
+  font-weight: 600;
+}
+
+.world.theme-matsuri.public-page .scene-caption small {
+  color: #544132;
+}
+
+/* Warm sakura petals (public page only) */
+.world.theme-matsuri.public-page .petals i {
+  background: linear-gradient(135deg, #ffdbe5, #f5a6be);
+  box-shadow: 0 1px 4px rgba(212, 120, 145, 0.25);
+}
+
+/* Admin preview frame */
+.world.theme-matsuri .phone-preview {
+  border-color: #d4b88c;
+}
+
+@media (max-width: 540px) {
+  .world.theme-matsuri.public-page .scene-shade {
+    background: transparent;
+  }
+
+  .world.theme-matsuri.public-page > .profile {
+    padding: 30px 18px 26px;
+  }
+}

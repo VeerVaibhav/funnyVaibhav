@@ -1,0 +1,529 @@
+/* Terminal Theme: Dark Linux terminal / hacker aesthetic */
+
+.world.theme-terminal .landscape {
+  filter: none;
+}
+
+.world.theme-terminal .scene-shade {
+  background:
+    linear-gradient(90deg, #0711131a, #09151833 35%, #09151833 65%, #07111314),
+    linear-gradient(0deg, #0712147a, transparent 60%);
+}
+
+/* Public page root & typography */
+.world.theme-terminal.public-page,
+.world.theme-terminal .phone-preview {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  color: #e4f5ef;
+}
+
+.world.theme-terminal.public-page {
+  background: #0b1416;
+}
+
+.world.theme-terminal .phone-preview {
+  background: #0b1416;
+  border-color: #3c7c6b66;
+}
+
+/* Topbar & wordmark (public page only) */
+.world.theme-terminal.public-page .wordmark {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 600;
+  color: #e4f5ef;
+  letter-spacing: -0.6px;
+}
+
+.world.theme-terminal.public-page .wordmark > span:first-child {
+  color: #93c4b7;
+}
+
+.world.theme-terminal.public-page .wordmark .wordmark-dot {
+  color: #4ef29b;
+}
+
+.world.theme-terminal.public-page .slow-note {
+  color: #8ab5aa;
+  letter-spacing: 0.6px;
+}
+
+.world.theme-terminal.public-page .slow-note > span,
+.world.theme-terminal.public-page .eyebrow > span,
+.world.theme-terminal .phone-preview .eyebrow > span {
+  background: #4ef29b;
+  box-shadow: 0 0 6px #4ef29b99;
+}
+
+.world.theme-terminal.public-page .round-button {
+  border-color: #3c7c6b66;
+  background: #0f1d20d4;
+  color: #cfece3;
+  backdrop-filter: blur(8px);
+}
+
+.world.theme-terminal.public-page .round-button:hover {
+  background: #173034eb;
+  border-color: #4ef29b;
+  color: #4ef29b;
+}
+
+.world.theme-terminal.public-page .round-button.is-active {
+  border-color: #4ef29b;
+  background: #4ef29b24;
+  color: #4ef29b;
+}
+
+/* Terminal window profile card */
+.world.theme-terminal.public-page > .profile {
+  background: #0f1d20e8;
+  border: 1px solid #3c7c6b66;
+  border-radius: 12px;
+  padding: 58px 30px 30px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 24px 72px #02080aa6, 0 0 0 1px #4ef29b14;
+  overflow: hidden;
+}
+
+.world.theme-terminal .phone-preview .profile {
+  background: #0f1d20eb;
+  border: 1px solid #3c7c6b66;
+  border-radius: 10px;
+  padding: 36px 12px 16px;
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+}
+
+/* macOS traffic-light dots + vaibhav@linux:~ titlebar via ::before */
+.world.theme-terminal.public-page > .profile::before {
+  content: 'vaibhav@linux:~';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  color: #8bb5aa;
+  border-bottom: 1px solid #3c7c6b55;
+  background:
+    radial-gradient(circle at 18px 16px, #ff5f56 4.5px, transparent 5px),
+    radial-gradient(circle at 36px 16px, #ffbd2e 4.5px, transparent 5px),
+    radial-gradient(circle at 54px 16px, #27c93f 4.5px, transparent 5px),
+    linear-gradient(180deg, #16292d, #112124);
+  pointer-events: none;
+}
+
+.world.theme-terminal .phone-preview .profile::before {
+  content: 'vaibhav@linux:~';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 8px;
+  letter-spacing: 0.4px;
+  color: #8bb5aa;
+  border-bottom: 1px solid #3c7c6b55;
+  background:
+    radial-gradient(circle at 12px 11px, #ff5f56 3px, transparent 3.4px),
+    radial-gradient(circle at 22px 11px, #ffbd2e 3px, transparent 3.4px),
+    radial-gradient(circle at 32px 11px, #27c93f 3px, transparent 3.4px),
+    linear-gradient(180deg, #16292d, #112124);
+  pointer-events: none;
+}
+
+/* Intro, avatar, heading + blinking green block cursor */
+.world.theme-terminal.public-page .eyebrow,
+.world.theme-terminal .phone-preview .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 5px 14px;
+  border: 1px solid #3c7c6b66;
+  border-radius: 999px;
+  background: #132528cc;
+  color: #8fc7b8;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+}
+
+.world.theme-terminal .phone-preview .eyebrow {
+  padding: 3px 9px;
+  font-size: 6px;
+}
+
+.world.theme-terminal.public-page .profile-intro .eyebrow {
+  margin-bottom: 22px;
+}
+
+.world.theme-terminal.public-page .avatar,
+.world.theme-terminal .phone-preview .avatar {
+  border: 2px solid #4ef29b99;
+  box-shadow: 0 0 28px #4ef29b38;
+  background: #122427;
+}
+
+.world.theme-terminal.public-page .online,
+.world.theme-terminal .phone-preview .online {
+  border-color: #0f1d20;
+  background: #4ef29b;
+  box-shadow: 0 0 8px #4ef29b;
+}
+
+.world.theme-terminal.public-page .profile h1,
+.world.theme-terminal .phone-preview .profile h1 {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  color: #e4f5ef;
+}
+
+.world.theme-terminal.public-page .profile h1 {
+  font-size: 32px;
+}
+
+.world.theme-terminal .phone-preview .profile h1 {
+  font-size: 22px;
+}
+
+.world.theme-terminal.public-page .profile h1::after,
+.world.theme-terminal .phone-preview .profile h1::after {
+  content: '';
+  display: inline-block;
+  width: 0.48em;
+  height: 0.9em;
+  margin-left: 8px;
+  vertical-align: -0.1em;
+  background: #4ef29b;
+  box-shadow: 0 0 12px #4ef29b99;
+  animation: terminal-cursor-blink 1.05s steps(2, start) infinite;
+}
+
+.world.theme-terminal.public-page .handle,
+.world.theme-terminal .phone-preview .handle {
+  color: #7eb8a8;
+}
+
+.world.theme-terminal.public-page .bio,
+.world.theme-terminal .phone-preview .bio {
+  color: #b4d1c8;
+  line-height: 1.8;
+}
+
+.world.theme-terminal.public-page .bio {
+  font-size: 12px;
+}
+
+.world.theme-terminal.public-page .status,
+.world.theme-terminal .phone-preview .status {
+  color: #aad9cb;
+  border: 1px solid #3c7c6b66;
+  background: #142629d4;
+}
+
+.world.theme-terminal.public-page .status > span,
+.world.theme-terminal .phone-preview .status > span {
+  background: #4ef29b;
+  box-shadow: 0 0 6px #4ef29b;
+}
+
+/* Section heading */
+.world.theme-terminal.public-page .link-heading,
+.world.theme-terminal .phone-preview .link-heading {
+  color: #7aa69b;
+  border-bottom: 1px dashed #3c7c6b55;
+  padding-bottom: 12px;
+  letter-spacing: 1.8px;
+}
+
+.world.theme-terminal.public-page .link-heading > span:last-child,
+.world.theme-terminal .phone-preview .link-heading > span:last-child {
+  color: #8abfb1;
+}
+
+.world.theme-terminal.public-page .tiny-star,
+.world.theme-terminal .phone-preview .tiny-star {
+  color: #4ef29b;
+}
+
+/* Link cards */
+.world.theme-terminal.public-page .link-card,
+.world.theme-terminal .phone-preview .link-card {
+  background: #122124d9;
+  border: 1px solid #3c7c6b66;
+  border-radius: 10px;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.world.theme-terminal.public-page .link-card:hover {
+  transform: translateY(-3px);
+  background: #172c30f0;
+  border-color: #4ef29b;
+  box-shadow: 0 8px 26px #02080a99, 0 0 14px #4ef29b24;
+}
+
+.world.theme-terminal.public-page .link-icon,
+.world.theme-terminal .phone-preview .link-icon {
+  background: #15292d;
+  border: 1px solid #3c7c6b66;
+  border-radius: 8px;
+  color: #8ad6c0;
+}
+
+.world.theme-terminal.public-page .link-copy strong,
+.world.theme-terminal .phone-preview .link-copy strong {
+  color: #e4f5ef;
+  font-weight: 600;
+}
+
+.world.theme-terminal.public-page .link-copy strong {
+  font-size: 13px;
+}
+
+.world.theme-terminal.public-page .link-copy small,
+.world.theme-terminal .phone-preview .link-copy small {
+  color: #93b5ac;
+}
+
+.world.theme-terminal.public-page .link-copy small {
+  font-size: 10.5px;
+}
+
+.world.theme-terminal.public-page .link-arrow,
+.world.theme-terminal .phone-preview .link-arrow {
+  color: #77a89c;
+}
+
+.world.theme-terminal.public-page .link-card:hover .link-arrow {
+  color: #e4f5ef;
+}
+
+/* Featured / Link 1: Glowing emerald #4ef29b */
+.world.theme-terminal.public-page .link-card.featured,
+.world.theme-terminal.public-page .links > .link-card:nth-child(1),
+.world.theme-terminal .phone-preview .link-card.featured,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(1) {
+  background: linear-gradient(120deg, #163a31eb, #112625e0);
+  border: 1.5px solid #4ef29b;
+  box-shadow: 0 0 22px #4ef29b2b, inset 0 0 18px #4ef29b14;
+}
+
+.world.theme-terminal.public-page .link-card.featured:hover,
+.world.theme-terminal.public-page .links > .link-card:nth-child(1):hover {
+  background: linear-gradient(120deg, #1b483df5, #14302eeb);
+  border-color: #6effb0;
+  box-shadow: 0 8px 28px #02080aa6, 0 0 24px #4ef29b40;
+}
+
+.world.theme-terminal.public-page .link-card.featured .link-icon,
+.world.theme-terminal.public-page .links > .link-card:nth-child(1) .link-icon,
+.world.theme-terminal .phone-preview .link-card.featured .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(1) .link-icon {
+  background: #14372d;
+  border-color: #4ef29b66;
+  color: #4ef29b;
+}
+
+.world.theme-terminal.public-page .link-card.featured .link-arrow,
+.world.theme-terminal.public-page .links > .link-card:nth-child(1) .link-arrow,
+.world.theme-terminal .phone-preview .link-card.featured .link-arrow,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(1) .link-arrow {
+  color: #4ef29b;
+}
+
+.world.theme-terminal.public-page .featured-label,
+.world.theme-terminal .phone-preview .featured-label {
+  display: inline-block;
+  width: fit-content;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #4ef29b1c;
+  border: 1px solid #4ef29b4a;
+  color: #4ef29b;
+  font-size: 7.5px;
+  letter-spacing: 1.4px;
+}
+
+/* Link 2: Cool cyan bordered dark card */
+.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured),
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(2):not(.featured) {
+  background: linear-gradient(120deg, #11242be0, #0f1e22d8);
+  border-color: #45b6d666;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured):hover {
+  background: linear-gradient(120deg, #163039f2, #12252be6);
+  border-color: #5ed3f3;
+  box-shadow: 0 8px 26px #02080a99, 0 0 14px #45b6d62b;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured) .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(2):not(.featured) .link-icon {
+  background: #122a33;
+  border-color: #45b6d659;
+  color: #67d4f2;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured) .link-arrow,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(2):not(.featured) .link-arrow {
+  color: #5ec6e4;
+}
+
+/* Link 3: Cool teal bordered dark card */
+.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured),
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(3):not(.featured) {
+  background: linear-gradient(120deg, #102624e0, #0e1e1dd8);
+  border-color: #3db88e66;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured):hover {
+  background: linear-gradient(120deg, #15332ff2, #112725e6);
+  border-color: #56e0af;
+  box-shadow: 0 8px 26px #02080a99, 0 0 14px #3db88e2b;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured) .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(3):not(.featured) .link-icon {
+  background: #122e2a;
+  border-color: #3db88e59;
+  color: #56e0af;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured) .link-arrow,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(3):not(.featured) .link-arrow {
+  color: #50cfa2;
+}
+
+/* Link 4: Warm amber bordered dark card */
+.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured),
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4):not(.featured) {
+  background: linear-gradient(120deg, #251c1be0, #19181ad8);
+  border-color: #d98d5466;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured):hover {
+  background: linear-gradient(120deg, #312320f2, #211c1ce6);
+  border-color: #f2aa72;
+  box-shadow: 0 8px 26px #02080a99, 0 0 14px #d98d542b;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured) .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4):not(.featured) .link-icon {
+  background: #2f201d;
+  border-color: #d98d5459;
+  color: #f2aa72;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured) .link-arrow,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4):not(.featured) .link-arrow {
+  color: #e49b65;
+}
+
+/* Socials & Footer */
+.world.theme-terminal.public-page .socials,
+.world.theme-terminal .phone-preview .socials {
+  color: #8ab3a8;
+}
+
+.world.theme-terminal.public-page .socials a:hover {
+  color: #4ef29b;
+}
+
+.world.theme-terminal.public-page footer,
+.world.theme-terminal .phone-preview footer {
+  color: #7aa398;
+}
+
+.world.theme-terminal.public-page .footer-star,
+.world.theme-terminal .phone-preview .footer-star {
+  color: #4ef29b;
+}
+
+.world.theme-terminal.public-page footer small,
+.world.theme-terminal .phone-preview footer small {
+  color: #5c8279;
+}
+
+/* Ambient bar & scene caption (public page only) */
+.world.theme-terminal.public-page .ambient-bar {
+  background: #0f1d20d9;
+  border: 1px solid #3c7c6b66;
+  border-radius: 10px;
+  color: #9fc4b9;
+  box-shadow: 0 8px 24px #02080a88;
+}
+
+.world.theme-terminal.public-page .ambient-bar button {
+  color: #d6efe7;
+}
+
+.world.theme-terminal.public-page .ambient-divider {
+  background: #3c7c6b66;
+}
+
+.world.theme-terminal.public-page .sound-bars i {
+  background: #4ef29b;
+}
+
+.world.theme-terminal.public-page .scene-caption {
+  color: #9ec4b8;
+  text-shadow: 0 2px 10px #061012;
+}
+
+.world.theme-terminal.public-page .scene-caption span {
+  color: #cde8df;
+}
+
+.world.theme-terminal.public-page .scene-caption small {
+  color: #7ea89d;
+}
+
+/* Subtle emerald falling specks (public page only) */
+.world.theme-terminal.public-page .petals i {
+  width: 5px;
+  height: 5px;
+  border-radius: 1px;
+  background: #4ef29b;
+  box-shadow: 0 0 6px #4ef29b99;
+}
+
+.world.theme-terminal.public-page .petals i:nth-child(3n) {
+  width: 4px;
+  height: 4px;
+  background: #6ee7b7;
+}
+
+/* Theme picker swatch */
+.theme-swatch.terminal {
+  background: linear-gradient(135deg, #0b1416 0%, #163a31 55%, #4ef29b 100%);
+  box-shadow: inset 0 0 0 1px #4ef29b66;
+}
+
+@keyframes terminal-cursor-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .world.theme-terminal.public-page > .profile {
+    padding: 54px 16px 24px;
+  }
+
+  .world.theme-terminal.public-page .profile h1 {
+    font-size: 25px;
+  }
+}

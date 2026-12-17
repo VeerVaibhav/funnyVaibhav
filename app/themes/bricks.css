@@ -1,0 +1,445 @@
+.theme-swatch.bricks {
+  background: linear-gradient(135deg, #368fd6 0%, #f6cb38 52%, #e05b32 100%);
+  box-shadow: inset 0 1px 0 #ffffff99, inset 0 -1px 0 #00000033;
+}
+
+/* Bright studio backdrop on public view and live phone preview */
+.world.theme-bricks.public-page {
+  color: #33302b;
+  background: #2b6399;
+}
+
+.world.theme-bricks.public-page .scene-shade,
+.world.theme-bricks .phone-preview .scene-shade {
+  background: transparent;
+}
+
+.world.theme-bricks.public-page .grain {
+  opacity: 0.012;
+}
+
+/* Topbar (public page only so /admin stays untouched) */
+.world.theme-bricks.public-page .wordmark {
+  color: #fffaf0;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 0 rgba(18, 48, 82, 0.65);
+}
+
+.world.theme-bricks.public-page .wordmark > span:first-child {
+  color: #fffaf0;
+  font-weight: 500;
+}
+
+.world.theme-bricks.public-page .wordmark .wordmark-dot {
+  color: #f6cb38;
+}
+
+.world.theme-bricks.public-page .slow-note {
+  color: #f6efe0;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(16, 42, 71, 0.6);
+}
+
+.world.theme-bricks.public-page .slow-note > span {
+  background: #f6cb38;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.28);
+}
+
+.world.theme-bricks.public-page .round-button {
+  background: #f6efe0;
+  color: #33302b;
+  border: 1.5px solid #e5dcc6;
+  box-shadow: 0 4px 0 #cfc4ab, 0 8px 16px rgba(14, 34, 58, 0.32), inset 0 1.5px 0 #ffffff;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.world.theme-bricks.public-page .round-button:hover {
+  background: #fffaf0;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #cfc4ab, 0 10px 18px rgba(14, 34, 58, 0.36), inset 0 1.5px 0 #ffffff;
+}
+
+.world.theme-bricks.public-page .round-button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #cfc4ab, inset 0 1.5px 0 #ffffff;
+}
+
+.world.theme-bricks.public-page .round-button.is-active {
+  background: #f6cb38;
+  border-color: #e0b21f;
+  color: #33302b;
+  box-shadow: 0 4px 0 #c99d12, inset 0 1.5px 0 #fff1a8;
+}
+
+/* Warm ABS Plastic Cream Studded Baseplate Card with Corner Screws */
+.world.theme-bricks.public-page > .profile,
+.world.theme-bricks .phone-preview .profile {
+  background-color: #f6efe0;
+  background-image:
+    radial-gradient(circle at 22px 22px, #ffffff 0 1.5px, #b8b1a2 2px 5.5px, #857e70 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 22px) 22px, #ffffff 0 1.5px, #b8b1a2 2px 5.5px, #857e70 6px 7px, transparent 7.5px),
+    radial-gradient(circle at 15px 15px, rgba(255, 255, 255, 0.68) 0 3.8px, rgba(213, 203, 180, 0.34) 4.4px 5.4px, transparent 6px);
+  background-size: 100% 100%, 100% 100%, 30px 30px;
+  background-repeat: no-repeat, no-repeat, repeat;
+  border: 2px solid #e8dfc9;
+  border-radius: 26px;
+  color: #33302b;
+  backdrop-filter: none;
+  box-shadow:
+    0 12px 0 #d5cbb4,
+    0 24px 48px rgba(13, 35, 61, 0.44),
+    inset 0 2px 0 #ffffff,
+    inset 0 -3px 0 #e3d9c1;
+}
+
+.world.theme-bricks .phone-preview .profile {
+  padding: 20px 14px;
+  border-radius: 20px;
+  box-shadow:
+    0 8px 0 #d5cbb4,
+    0 14px 28px rgba(13, 35, 61, 0.38),
+    inset 0 2px 0 #ffffff;
+}
+
+.world.theme-bricks.public-page .eyebrow,
+.world.theme-bricks .phone-preview .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: #f6cb38;
+  color: #4f3910;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  border: 1.5px solid #e0b21f;
+  box-shadow: 0 3px 0 #cca014, inset 0 1.5px 0 #fff1a8;
+}
+
+.world.theme-bricks.public-page .eyebrow > span,
+.world.theme-bricks .phone-preview .eyebrow > span {
+  background: #e05b32;
+  width: 6px;
+  height: 6px;
+  margin-right: 0;
+}
+
+.world.theme-bricks.public-page .profile-intro .eyebrow {
+  margin-bottom: 22px;
+}
+
+.world.theme-bricks.public-page .avatar,
+.world.theme-bricks .phone-preview .avatar {
+  border: 4px solid #ffffff;
+  background: #d8eaf8;
+  box-shadow:
+    0 0 0 3px #d5cbb4,
+    0 8px 18px rgba(51, 48, 43, 0.2);
+}
+
+.world.theme-bricks.public-page .online,
+.world.theme-bricks .phone-preview .online {
+  border: 3px solid #ffffff;
+  background: #53b342;
+  box-shadow: 0 2px 0 #37832a;
+}
+
+.world.theme-bricks.public-page .profile h1,
+.world.theme-bricks .phone-preview .profile h1 {
+  font-family: 'Fredoka', sans-serif;
+  color: #e05b32;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  text-shadow:
+    0 2px 0 #f6cb38,
+    0 4px 0 #9f3316,
+    0 7px 14px rgba(51, 48, 43, 0.22);
+}
+
+.world.theme-bricks.public-page .handle,
+.world.theme-bricks .phone-preview .handle {
+  color: #6b6153;
+  font-weight: 600;
+}
+
+.world.theme-bricks.public-page .bio,
+.world.theme-bricks .phone-preview .bio {
+  color: #33302b;
+  font-weight: 500;
+  background: rgba(255, 251, 242, 0.9);
+  border: 1.5px solid #e4dac2;
+  border-radius: 14px;
+  padding: 12px 16px;
+  box-shadow: 0 3px 0 #dfd5bd, inset 0 1px 0 #ffffff;
+}
+
+.world.theme-bricks.public-page .status,
+.world.theme-bricks .phone-preview .status {
+  color: #4f3a16;
+  font-weight: 600;
+  background: #fae2a8;
+  border: 1.5px solid #e2c278;
+  box-shadow: 0 3px 0 #d4b468, inset 0 1px 0 #fff4cf;
+}
+
+.world.theme-bricks.public-page .status > span,
+.world.theme-bricks .phone-preview .status > span {
+  width: 6px;
+  height: 6px;
+  background: #e05b32;
+  box-shadow: none;
+}
+
+.world.theme-bricks.public-page .link-heading,
+.world.theme-bricks .phone-preview .link-heading {
+  color: #5c5345;
+  font-weight: 700;
+  border-bottom: 2px solid #dfd5bd;
+}
+
+.world.theme-bricks.public-page .link-heading > span:last-child,
+.world.theme-bricks .phone-preview .link-heading > span:last-child {
+  color: #7a6f5e;
+}
+
+/* Glossy 3D Plastic Toy Brick Link Cards */
+.world.theme-bricks.public-page .links,
+.world.theme-bricks .phone-preview .links {
+  gap: 14px;
+}
+
+.world.theme-bricks.public-page .link-card,
+.world.theme-bricks .phone-preview .link-card {
+  --brick-shadow: #226aa6;
+  background-color: #368fd6;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 50%, rgba(0, 0, 0, 0.06) 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.36);
+  border-radius: 14px;
+  color: #ffffff;
+  backdrop-filter: none;
+  box-shadow:
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.48),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.14),
+    0 6px 0 var(--brick-shadow),
+    0 11px 20px rgba(40, 34, 24, 0.2);
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.world.theme-bricks.public-page .link-card:nth-child(4n+1),
+.world.theme-bricks .phone-preview .link-card:nth-child(4n+1) {
+  --brick-shadow: #226aa6;
+  background-color: #368fd6;
+  border-color: #63aee8;
+  color: #ffffff;
+}
+
+.world.theme-bricks.public-page .link-card:nth-child(4n+2),
+.world.theme-bricks .phone-preview .link-card:nth-child(4n+2) {
+  --brick-shadow: #c99d12;
+  background-color: #f6cb38;
+  border-color: #ffe47d;
+  color: #33302b;
+}
+
+.world.theme-bricks.public-page .link-card:nth-child(4n+3),
+.world.theme-bricks .phone-preview .link-card:nth-child(4n+3) {
+  --brick-shadow: #583795;
+  background-color: #7e57c2;
+  border-color: #a180dc;
+  color: #ffffff;
+}
+
+.world.theme-bricks.public-page .link-card:nth-child(4n+4),
+.world.theme-bricks .phone-preview .link-card:nth-child(4n+4) {
+  --brick-shadow: #b33438;
+  background-color: #df585b;
+  border-color: #ef8083;
+  color: #ffffff;
+}
+
+.world.theme-bricks.public-page .link-card:hover,
+.world.theme-bricks .phone-preview .link-card:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.04);
+  box-shadow:
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.58),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.12),
+    0 9px 0 var(--brick-shadow),
+    0 15px 24px rgba(40, 34, 24, 0.24);
+}
+
+.world.theme-bricks.public-page .link-card:active,
+.world.theme-bricks .phone-preview .link-card:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.32),
+    0 3px 0 var(--brick-shadow),
+    0 5px 10px rgba(40, 34, 24, 0.16);
+}
+
+/* Link Card Icon Tiles */
+.world.theme-bricks.public-page .link-icon,
+.world.theme-bricks .phone-preview .link-icon {
+  background: rgba(0, 0, 0, 0.18);
+  border: 1.5px solid rgba(255, 255, 255, 0.28);
+  border-radius: 11px;
+  color: #ffffff;
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.18), 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.world.theme-bricks.public-page .link-card:nth-child(4n+2) .link-icon,
+.world.theme-bricks .phone-preview .link-card:nth-child(4n+2) .link-icon {
+  background: #dda814;
+  border-color: rgba(255, 255, 255, 0.42);
+  color: #ffffff;
+}
+
+.world.theme-bricks.public-page .link-copy strong,
+.world.theme-bricks .phone-preview .link-copy strong {
+  font-weight: 700;
+}
+
+.world.theme-bricks.public-page .link-copy small,
+.world.theme-bricks .phone-preview .link-copy small {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.world.theme-bricks.public-page .link-card:nth-child(4n+2) .link-copy small,
+.world.theme-bricks .phone-preview .link-card:nth-child(4n+2) .link-copy small {
+  color: #4f4425;
+}
+
+.world.theme-bricks.public-page .link-arrow,
+.world.theme-bricks .phone-preview .link-arrow {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.world.theme-bricks.public-page .link-card:hover .link-arrow {
+  color: #ffffff;
+}
+
+.world.theme-bricks.public-page .link-card:nth-child(4n+2) .link-arrow,
+.world.theme-bricks.public-page .link-card:nth-child(4n+2):hover .link-arrow,
+.world.theme-bricks .phone-preview .link-card:nth-child(4n+2) .link-arrow {
+  color: #33302b;
+}
+
+.world.theme-bricks.public-page .featured-label,
+.world.theme-bricks .phone-preview .featured-label {
+  display: inline-block;
+  width: fit-content;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f5485;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  margin-bottom: 4px;
+  box-shadow: 0 1.5px 0 rgba(0, 0, 0, 0.14);
+}
+
+/* Socials & Footer on Cream Baseplate */
+.world.theme-bricks.public-page .socials,
+.world.theme-bricks .phone-preview .socials {
+  color: #5c5345;
+}
+
+.world.theme-bricks.public-page .socials a:hover {
+  color: #e05b32;
+}
+
+.world.theme-bricks.public-page footer,
+.world.theme-bricks .phone-preview footer {
+  color: #5c5345;
+}
+
+.world.theme-bricks.public-page .footer-star,
+.world.theme-bricks .phone-preview .footer-star {
+  color: #e05b32;
+}
+
+.world.theme-bricks.public-page footer small,
+.world.theme-bricks .phone-preview footer small {
+  color: #7c7160;
+}
+
+/* Retro Cream Hardware Ambient Bar */
+.world.theme-bricks.public-page .ambient-bar {
+  background: #f6efe0;
+  border: 2px solid #e4dac4;
+  border-radius: 18px;
+  padding: 11px 16px;
+  color: #33302b;
+  font-weight: 600;
+  backdrop-filter: none;
+  box-shadow:
+    0 7px 0 #cfc4ab,
+    0 15px 28px rgba(14, 35, 62, 0.36),
+    inset 0 2px 0 #ffffff;
+}
+
+.world.theme-bricks.public-page .ambient-bar button {
+  color: #33302b;
+  font-weight: 600;
+}
+
+.world.theme-bricks.public-page .ambient-divider {
+  background: #d5cbb4;
+}
+
+.world.theme-bricks.public-page .sound-bars i:nth-child(1) {
+  background: #e05b32;
+}
+
+.world.theme-bricks.public-page .sound-bars i:nth-child(2) {
+  background: #368fd6;
+}
+
+.world.theme-bricks.public-page .sound-bars i:nth-child(3) {
+  background: #e5a916;
+}
+
+/* Cream Plastic Scene Caption Plaque */
+.world.theme-bricks.public-page .scene-caption {
+  background: #f6efe0;
+  border: 2px solid #e4dac4;
+  border-radius: 14px;
+  padding: 10px 16px;
+  color: #33302b;
+  box-shadow:
+    0 6px 0 #cfc4ab,
+    0 12px 24px rgba(14, 35, 62, 0.32),
+    inset 0 2px 0 #ffffff;
+}
+
+.world.theme-bricks.public-page .scene-caption span {
+  font-weight: 700;
+  color: #33302b;
+}
+
+.world.theme-bricks.public-page .scene-caption small {
+  color: #6b6153;
+  font-weight: 600;
+}
+
+/* Plastic Sakura Blossom Petals */
+.world.theme-bricks.public-page .petals i {
+  background: #f7a5c2;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 2px 4px rgba(16, 40, 68, 0.22);
+}
+
+@media (max-width: 540px) {
+  .world.theme-bricks.public-page .scene-shade {
+    background: transparent;
+  }
+
+  .world.theme-bricks.public-page > .profile {
+    border-radius: 22px;
+    box-shadow:
+      0 9px 0 #d5cbb4,
+      0 18px 34px rgba(13, 35, 61, 0.38),
+      inset 0 2px 0 #ffffff;
+  }
+}

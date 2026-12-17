@@ -1,0 +1,553 @@
+/* Bold Pop Art Comic Book Theme */
+
+.theme-swatch.popart {
+  background: conic-gradient(#ffd43b 0 120deg, #1fb6ff 120deg 240deg, #ff3e7f 240deg 360deg);
+  border: 2px solid #111;
+}
+
+.world.theme-popart.public-page {
+  color: #111;
+}
+
+/* Transparent scene-shade so the Pop Art comic panels stay bright and vivid */
+.world.theme-popart.public-page .scene-shade {
+  background: transparent;
+}
+
+.world.theme-popart.public-page .grain {
+  opacity: 0.015;
+}
+
+/* Topbar comic controls */
+.world.theme-popart.public-page .wordmark {
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 700;
+  color: #ffd43b;
+  letter-spacing: -0.4px;
+  -webkit-text-stroke: 3.5px #111;
+  paint-order: stroke fill;
+  text-shadow: 3px 3px 0 #111;
+}
+
+.world.theme-popart.public-page .wordmark > span:first-child {
+  color: #ffd43b;
+  font-weight: 700;
+}
+
+.world.theme-popart.public-page .wordmark .wordmark-dot {
+  color: #ff4757;
+  -webkit-text-stroke: 3px #111;
+  paint-order: stroke fill;
+}
+
+.world.theme-popart.public-page .slow-note {
+  background: #fff8eb;
+  color: #111;
+  border: 2px solid #111;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-weight: 700;
+  box-shadow: 3px 3px 0 #111;
+}
+
+.world.theme-popart.public-page .slow-note > span {
+  background: #ff4757;
+  border: 1.5px solid #111;
+  width: 6px;
+  height: 6px;
+}
+
+.world.theme-popart.public-page .round-button {
+  background: #fff8eb;
+  color: #111;
+  border: 2.5px solid #111;
+  box-shadow: 3px 3px 0 #111;
+  transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+}
+
+.world.theme-popart.public-page .round-button:hover {
+  background: #ffd43b;
+  transform: translate(-1px, -2px);
+  box-shadow: 4px 5px 0 #111;
+}
+
+.world.theme-popart.public-page .round-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #111;
+}
+
+/* Crisp #fff8eb comic page card */
+.world.theme-popart.public-page > .profile {
+  background: #fff8eb;
+  color: #111;
+  border: 3px solid #111;
+  border-radius: 6px;
+  box-shadow: 7px 7px 0 #111;
+  backdrop-filter: none;
+}
+
+.world.theme-popart .phone-preview .profile {
+  background: #fff8eb;
+  color: #111;
+  border: 2.5px solid #111;
+  border-radius: 6px;
+  box-shadow: 5px 5px 0 #111;
+  padding: 18px 12px 16px;
+}
+
+/* Sunburst cyan/yellow halftone .profile-intro header */
+.world.theme-popart.public-page .profile-intro,
+.world.theme-popart .phone-preview .profile-intro {
+  position: relative;
+  isolation: isolate;
+}
+
+.world.theme-popart.public-page .profile-intro::before,
+.world.theme-popart .phone-preview .profile-intro::before {
+  content: '';
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  height: 215px;
+  z-index: -1;
+  border: 3px solid #111;
+  border-radius: 4px;
+  background-image:
+    radial-gradient(rgba(17, 17, 17, 0.14) 1.6px, transparent 1.6px),
+    repeating-conic-gradient(
+      from 0deg at 50% 42%,
+      #22c5ff 0deg 12deg,
+      #78e4ff 12deg 24deg,
+      #ffd43b 24deg 36deg
+    );
+  background-size: 9px 9px, 100% 100%;
+  box-shadow: 4px 4px 0 #111;
+}
+
+.world.theme-popart .phone-preview .profile-intro::before {
+  top: 24px;
+  height: 162px;
+  border-width: 2.5px;
+  box-shadow: 3px 3px 0 #111;
+}
+
+.world.theme-popart.public-page .eyebrow,
+.world.theme-popart .phone-preview .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  background: #ffd43b;
+  color: #111;
+  border: 2px solid #111;
+  border-radius: 4px;
+  padding: 5px 14px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  box-shadow: 3px 3px 0 #111;
+}
+
+.world.theme-popart .phone-preview .eyebrow {
+  padding: 4px 10px;
+  letter-spacing: 1.2px;
+  box-shadow: 2px 2px 0 #111;
+}
+
+.world.theme-popart.public-page .profile-intro .eyebrow {
+  margin-bottom: 24px;
+}
+
+.world.theme-popart .phone-preview .profile-intro .eyebrow {
+  margin-bottom: 16px;
+}
+
+.world.theme-popart.public-page .eyebrow > span,
+.world.theme-popart .phone-preview .eyebrow > span {
+  background: #ff4757;
+  border: 1.5px solid #111;
+  width: 6px;
+  height: 6px;
+}
+
+.world.theme-popart.public-page .avatar,
+.world.theme-popart .phone-preview .avatar {
+  background: #ffffff;
+  border: 3px solid #111;
+  box-shadow: 0 0 0 4px #ffd43b, 4px 4px 0 4px #111;
+}
+
+.world.theme-popart.public-page .online,
+.world.theme-popart .phone-preview .online {
+  background: #2ee66b;
+  border: 2.5px solid #111;
+  width: 14px;
+  height: 14px;
+}
+
+/* Comic yellow #ffd43b Fredoka h1 with crisp #111 outline */
+.world.theme-popart.public-page .profile h1,
+.world.theme-popart .phone-preview .profile h1 {
+  font-family: 'Fredoka', sans-serif;
+  color: #ffd43b;
+  font-weight: 700;
+  letter-spacing: -0.4px;
+  -webkit-text-stroke: 4px #111;
+  paint-order: stroke fill;
+  text-shadow: 3px 3px 0 #111;
+}
+
+.world.theme-popart .phone-preview .profile h1 {
+  -webkit-text-stroke: 3px #111;
+  text-shadow: 2px 2px 0 #111;
+}
+
+.world.theme-popart.public-page .handle,
+.world.theme-popart .phone-preview .handle {
+  display: inline-block;
+  background: #ffffff;
+  color: #111;
+  font-weight: 700;
+  padding: 3px 10px;
+  border: 2px solid #111;
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 #111;
+  margin-top: 8px;
+}
+
+/* Speech-bubble .bio */
+.world.theme-popart.public-page .bio,
+.world.theme-popart .phone-preview .bio {
+  position: relative;
+  display: inline-block;
+  max-width: 92%;
+  background: #ffffff;
+  color: #111;
+  font-weight: 600;
+  line-height: 1.65;
+  padding: 11px 18px;
+  border: 2.5px solid #111;
+  border-radius: 18px;
+  box-shadow: 3px 3px 0 #111;
+}
+
+.world.theme-popart .phone-preview .bio {
+  padding: 8px 12px;
+  border-width: 2px;
+  box-shadow: 2px 2px 0 #111;
+}
+
+.world.theme-popart.public-page .bio::before,
+.world.theme-popart .phone-preview .bio::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 10px solid #111;
+}
+
+.world.theme-popart.public-page .bio::after,
+.world.theme-popart .phone-preview .bio::after {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-bottom: 8px solid #ffffff;
+}
+
+.world.theme-popart.public-page .status,
+.world.theme-popart .phone-preview .status {
+  display: inline-flex;
+  background: #ffffff;
+  color: #111;
+  font-weight: 700;
+  border: 2px solid #111;
+  border-radius: 999px;
+  padding: 5px 13px;
+  box-shadow: 2px 2px 0 #111;
+  margin-top: 14px;
+}
+
+.world.theme-popart.public-page .status > span,
+.world.theme-popart .phone-preview .status > span {
+  background: #ff4757;
+  border: 1.5px solid #111;
+  box-shadow: none;
+  width: 6px;
+  height: 6px;
+}
+
+/* Section heading */
+.world.theme-popart.public-page .link-heading,
+.world.theme-popart .phone-preview .link-heading {
+  color: #111;
+  font-weight: 800;
+  font-size: 9px;
+  letter-spacing: 1.8px;
+  border-bottom: 2.5px solid #111;
+  padding-bottom: 10px;
+}
+
+.world.theme-popart.public-page .link-heading > span:last-child,
+.world.theme-popart .phone-preview .link-heading > span:last-child {
+  color: #111;
+  font-weight: 800;
+}
+
+.world.theme-popart.public-page .tiny-star,
+.world.theme-popart .phone-preview .tiny-star {
+  color: #ff4757;
+}
+
+/* Vivid halftone Pop Art link cards */
+.world.theme-popart.public-page .link-card,
+.world.theme-popart .phone-preview .link-card {
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #111;
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 #111;
+  backdrop-filter: none;
+  color: #111;
+  transition: transform 0.16s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.world.theme-popart .phone-preview .link-card {
+  border-width: 2.5px;
+  box-shadow: 3px 3px 0 #111;
+}
+
+.world.theme-popart.public-page .link-card::after,
+.world.theme-popart .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(17, 17, 17, 0.18) 1.7px, transparent 1.7px);
+  background-size: 8px 8px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 22%, rgba(0, 0, 0, 0.95) 75%);
+  mask-image: linear-gradient(90deg, transparent 22%, rgba(0, 0, 0, 0.95) 75%);
+}
+
+.world.theme-popart.public-page .link-card > *,
+.world.theme-popart .phone-preview .link-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Electric cyan */
+.world.theme-popart.public-page .link-card:nth-child(4n + 1),
+.world.theme-popart .phone-preview .link-card:nth-child(4n + 1),
+.world.theme-popart.public-page .link-card.featured:nth-child(4n + 1),
+.world.theme-popart .phone-preview .link-card.featured:nth-child(4n + 1) {
+  background: linear-gradient(105deg, #42c6ff 0%, #1fb6ff 100%);
+  border-color: #111;
+}
+
+/* Acid lime */
+.world.theme-popart.public-page .link-card:nth-child(4n + 2),
+.world.theme-popart .phone-preview .link-card:nth-child(4n + 2),
+.world.theme-popart.public-page .link-card.featured:nth-child(4n + 2),
+.world.theme-popart .phone-preview .link-card.featured:nth-child(4n + 2) {
+  background: linear-gradient(105deg, #cdf957 0%, #b8f227 100%);
+  border-color: #111;
+}
+
+/* Vivid purple */
+.world.theme-popart.public-page .link-card:nth-child(4n + 3),
+.world.theme-popart .phone-preview .link-card:nth-child(4n + 3),
+.world.theme-popart.public-page .link-card.featured:nth-child(4n + 3),
+.world.theme-popart .phone-preview .link-card.featured:nth-child(4n + 3) {
+  background: linear-gradient(105deg, #bd70ff 0%, #a94df7 100%);
+  border-color: #111;
+}
+
+/* Hot coral */
+.world.theme-popart.public-page .link-card:nth-child(4n + 4),
+.world.theme-popart .phone-preview .link-card:nth-child(4n + 4),
+.world.theme-popart.public-page .link-card.featured:nth-child(4n + 4),
+.world.theme-popart .phone-preview .link-card.featured:nth-child(4n + 4) {
+  background: linear-gradient(105deg, #ff8f6b 0%, #ff6c47 100%);
+  border-color: #111;
+}
+
+.world.theme-popart.public-page .link-card:hover,
+.world.theme-popart .phone-preview .link-card:hover {
+  transform: translate(-2px, -3px);
+  box-shadow: 6px 7px 0 #111;
+  border-color: #111;
+  filter: brightness(1.03);
+}
+
+.world.theme-popart.public-page .link-card:active,
+.world.theme-popart .phone-preview .link-card:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #111;
+}
+
+.world.theme-popart.public-page .link-icon,
+.world.theme-popart .phone-preview .link-icon {
+  background: #fff8eb;
+  color: #111;
+  border: 2.5px solid #111;
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 #111;
+}
+
+.world.theme-popart.public-page .featured-label,
+.world.theme-popart .phone-preview .featured-label {
+  color: #111;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.world.theme-popart.public-page .link-copy strong,
+.world.theme-popart .phone-preview .link-copy strong {
+  color: #111;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.world.theme-popart.public-page .link-copy small,
+.world.theme-popart .phone-preview .link-copy small {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.world.theme-popart.public-page .link-arrow,
+.world.theme-popart .phone-preview .link-arrow {
+  color: #111;
+  background: #fff8eb;
+  border: 2px solid #111;
+  border-radius: 6px;
+  padding: 4px;
+  width: 28px;
+  height: 28px;
+  box-shadow: 2px 2px 0 #111;
+}
+
+.world.theme-popart.public-page .link-card:hover .link-arrow,
+.world.theme-popart .phone-preview .link-card:hover .link-arrow {
+  color: #111;
+  background: #ffd43b;
+  transform: translate(2px, -2px);
+}
+
+/* Socials & Footer */
+.world.theme-popart.public-page .socials,
+.world.theme-popart .phone-preview .socials {
+  gap: 14px;
+  color: #111;
+}
+
+.world.theme-popart.public-page .socials a,
+.world.theme-popart .phone-preview .socials a {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  color: #111;
+  border: 2px solid #111;
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 #111;
+  transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease;
+}
+
+.world.theme-popart.public-page .socials a:hover,
+.world.theme-popart .phone-preview .socials a:hover {
+  color: #111;
+  background: #ffd43b;
+  transform: translate(-1px, -2px);
+  box-shadow: 3px 4px 0 #111;
+}
+
+.world.theme-popart.public-page footer,
+.world.theme-popart .phone-preview footer {
+  color: #222;
+}
+
+.world.theme-popart.public-page .footer-star,
+.world.theme-popart .phone-preview .footer-star {
+  color: #ff4757;
+  -webkit-text-stroke: 1px #111;
+  paint-order: stroke fill;
+}
+
+.world.theme-popart.public-page footer p,
+.world.theme-popart .phone-preview footer p {
+  font-weight: 700;
+  color: #111;
+}
+
+.world.theme-popart.public-page footer small,
+.world.theme-popart .phone-preview footer small {
+  color: #333;
+  font-weight: 700;
+}
+
+/* Floating ambient bar & scene caption */
+.world.theme-popart.public-page .ambient-bar {
+  background: #fff8eb;
+  color: #111;
+  border: 2.5px solid #111;
+  border-radius: 12px;
+  box-shadow: 4px 4px 0 #111;
+  backdrop-filter: none;
+  font-weight: 700;
+}
+
+.world.theme-popart.public-page .ambient-bar button {
+  color: #111;
+  font-weight: 700;
+}
+
+.world.theme-popart.public-page .ambient-divider {
+  background: #111;
+  width: 2px;
+}
+
+.world.theme-popart.public-page .sound-bars i {
+  background: #ff4757;
+}
+
+.world.theme-popart.public-page .scene-caption {
+  background: #fff8eb;
+  color: #111;
+  border: 2.5px solid #111;
+  border-radius: 12px;
+  padding: 10px 16px;
+  box-shadow: 4px 4px 0 #111;
+}
+
+.world.theme-popart.public-page .scene-caption span {
+  font-weight: 800;
+  color: #111;
+}
+
+.world.theme-popart.public-page .scene-caption small {
+  color: #333;
+  font-weight: 600;
+}
+
+/* Comic ink-outlined drifting petals */
+.world.theme-popart.public-page .petals i {
+  background: #ff85c0;
+  border: 1.5px solid #111;
+  width: 11px;
+  height: 7px;
+}
+
+@media (max-width: 540px) {
+  .world.theme-popart.public-page .scene-shade {
+    background: transparent;
+  }
+
+  .world.theme-popart.public-page > .profile {
+    box-shadow: 5px 5px 0 #111;
+  }
+}

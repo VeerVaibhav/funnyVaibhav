@@ -1,0 +1,430 @@
+/* Cyber Theme — Neon Cyberpunk Sakura Night */
+
+.theme-swatch.cyber {
+  background: linear-gradient(135deg, #3df5ff 0%, #8e63ff 52%, #ff63c3 100%);
+  box-shadow: 0 0 8px #3df5ff66;
+}
+
+.world.theme-cyber .scene-shade {
+  background:
+    linear-gradient(90deg, #0d0f241f, #12132933 35%, #12132938 65%, #0d0f241a),
+    linear-gradient(0deg, #0b0d207a, transparent 58%);
+}
+
+/* Top bar (public page only) */
+.world.theme-cyber.public-page .wordmark {
+  color: #f4f8ff;
+  text-shadow: 0 0 14px #4ceeff38;
+}
+
+.world.theme-cyber.public-page .wordmark .wordmark-dot {
+  color: #46f2ff;
+  text-shadow: 0 0 10px #46f2ffaa;
+}
+
+.world.theme-cyber.public-page .slow-note {
+  color: #c2c8e8;
+}
+
+.world.theme-cyber.public-page .slow-note > span {
+  background: #54f0ff;
+  box-shadow: 0 0 8px #54f0ffaa;
+}
+
+.world.theme-cyber.public-page .round-button {
+  border: 1px solid #52e8ff47;
+  background: #14173688;
+  color: #e4ecff;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 12px #3de8ff1a;
+}
+
+.world.theme-cyber.public-page .round-button:hover {
+  border-color: #54f0ff;
+  background: #1e254fcc;
+  color: #ffffff;
+  box-shadow: 0 0 18px #54f0ff4d;
+}
+
+.world.theme-cyber.public-page .round-button.is-active {
+  border-color: #54f0ff;
+  background: #233c63cc;
+  box-shadow: 0 0 16px #54f0ff55;
+}
+
+/* Translucent dark glass profile panel with glowing cyan-violet border */
+.world.theme-cyber.public-page > .profile,
+.world.theme-cyber .phone-preview .profile {
+  background:
+    radial-gradient(circle at 50% 10%, #3ad2ff22, transparent 46%) padding-box,
+    linear-gradient(#171934d4, #171934d4) padding-box,
+    linear-gradient(135deg, #4df3ffcc, #8f6bffaa 52%, #ff6ec7aa) border-box;
+  border: 1.5px solid transparent;
+  border-radius: 22px;
+  backdrop-filter: blur(22px);
+  box-shadow:
+    0 22px 64px #0607148f,
+    0 0 36px #3ceeff26,
+    0 0 56px #9661ff26,
+    inset 0 1px 0 #8ef6ff2e;
+}
+
+.world.theme-cyber .phone-preview .profile {
+  border-radius: 18px;
+  padding: 18px 12px 16px;
+}
+
+.world.theme-cyber.public-page .profile-intro .eyebrow,
+.world.theme-cyber .phone-preview .profile-intro .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #ffffff0a;
+  border: 1px solid #96b4ff33;
+  color: #cbd5f5;
+  margin-bottom: 22px;
+}
+
+.world.theme-cyber.public-page .eyebrow > span,
+.world.theme-cyber .phone-preview .eyebrow > span {
+  margin-right: 0;
+  background: #a5b4fc;
+  box-shadow: 0 0 8px #a5b4fcaa;
+}
+
+/* Rainbow neon-ring avatar */
+.world.theme-cyber.public-page .avatar,
+.world.theme-cyber .phone-preview .avatar {
+  border: 0;
+  padding: 3px;
+  background: conic-gradient(from 200deg, #3df5ff, #7c5cff, #ff63c3, #ffd166, #4ef7b8, #3df5ff);
+  box-shadow:
+    0 0 24px #3df5ff66,
+    0 0 40px #a766ff44;
+}
+
+.world.theme-cyber.public-page .avatar img,
+.world.theme-cyber.public-page .avatar svg,
+.world.theme-cyber .phone-preview .avatar img,
+.world.theme-cyber .phone-preview .avatar svg {
+  background: #141731;
+}
+
+.world.theme-cyber.public-page .online,
+.world.theme-cyber .phone-preview .online {
+  border-color: #171934;
+  background: #52f7b8;
+  box-shadow: 0 0 10px #52f7b8cc;
+}
+
+/* Glowing white-cyan h1 & profile copy */
+.world.theme-cyber.public-page .profile h1,
+.world.theme-cyber .phone-preview .profile h1 {
+  color: #f6faff;
+  font-weight: 500;
+  text-shadow:
+    0 0 16px #52f0ff99,
+    0 0 34px #38bdf84d;
+}
+
+.world.theme-cyber.public-page .handle,
+.world.theme-cyber .phone-preview .handle {
+  color: #9cb2e8;
+}
+
+.world.theme-cyber.public-page .bio,
+.world.theme-cyber .phone-preview .bio {
+  color: #d8dff6;
+}
+
+.world.theme-cyber.public-page .status,
+.world.theme-cyber .phone-preview .status {
+  border: 1px solid #e6b86a66;
+  background: #e6b86a14;
+  color: #f6e7c8;
+  box-shadow: 0 0 16px #e6b86a22;
+}
+
+.world.theme-cyber.public-page .status > span,
+.world.theme-cyber .phone-preview .status > span {
+  background: #ffd175;
+  box-shadow: 0 0 8px #ffd175cc;
+}
+
+/* Link section heading */
+.world.theme-cyber.public-page .link-heading,
+.world.theme-cyber .phone-preview .link-heading {
+  color: #b7c2e6;
+  border-bottom: 1px solid #6b76b836;
+}
+
+.world.theme-cyber.public-page .link-heading > span:last-child,
+.world.theme-cyber .phone-preview .link-heading > span:last-child {
+  color: #b7c2e6;
+}
+
+.world.theme-cyber.public-page .tiny-star,
+.world.theme-cyber .phone-preview .tiny-star {
+  color: #5cf2ff;
+  text-shadow: 0 0 8px #5cf2ffbb;
+}
+
+/* Per-card glowing neon glass borders */
+.world.theme-cyber.public-page .link-card,
+.world.theme-cyber .phone-preview .link-card {
+  border: 1.5px solid transparent;
+  border-radius: 14px;
+  backdrop-filter: blur(14px);
+}
+
+.world.theme-cyber.public-page .link-copy strong,
+.world.theme-cyber .phone-preview .link-copy strong {
+  color: #f4f7ff;
+}
+
+.world.theme-cyber.public-page .link-copy small,
+.world.theme-cyber .phone-preview .link-copy small {
+  color: #b9c2e0;
+}
+
+/* Card 1: Cyan / Violet */
+.world.theme-cyber.public-page .link-card:nth-child(4n + 1),
+.world.theme-cyber.public-page .link-card.featured:nth-child(4n + 1),
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 1),
+.world.theme-cyber .phone-preview .link-card.featured:nth-child(4n + 1) {
+  background:
+    linear-gradient(115deg, #1b3859a8, #24214ea8) padding-box,
+    linear-gradient(125deg, #4df3ffcc, #9970ffbb) border-box;
+  box-shadow:
+    0 0 24px #3ce8ff2b,
+    inset 0 1px 0 #82f6ff2e;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 1):hover,
+.world.theme-cyber.public-page .link-card.featured:nth-child(4n + 1):hover,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 1):hover,
+.world.theme-cyber .phone-preview .link-card.featured:nth-child(4n + 1):hover {
+  background:
+    linear-gradient(115deg, #21456ec9, #2b275ec9) padding-box,
+    linear-gradient(125deg, #6ef7ffea, #b18effea) border-box;
+  box-shadow:
+    0 8px 30px #3ce8ff44,
+    0 0 28px #9970ff33,
+    inset 0 1px 0 #9cf8ff44;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 1) .link-icon,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 1) .link-icon {
+  background: #234b6d66;
+  border: 1px solid #4df3ff88;
+  color: #75f6ff;
+  box-shadow: 0 0 12px #4df3ff33;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 1) .featured-label,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 1) .featured-label {
+  color: #84f6ff;
+  text-shadow: 0 0 8px #4df3ff66;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 1) .link-arrow,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 1) .link-arrow {
+  color: #75f6ff;
+}
+
+/* Card 2: Emerald / Mint-Teal */
+.world.theme-cyber.public-page .link-card:nth-child(4n + 2),
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 2) {
+  background:
+    linear-gradient(115deg, #163a45a8, #1a2844a8) padding-box,
+    linear-gradient(125deg, #4bf2bcaa, #36c9d9aa) border-box;
+  box-shadow:
+    0 0 20px #4bf2bc22,
+    inset 0 1px 0 #7bffd624;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 2):hover,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 2):hover {
+  background:
+    linear-gradient(115deg, #1c4a58c9, #203254c9) padding-box,
+    linear-gradient(125deg, #68ffcee6, #52e2f2e6) border-box;
+  box-shadow:
+    0 8px 28px #4bf2bc3b,
+    inset 0 1px 0 #94ffe03d;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 2) .link-icon,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 2) .link-icon {
+  background: #1a4b4666;
+  border: 1px solid #4bf2bc80;
+  color: #6af8c9;
+  box-shadow: 0 0 12px #4bf2bc2e;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 2) .link-arrow,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 2) .link-arrow {
+  color: #6af8c9;
+}
+
+/* Card 3: Violet */
+.world.theme-cyber.public-page .link-card:nth-child(4n + 3),
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 3) {
+  background:
+    linear-gradient(115deg, #272054a8, #1e1a3ea8) padding-box,
+    linear-gradient(125deg, #9d75ffbb, #c07cff99) border-box;
+  box-shadow:
+    0 0 20px #9d75ff24,
+    inset 0 1px 0 #bda0ff24;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 3):hover,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 3):hover {
+  background:
+    linear-gradient(115deg, #32286bc9, #25204ec9) padding-box,
+    linear-gradient(125deg, #b594ffe6, #d499ffe6) border-box;
+  box-shadow:
+    0 8px 28px #9d75ff3d,
+    inset 0 1px 0 #d0baff3d;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 3) .link-icon,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 3) .link-icon {
+  background: #36276866;
+  border: 1px solid #9d75ff88;
+  color: #bfa0ff;
+  box-shadow: 0 0 12px #9d75ff33;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 3) .link-arrow,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 3) .link-arrow {
+  color: #bfa0ff;
+}
+
+/* Card 4: Coral-Pink */
+.world.theme-cyber.public-page .link-card:nth-child(4n + 4),
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 4) {
+  background:
+    linear-gradient(115deg, #3c203aa8, #221b3ca8) padding-box,
+    linear-gradient(125deg, #ff7490bb, #ff9b7099) border-box;
+  box-shadow:
+    0 0 20px #ff749024,
+    inset 0 1px 0 #ffa2b624;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 4):hover,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 4):hover {
+  background:
+    linear-gradient(115deg, #4b2749c9, #2b214bc9) padding-box,
+    linear-gradient(125deg, #ff8fa6e6, #ffb28ce6) border-box;
+  box-shadow:
+    0 8px 28px #ff74903d,
+    inset 0 1px 0 #ffb8c73d;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 4) .link-icon,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 4) .link-icon {
+  background: #58273e66;
+  border: 1px solid #ff749088;
+  color: #ff94aa;
+  box-shadow: 0 0 12px #ff749033;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 4) .link-arrow,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 4) .link-arrow {
+  color: #ff94aa;
+}
+
+.world.theme-cyber.public-page .link-card:hover .link-arrow,
+.world.theme-cyber .phone-preview .link-card:hover .link-arrow {
+  color: #ffffff;
+}
+
+/* Socials & Footer */
+.world.theme-cyber.public-page .socials,
+.world.theme-cyber .phone-preview .socials {
+  color: #b5c2e6;
+}
+
+.world.theme-cyber.public-page .socials a:hover,
+.world.theme-cyber .phone-preview .socials a:hover {
+  color: #6df4ff;
+  filter: drop-shadow(0 0 8px #54f0ff99);
+}
+
+.world.theme-cyber.public-page footer,
+.world.theme-cyber .phone-preview footer {
+  color: #aeb8dc;
+}
+
+.world.theme-cyber.public-page .footer-star,
+.world.theme-cyber .phone-preview .footer-star {
+  color: #6cf3ff;
+  text-shadow: 0 0 10px #6cf3ff99;
+}
+
+.world.theme-cyber.public-page footer small,
+.world.theme-cyber .phone-preview footer small {
+  color: #8c96be;
+}
+
+/* Glowing neon ambient bar (public page only) */
+.world.theme-cyber.public-page .ambient-bar {
+  background:
+    linear-gradient(#131736d4, #131736d4) padding-box,
+    linear-gradient(120deg, #49f0ffaa, #9a6eff99) border-box;
+  border: 1.5px solid transparent;
+  backdrop-filter: blur(14px);
+  color: #ced8f6;
+  box-shadow:
+    0 0 22px #42eaff33,
+    0 0 32px #9a6eff24;
+}
+
+.world.theme-cyber.public-page .ambient-bar button {
+  color: #eef6ff;
+}
+
+.world.theme-cyber.public-page .ambient-divider {
+  background: #6fdfff44;
+}
+
+.world.theme-cyber.public-page .sound-bars i {
+  background: #52f3ff;
+  box-shadow: 0 0 6px #52f3ffaa;
+}
+
+/* Bottom-right scene caption & side poem (public page only) */
+.world.theme-cyber.public-page .scene-caption {
+  color: #d6dcf5;
+  text-shadow: 0 2px 12px #090b1ce6;
+}
+
+.world.theme-cyber.public-page .scene-caption small {
+  color: #aeb8dc;
+}
+
+.world.theme-cyber.public-page .side-poem {
+  color: #e4e9ff;
+}
+
+.world.theme-cyber.public-page .side-poem p {
+  color: #eef4ff;
+  text-shadow: 0 0 16px #52f3ff33;
+}
+
+.world.theme-cyber.public-page .side-poem i {
+  color: #b5c0e8;
+}
+
+/* Pink & Cyan neon petals (public page only) */
+.world.theme-cyber.public-page .petals i:nth-child(odd) {
+  background: radial-gradient(circle at 35% 35%, #ffd6f0, #ff6ec7);
+  box-shadow: 0 0 9px #ff6ec799;
+}
+
+.world.theme-cyber.public-page .petals i:nth-child(even) {
+  background: radial-gradient(circle at 35% 35%, #d6fbff, #42efff);
+  box-shadow: 0 0 9px #42efff99;
+}

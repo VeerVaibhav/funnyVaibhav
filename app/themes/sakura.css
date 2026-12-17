@@ -1,0 +1,453 @@
+.theme-swatch.sakura {
+  background: linear-gradient(135deg, #fce2ea 0%, #f5afc4 55%, #f9d5b8 100%);
+  border: 1px solid #e6a8b9;
+}
+
+.world.theme-sakura.public-page {
+  color: #5c464b;
+  font-family: 'Nunito', 'DM Sans', sans-serif;
+  background: linear-gradient(180deg, #f4d8e2 0%, #fde4d2 55%, #f5d8dc 100%);
+}
+
+.world.theme-sakura.public-page button:focus-visible,
+.world.theme-sakura.public-page a:focus-visible {
+  outline-color: #d47c94;
+}
+
+.world.theme-sakura.public-page .scene-shade {
+  background:
+    radial-gradient(circle at 50% 44%, #fffaf71a 0%, #fffaf700 58%),
+    linear-gradient(180deg, #fff5f712 0%, #ffffff00 45%, #f9e6ea18 100%);
+}
+
+.world.theme-sakura.public-page .grain {
+  opacity: 0.018;
+}
+
+.world.theme-sakura.public-page .loading {
+  color: #7a4c56;
+}
+
+/* Topbar */
+.world.theme-sakura.public-page .wordmark {
+  color: #6b3e49;
+  font-family: 'Nunito', 'Outfit', sans-serif;
+  font-weight: 700;
+  text-shadow: 0 1px 10px #fff7f4cc;
+}
+
+.world.theme-sakura.public-page .wordmark .wordmark-dot {
+  color: #d97c96;
+}
+
+.world.theme-sakura.public-page .slow-note {
+  color: #6e4852;
+  text-shadow: 0 1px 8px #fff7f4cc;
+}
+
+.world.theme-sakura.public-page .slow-note > span {
+  background: #d9849c;
+}
+
+.world.theme-sakura.public-page .round-button {
+  background: #fff9f7cc;
+  border-color: #e6bac6a6;
+  color: #6f444f;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 14px #b87c8d1f;
+}
+
+.world.theme-sakura.public-page .round-button:hover {
+  background: #ffffffeb;
+  border-color: #d6859b;
+  color: #542f38;
+}
+
+.world.theme-sakura.public-page .round-button.is-active {
+  background: color-mix(in srgb, var(--accent) 22%, #fff8f6);
+  border-color: #d6859b;
+  color: #542f38;
+}
+
+/* Frosted Pearl-Blush Profile Card (Public Page & Admin Phone Preview) */
+.world.theme-sakura.public-page > .profile,
+.world.theme-sakura .phone-preview .profile {
+  color: #5c464b;
+  font-family: 'Nunito', 'DM Sans', sans-serif;
+  background: #fffaf8eb;
+  background-image: radial-gradient(circle at 50% 8%, #fce7ee66 0%, #fffaf800 52%);
+  border: 1px solid #eabec980;
+  border-radius: 26px;
+  backdrop-filter: blur(22px);
+  box-shadow:
+    0 22px 60px #c484962b,
+    0 4px 20px #eabec938,
+    inset 0 1px 0 #ffffff;
+}
+
+.world.theme-sakura .phone-preview .profile {
+  border-radius: 20px;
+  padding: 18px 14px 16px;
+}
+
+.world.theme-sakura.public-page .profile-intro .eyebrow,
+.world.theme-sakura .phone-preview .profile-intro .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  margin-bottom: 24px;
+  border-radius: 999px;
+  background: #fdf0f4cc;
+  border: 1px solid #eabec988;
+  color: #8c5965;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.world.theme-sakura .phone-preview .profile-intro .eyebrow {
+  padding: 4px 10px;
+  margin-bottom: 14px;
+  font-size: 6px;
+  gap: 5px;
+}
+
+.world.theme-sakura.public-page .profile-intro .eyebrow > span,
+.world.theme-sakura .phone-preview .profile-intro .eyebrow > span {
+  background: #df8da4;
+  margin-right: 0;
+}
+
+.world.theme-sakura.public-page .profile-intro .eyebrow::before,
+.world.theme-sakura.public-page .profile-intro .eyebrow::after,
+.world.theme-sakura .phone-preview .profile-intro .eyebrow::before,
+.world.theme-sakura .phone-preview .profile-intro .eyebrow::after {
+  content: '';
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  background: center / contain no-repeat
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23f4a7bc' stroke='%23d87a95' stroke-width='1'%3E%3Cpath d='M12 10C10 6 8 2 11 1c1 0 1 1.5 1 1.5S12 1 13 1c3 1 1 5-1 9Z'/%3E%3Cpath d='M12 10C10 6 8 2 11 1c1 0 1 1.5 1 1.5S12 1 13 1c3 1 1 5-1 9Z' transform='rotate(72 12 12)'/%3E%3Cpath d='M12 10C10 6 8 2 11 1c1 0 1 1.5 1 1.5S12 1 13 1c3 1 1 5-1 9Z' transform='rotate(144 12 12)'/%3E%3Cpath d='M12 10C10 6 8 2 11 1c1 0 1 1.5 1 1.5S12 1 13 1c3 1 1 5-1 9Z' transform='rotate(216 12 12)'/%3E%3Cpath d='M12 10C10 6 8 2 11 1c1 0 1 1.5 1 1.5S12 1 13 1c3 1 1 5-1 9Z' transform='rotate(288 12 12)'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='2.1' fill='%23f5d08a'/%3E%3C/svg%3E");
+}
+
+.world.theme-sakura.public-page .avatar,
+.world.theme-sakura .phone-preview .avatar {
+  border: 3px solid #f4cfd9;
+  background: #fbe8ee;
+  box-shadow:
+    0 0 0 4px #fff8f5,
+    0 10px 28px #d494a638;
+}
+
+.world.theme-sakura.public-page .online,
+.world.theme-sakura .phone-preview .online {
+  border-color: #fffaf8;
+  background: #89c491;
+}
+
+.world.theme-sakura.public-page .profile h1,
+.world.theme-sakura .phone-preview .profile h1 {
+  color: #7a4c56;
+  font-family: 'Nunito', 'Outfit', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+.world.theme-sakura.public-page .handle,
+.world.theme-sakura .phone-preview .handle {
+  color: #936872;
+}
+
+.world.theme-sakura.public-page .bio,
+.world.theme-sakura .phone-preview .bio {
+  color: #5c464b;
+}
+
+.world.theme-sakura.public-page .status,
+.world.theme-sakura .phone-preview .status {
+  background: #fceef2;
+  border-color: #e9bcc899;
+  color: #784f59;
+  padding: 6px 14px;
+  font-size: 10px;
+}
+
+.world.theme-sakura.public-page .status > span,
+.world.theme-sakura .phone-preview .status > span {
+  background: #de7f96;
+  box-shadow: 0 0 6px #de7f9666;
+}
+
+/* Link Section Heading */
+.world.theme-sakura.public-page .link-heading,
+.world.theme-sakura .phone-preview .link-heading {
+  color: #8f6c74;
+  border-bottom: 1px solid #e9c7d088;
+  padding-bottom: 11px;
+}
+
+.world.theme-sakura.public-page .link-heading > span:last-child,
+.world.theme-sakura .phone-preview .link-heading > span:last-child {
+  color: #8f6c74;
+}
+
+.world.theme-sakura.public-page .tiny-star,
+.world.theme-sakura .phone-preview .tiny-star {
+  color: #d97c95;
+}
+
+/* Delicate Pastel Blossom Link Cards */
+.world.theme-sakura.public-page .link-card,
+.world.theme-sakura .phone-preview .link-card {
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid #eabec999;
+  background: #fcebf0;
+  box-shadow: 0 4px 16px #c98c9d17;
+  backdrop-filter: blur(10px);
+}
+
+.world.theme-sakura.public-page .link-card::after,
+.world.theme-sakura .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  width: 34px;
+  height: 34px;
+  opacity: 0.42;
+  pointer-events: none;
+  background: center / contain no-repeat
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 36 36' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23f7b9cb' opacity='0.85'%3E%3Cpath d='M18 14C15 8 13 3 16.8 1.8c1-.2 1.2 1.4 1.2 1.4s.2-1.6 1.2-1.4C23 3 21 8 18 14Z'/%3E%3Cpath d='M18 14C15 8 13 3 16.8 1.8c1-.2 1.2 1.4 1.2 1.4s.2-1.6 1.2-1.4C23 3 21 8 18 14Z' transform='rotate(72 18 18)'/%3E%3Cpath d='M18 14C15 8 13 3 16.8 1.8c1-.2 1.2 1.4 1.2 1.4s.2-1.6 1.2-1.4C23 3 21 8 18 14Z' transform='rotate(144 18 18)'/%3E%3Cpath d='M18 14C15 8 13 3 16.8 1.8c1-.2 1.2 1.4 1.2 1.4s.2-1.6 1.2-1.4C23 3 21 8 18 14Z' transform='rotate(216 18 18)'/%3E%3Cpath d='M18 14C15 8 13 3 16.8 1.8c1-.2 1.2 1.4 1.2 1.4s.2-1.6 1.2-1.4C23 3 21 8 18 14Z' transform='rotate(288 18 18)'/%3E%3C/g%3E%3Ccircle cx='18' cy='18' r='2.5' fill='%23f2c47e'/%3E%3C/svg%3E");
+}
+
+.world.theme-sakura.public-page .link-card.featured,
+.world.theme-sakura .phone-preview .link-card.featured {
+  box-shadow: 0 7px 22px #d48fa324;
+}
+
+/* 1: Blush Rose */
+.world.theme-sakura.public-page .link-card:nth-child(4n + 1),
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 1) {
+  background: linear-gradient(118deg, #fdf3f6 0%, #fcebf0 100%);
+  border-color: #e9bac7b3;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 1) .link-icon,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 1) .link-icon {
+  background: #fff9fbe6;
+  border-color: #e9bac799;
+  color: #627d9b;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 1):hover,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 1):hover {
+  background: linear-gradient(118deg, #fff8fa 0%, #fae1e8 100%);
+  border-color: #dc94a8;
+}
+
+/* 2: Spring Sage */
+.world.theme-sakura.public-page .link-card:nth-child(4n + 2),
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 2) {
+  background: linear-gradient(118deg, #f5faf4 0%, #edf5ec 100%);
+  border-color: #c2dbc1b3;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 2) .link-icon,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 2) .link-icon {
+  background: #fafdf9e6;
+  border-color: #c2dbc199;
+  color: #5f8e69;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 2):hover,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 2):hover {
+  background: linear-gradient(118deg, #f9fcf8 0%, #e1efe0 100%);
+  border-color: #96be95;
+}
+
+/* 3: Lilac Mist */
+.world.theme-sakura.public-page .link-card:nth-child(4n + 3),
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 3) {
+  background: linear-gradient(118deg, #f8f5fc 0%, #f2ecf9 100%);
+  border-color: #d3c5e6b3;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 3) .link-icon,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 3) .link-icon {
+  background: #fcfaffe6;
+  border-color: #d3c5e699;
+  color: #7c6ba3;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 3):hover,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 3):hover {
+  background: linear-gradient(118deg, #fbf9fe 0%, #e9dff5 100%);
+  border-color: #b49fd2;
+}
+
+/* 4: Warm Petal */
+.world.theme-sakura.public-page .link-card:nth-child(4n + 4),
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 4) {
+  background: linear-gradient(118deg, #fef7f2 0%, #fdf0e8 100%);
+  border-color: #ecc9bab3;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 4) .link-icon,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 4) .link-icon {
+  background: #fffbf8e6;
+  border-color: #ecc9ba99;
+  color: #b37366;
+}
+
+.world.theme-sakura.public-page .link-card:nth-child(4n + 4):hover,
+.world.theme-sakura .phone-preview .link-card:nth-child(4n + 4):hover {
+  background: linear-gradient(118deg, #fffaf6 0%, #fae4d7 100%);
+  border-color: #dba18d;
+}
+
+.world.theme-sakura.public-page .link-card:hover,
+.world.theme-sakura .phone-preview .link-card:hover {
+  transform: translateY(-3px) scale(1.008);
+  box-shadow: 0 10px 26px #c484962b;
+}
+
+.world.theme-sakura.public-page .link-icon,
+.world.theme-sakura .phone-preview .link-icon {
+  border-radius: 11px;
+  box-shadow: 0 2px 8px #b584911a;
+}
+
+.world.theme-sakura.public-page .featured-label,
+.world.theme-sakura .phone-preview .featured-label {
+  color: #9e5f6e;
+  font-weight: 700;
+}
+
+.world.theme-sakura.public-page .link-copy strong,
+.world.theme-sakura .phone-preview .link-copy strong {
+  color: #4f383e;
+  font-weight: 700;
+}
+
+.world.theme-sakura.public-page .link-copy small,
+.world.theme-sakura .phone-preview .link-copy small {
+  color: #775d63;
+}
+
+.world.theme-sakura.public-page .link-arrow,
+.world.theme-sakura .phone-preview .link-arrow {
+  color: #a37480;
+}
+
+.world.theme-sakura.public-page .link-card:hover .link-arrow,
+.world.theme-sakura .phone-preview .link-card:hover .link-arrow {
+  color: #6b3e49;
+}
+
+/* Socials & Footer */
+.world.theme-sakura.public-page .socials,
+.world.theme-sakura .phone-preview .socials {
+  color: #8c646d;
+}
+
+.world.theme-sakura.public-page .socials a:hover,
+.world.theme-sakura .phone-preview .socials a:hover {
+  color: #5c3741;
+}
+
+.world.theme-sakura.public-page footer,
+.world.theme-sakura .phone-preview footer {
+  color: #7a5861;
+}
+
+.world.theme-sakura.public-page .footer-star,
+.world.theme-sakura .phone-preview .footer-star {
+  color: #d97c95;
+}
+
+.world.theme-sakura.public-page footer small,
+.world.theme-sakura .phone-preview footer small {
+  color: #987a82;
+}
+
+/* Frosted Light Ambient Bar */
+.world.theme-sakura.public-page .ambient-bar {
+  background: #fff8f5d9;
+  border-color: #e7bcc88c;
+  color: #6b4b53;
+  box-shadow: 0 8px 24px #a6707f1f;
+  backdrop-filter: blur(14px);
+}
+
+.world.theme-sakura.public-page .ambient-bar button {
+  color: #5c3e46;
+}
+
+.world.theme-sakura.public-page .ambient-divider {
+  background: #d9aeb980;
+}
+
+.world.theme-sakura.public-page .sound-bars i {
+  background: #d47c94;
+}
+
+/* Readable Plum Scene Caption */
+.world.theme-sakura.public-page .scene-caption {
+  color: #5e3b44;
+  text-shadow: 0 1px 10px #fff8f5eb;
+}
+
+.world.theme-sakura.public-page .scene-caption small {
+  color: #754f59;
+}
+
+/* Soft Pink Sakura Petals */
+.world.theme-sakura.public-page .petals i {
+  width: 11px;
+  height: 7px;
+  border-radius: 85% 0 85% 18%;
+  background: linear-gradient(135deg, #ffe2eb 0%, #f5a6bd 100%);
+  box-shadow: 0 1px 4px #d47e9738;
+  animation-name: sakura-petal-fall;
+}
+
+.world.theme-sakura.public-page .petals i:nth-child(2n) {
+  width: 9px;
+  height: 6px;
+  background: linear-gradient(135deg, #fff0f4 0%, #f9bed0 100%);
+}
+
+.world.theme-sakura.public-page .petals i:nth-child(3n) {
+  width: 12px;
+  height: 7px;
+  background: linear-gradient(135deg, #fbd2de 0%, #ef96b0 100%);
+}
+
+@keyframes sakura-petal-fall {
+  0% {
+    transform: translate(0, -10px) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.85;
+  }
+  88% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate(var(--drift), 110vh) rotate(420deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .world.theme-sakura.public-page .scene-shade {
+    background: linear-gradient(180deg, #fff5f71a 0%, #ffffff00 48%, #f8e5ea22 100%);
+  }
+
+  .world.theme-sakura.public-page > .profile {
+    border-radius: 22px;
+  }
+}

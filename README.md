@@ -1,26 +1,26 @@
 # Vaibhav’s link space
 
-Anime-inspired link page with Sakuga VFX, a customizable profile, and a password-protected `/admin` editor. Profiles, sessions, and login attempts are stored in Supabase Postgres. Credentials stay on the server.
+Anime-inspired link page with Sakuga VFX, a customizable profile, and a password-protected `/admin` editor. Profiles, sessions, and login attempts are stored in Neon Postgres. Credentials stay on the server.
 
 ## Local setup
 
 1. `npm ci`
-2. Create `.env` with `SUPABASE_URL` and `SUPABASE_SECRET_KEY` (or `SUPABASE_SERVICE_ROLE_KEY`).
-3. Apply `supabase/migrations/001_storage.sql` in the Supabase SQL editor. Alternatively, set `SUPABASE_DB_PASSWORD` in `.env` and run `node --env-file=.env scripts/setup-supabase.mjs`.
+2. Create `.env` with `DATABASE_URL` (your Neon Postgres connection string).
+3. Apply `db/migrations/001_storage.sql` in the Neon SQL editor, or run `node --env-file=.env scripts/setup-neon.mjs`.
 4. `npm run build:vercel`
 5. `npm run start:vercel`
 
-The supplied local `.env` is ignored by Git. It also contains the database password, publishable key, anon key, and legacy service-role key for your records. Runtime storage only needs the project URL and server secret key. Never expose the secret key, service-role key, or database password through NEXT_PUBLIC_ variables.
+The supplied local `.env` is ignored by Git and contains your `DATABASE_URL`. Never expose `DATABASE_URL` through `NEXT_PUBLIC_` variables.
 
-The migration enables RLS and denies direct access to anon/authenticated roles. Server-side routes use the secret key; public visitors read the profile through `/api/settings`. Sessions use hashed opaque tokens and HttpOnly cookies, expire after 24 hours, and login attempts are rate limited.
+Server-side routes query Neon Postgres directly via `@neondatabase/serverless`; public visitors read the profile through `/api/settings`. Sessions use hashed opaque tokens and HttpOnly cookies, expire after 24 hours, and login attempts are rate limited.
 
 ## Vercel deployment
 
 Import the repository with the root set to the directory containing `package.json`. `vercel.json` selects Next.js, build command `npm run build:vercel`, and output directory `.next`. Remove conflicting dashboard overrides.
 
-Add `SUPABASE_URL` and `SUPABASE_SECRET_KEY` in Vercel Project Settings → Environment Variables for your deployment environment, then redeploy. The ignored local `.env` is not uploaded by Git. The public page shows the default profile if storage variables are missing; admin login explains the missing configuration.
+Add `DATABASE_URL` in Vercel Project Settings → Environment Variables for your deployment environment, then redeploy. The ignored local `.env` is not uploaded by Git. The public page shows the default profile if `DATABASE_URL` is missing; admin login explains the missing configuration.
 
-The Supabase database has been initialized with the tables in `supabase/migrations/001_storage.sql`. Existing Cloudflare data is separate and is not automatically transferred. The configured default profile includes your full name, profile picture, and five links with LinkedIn highlighted.
+The Neon database has been initialized with the tables in `db/migrations/001_storage.sql`. Existing Cloudflare data is separate and is not automatically transferred. The configured default profile includes your full name, profile picture, and five links with LinkedIn highlighted.
 
 ## Editing and checks
 
@@ -28,7 +28,7 @@ Use `/admin` to customize the profile, link titles/descriptions/destinations/ico
 
 `npm run build:vercel` builds and type-checks the Vercel app. Set `TEST_ADMIN_PASSWORD` and run `node scripts/check-api.mjs` against a server on port 5173 to verify login, URL validation, origin checks, saving, and logout. The check restores the profile after testing.
 
-The original Vinext renderer remains available with `npm run dev` and `npm run build`; application storage uses Supabase on both targets.
+The original Vinext renderer remains available with `npm run dev` and `npm run build`; application storage uses Neon Postgres on both targets.
 
 ## Attribution
 

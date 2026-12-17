@@ -1,0 +1,554 @@
+/* Theme: gadget — Sky-Blue Future Robot Cat / Doraemon */
+
+.theme-swatch.gadget {
+  background:
+    radial-gradient(circle at 66% 32%, #ffe066 0 22%, #c9860a 23% 27%, transparent 28%),
+    linear-gradient(145deg, #4db3ff 0 54%, #e5474e 54% 66%, #fffdf7 66%);
+  border: 1.5px solid #2b8be0;
+}
+
+.world.theme-gadget .scene-shade {
+  background: transparent;
+}
+
+.world.theme-gadget .petals i {
+  background: linear-gradient(135deg, #ffe0ec, #ff9dc1);
+  border: 1px solid rgba(226, 91, 136, 0.35);
+}
+
+/* Public Page Topbar */
+.world.theme-gadget.public-page .topbar {
+  color: #163d66;
+}
+
+.world.theme-gadget.public-page .wordmark {
+  font-family: 'Fredoka', 'Outfit', sans-serif;
+  color: #ffffff;
+  font-weight: 700;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #266fb8;
+  text-shadow:
+    -1.5px -1.5px 0 #266fb8,
+     1.5px -1.5px 0 #266fb8,
+    -1.5px  1.5px 0 #266fb8,
+     1.5px  1.5px 0 #266fb8,
+     0 3px 10px rgba(24, 78, 138, 0.32);
+}
+
+.world.theme-gadget.public-page .wordmark .wordmark-dot {
+  color: #ffd54f;
+  -webkit-text-stroke: 3px #8c5d06;
+}
+
+.world.theme-gadget.public-page .slow-note {
+  color: #1d4e80;
+  font-weight: 600;
+  background: rgba(255, 253, 247, 0.9);
+  border: 1.5px solid rgba(43, 139, 224, 0.55);
+  border-radius: 999px;
+  padding: 6px 13px;
+  box-shadow: 0 3px 10px rgba(24, 78, 138, 0.14);
+}
+
+.world.theme-gadget.public-page .slow-note > span {
+  background: #e5474e;
+}
+
+.world.theme-gadget.public-page .round-button {
+  background: rgba(255, 253, 247, 0.92);
+  border: 2px solid #2b8be0;
+  color: #1d5d9e;
+  box-shadow: 0 3px 10px rgba(24, 78, 138, 0.16);
+}
+
+.world.theme-gadget.public-page .round-button:hover {
+  background: #ffffff;
+  border-color: #1d64ad;
+  color: #124375;
+}
+
+.world.theme-gadget.public-page .round-button:focus-visible,
+.world.theme-gadget.public-page .link-card:focus-visible,
+.world.theme-gadget.public-page .socials a:focus-visible,
+.world.theme-gadget.public-page .ambient-bar button:focus-visible {
+  outline: 2.5px solid #ffd54f;
+  outline-offset: 4px;
+}
+
+/* Main Profile Card (Public & Admin Phone Preview) */
+.world.theme-gadget.public-page > .profile {
+  position: relative;
+  overflow: hidden;
+  background: #fffdf7f7;
+  border: 3px solid #2b8be0;
+  border-radius: 24px;
+  box-shadow:
+    0 20px 46px rgba(21, 74, 130, 0.22),
+    0 0 0 5px rgba(255, 253, 247, 0.5);
+  backdrop-filter: blur(10px);
+  color: #2e3746;
+}
+
+.world.theme-gadget .phone-preview {
+  border-color: #2b8be0;
+}
+
+.world.theme-gadget .phone-preview .profile {
+  position: relative;
+  overflow: hidden;
+  background: #fffdf7f7;
+  border: 2.5px solid #2b8be0;
+  border-radius: 20px;
+  padding: 22px 12px 16px;
+  color: #2e3746;
+  box-shadow: 0 12px 28px rgba(21, 74, 130, 0.22);
+}
+
+/* Red & Blue Collar Stripe Across Top of Card */
+.world.theme-gadget.public-page > .profile::before,
+.world.theme-gadget .phone-preview .profile::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 9px;
+  background: linear-gradient(180deg, #2b8be0 0 4.5px, #e5474e 4.5px 9px);
+  border-bottom: 1.5px solid rgba(46, 55, 70, 0.12);
+}
+
+/* Eyebrow Ribbon */
+.world.theme-gadget.public-page .profile-intro .eyebrow,
+.world.theme-gadget .phone-preview .profile-intro .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+  margin-bottom: 20px;
+  padding: 6px 16px;
+  background: #2b8be0;
+  color: #fffdf7;
+  border: 2px solid #1d5d9e;
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+  box-shadow: 0 3px 0 #e5474e;
+}
+
+.world.theme-gadget.public-page .eyebrow > span,
+.world.theme-gadget .phone-preview .eyebrow > span {
+  background: #ffd54f;
+  width: 6px;
+  height: 6px;
+  margin-right: 0;
+}
+
+/* Avatar with Red Collar & Golden Bell */
+.world.theme-gadget.public-page .avatar,
+.world.theme-gadget .phone-preview .avatar {
+  border: 4px solid #e5474e;
+  background: #fffdf7;
+  padding: 3px;
+  box-shadow:
+    0 0 0 3px #2b8be0,
+    0 8px 20px rgba(38, 111, 184, 0.24);
+}
+
+.world.theme-gadget.public-page .online,
+.world.theme-gadget .phone-preview .online {
+  width: 18px;
+  height: 18px;
+  bottom: -4px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  border: 2px solid #8c5d06;
+  background: radial-gradient(circle at 35% 32%, #fff8b0 0%, #ffd54f 58%, #d99616 100%);
+  box-shadow: 0 2px 6px rgba(46, 55, 70, 0.28);
+}
+
+/* White Fredoka H1 with #266fb8 Outline */
+.world.theme-gadget.public-page .profile h1,
+.world.theme-gadget .phone-preview .profile h1 {
+  font-family: 'Fredoka', 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 38px;
+  letter-spacing: -0.4px;
+  color: #ffffff;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 6px #266fb8;
+  text-shadow:
+    -2px -2px 0 #266fb8,
+     2px -2px 0 #266fb8,
+    -2px  2px 0 #266fb8,
+     2px  2px 0 #266fb8,
+     0 4px 0 #1b4f87;
+}
+
+.world.theme-gadget .phone-preview .profile h1 {
+  font-size: 27px;
+  -webkit-text-stroke: 4.5px #266fb8;
+}
+
+.world.theme-gadget.public-page .handle,
+.world.theme-gadget .phone-preview .handle {
+  color: #266fb8;
+  font-weight: 600;
+}
+
+.world.theme-gadget.public-page .bio,
+.world.theme-gadget .phone-preview .bio {
+  color: #2e3746;
+  font-weight: 500;
+}
+
+.world.theme-gadget.public-page .status,
+.world.theme-gadget .phone-preview .status {
+  background: #fff3c4;
+  border: 1.5px solid #e6be4c;
+  color: #5b430e;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(217, 150, 22, 0.14);
+}
+
+.world.theme-gadget.public-page .status > span,
+.world.theme-gadget .phone-preview .status > span {
+  background: #e59d17;
+  box-shadow: 0 0 6px rgba(229, 157, 23, 0.55);
+}
+
+/* Link Heading with Red & Blue Collar Accent Divider */
+.world.theme-gadget.public-page .link-heading,
+.world.theme-gadget .phone-preview .link-heading {
+  position: relative;
+  color: #2e3746;
+  font-weight: 700;
+  padding-bottom: 12px;
+  border-bottom: 2.5px solid #2b8be0;
+  box-shadow: 0 2.5px 0 #e5474e;
+}
+
+.world.theme-gadget.public-page .link-heading > span:last-child,
+.world.theme-gadget .phone-preview .link-heading > span:last-child {
+  color: #266fb8;
+  font-weight: 700;
+}
+
+.world.theme-gadget.public-page .tiny-star,
+.world.theme-gadget .phone-preview .tiny-star {
+  color: #e6a112;
+  text-shadow: 0 1px 0 rgba(122, 81, 8, 0.25);
+}
+
+/* Cheerful Rounded Cards */
+.world.theme-gadget.public-page .links {
+  gap: 13px;
+}
+
+.world.theme-gadget.public-page .link-card,
+.world.theme-gadget .phone-preview .link-card {
+  position: relative;
+  border-radius: 18px;
+  border: 2px solid #2979c4;
+  color: #162a42;
+  backdrop-filter: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.55),
+    0 4px 0 rgba(38, 111, 184, 0.22),
+    0 8px 18px rgba(38, 111, 184, 0.14);
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s, filter 0.25s;
+}
+
+/* Gold Bell Emblem Highlight on Top-Left Corner */
+.world.theme-gadget.public-page .link-card::before,
+.world.theme-gadget .phone-preview .link-card::before {
+  content: '';
+  position: absolute;
+  top: -6px;
+  left: -5px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, #fff8b0 0%, #ffd54f 58%, #d49212 100%);
+  border: 1.8px solid #8c5d06;
+  box-shadow: 0 2px 4px rgba(46, 55, 70, 0.24);
+  pointer-events: none;
+}
+
+.world.theme-gadget.public-page .link-card:hover,
+.world.theme-gadget .phone-preview .link-card:hover {
+  transform: translateY(-3px) scale(1.01);
+  filter: brightness(1.03);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.7),
+    0 6px 0 rgba(38, 111, 184, 0.26),
+    0 12px 24px rgba(38, 111, 184, 0.2);
+}
+
+.world.theme-gadget.public-page .link-card:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+/* Card 1: Sky Blue #63b8f7 */
+.world.theme-gadget.public-page .link-card:nth-child(4n+1),
+.world.theme-gadget.public-page .link-card.featured:nth-child(4n+1),
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+1) {
+  background: linear-gradient(135deg, #74c2fa 0%, #63b8f7 55%, #4ea7ec 100%);
+  border-color: #2472ba;
+  color: #132840;
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+1) .link-icon,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+1) .link-icon {
+  background: #fffdf7;
+  color: #2273c4;
+  border: 2px solid #2472ba;
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+1) .link-copy small,
+.world.theme-gadget.public-page .link-card:nth-child(4n+1) .link-arrow,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+1) .link-copy small,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+1) .link-arrow {
+  color: #1a3a5c;
+}
+
+/* Card 2: Bell Gold #ffdc5c */
+.world.theme-gadget.public-page .link-card:nth-child(4n+2),
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+2) {
+  background: linear-gradient(135deg, #ffe57a 0%, #ffdc5c 55%, #f5cb38 100%);
+  border-color: #c98f12;
+  color: #3a2906;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.65),
+    0 4px 0 rgba(201, 143, 18, 0.24),
+    0 8px 18px rgba(201, 143, 18, 0.14);
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+2) .link-icon,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+2) .link-icon {
+  background: #fffdf7;
+  color: #bd7c04;
+  border: 2px solid #c98f12;
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+2) .link-copy small,
+.world.theme-gadget.public-page .link-card:nth-child(4n+2) .link-arrow,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+2) .link-copy small,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+2) .link-arrow {
+  color: #543c0c;
+}
+
+/* Card 3: Mint Aqua #6fdcc9 */
+.world.theme-gadget.public-page .link-card:nth-child(4n+3),
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+3) {
+  background: linear-gradient(135deg, #86e6d5 0%, #6fdcc9 55%, #54cbb6 100%);
+  border-color: #269c87;
+  color: #103630;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.6),
+    0 4px 0 rgba(38, 156, 135, 0.24),
+    0 8px 18px rgba(38, 156, 135, 0.14);
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+3) .link-icon,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+3) .link-icon {
+  background: #fffdf7;
+  color: #1c8573;
+  border: 2px solid #269c87;
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+3) .link-copy small,
+.world.theme-gadget.public-page .link-card:nth-child(4n+3) .link-arrow,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+3) .link-copy small,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+3) .link-arrow {
+  color: #184d45;
+}
+
+/* Card 4: Coral Pink #fb8cb1 */
+.world.theme-gadget.public-page .link-card:nth-child(4n+4),
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+4) {
+  background: linear-gradient(135deg, #ffa1c1 0%, #fb8cb1 55%, #f0739d 100%);
+  border-color: #c74674;
+  color: #3b1121;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.55),
+    0 4px 0 rgba(199, 70, 116, 0.24),
+    0 8px 18px rgba(199, 70, 116, 0.14);
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+4) .link-icon,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+4) .link-icon {
+  background: #fffdf7;
+  color: #c23668;
+  border: 2px solid #c74674;
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+4) .link-copy small,
+.world.theme-gadget.public-page .link-card:nth-child(4n+4) .link-arrow,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+4) .link-copy small,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+4) .link-arrow {
+  color: #541c31;
+}
+
+.world.theme-gadget.public-page .link-icon,
+.world.theme-gadget .phone-preview .link-icon {
+  border-radius: 12px;
+}
+
+.world.theme-gadget.public-page .link-copy strong,
+.world.theme-gadget .phone-preview .link-copy strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.world.theme-gadget.public-page .link-copy small,
+.world.theme-gadget .phone-preview .link-copy small {
+  font-weight: 500;
+}
+
+.world.theme-gadget.public-page .link-card.featured,
+.world.theme-gadget .phone-preview .link-card.featured {
+  box-shadow:
+    inset 0 2px 0 rgba(255, 245, 179, 0.75),
+    0 0 0 2px #ffdc5c66,
+    0 5px 0 rgba(38, 111, 184, 0.25),
+    0 10px 22px rgba(38, 111, 184, 0.18);
+}
+
+.world.theme-gadget.public-page .featured-label,
+.world.theme-gadget .phone-preview .featured-label {
+  display: inline-block;
+  width: fit-content;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.92);
+  border: 1px solid rgba(29, 93, 158, 0.25);
+  color: #1d5d9e;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.world.theme-gadget.public-page .link-card:hover .link-arrow,
+.world.theme-gadget .phone-preview .link-card:hover .link-arrow {
+  color: #111827;
+}
+
+/* Socials & Footer */
+.world.theme-gadget.public-page .socials,
+.world.theme-gadget .phone-preview .socials {
+  color: #266fb8;
+}
+
+.world.theme-gadget.public-page .socials a,
+.world.theme-gadget .phone-preview .socials a {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f0f8ff;
+  border: 1.5px solid #2b8be044;
+  color: #266fb8;
+}
+
+.world.theme-gadget.public-page .socials a:hover,
+.world.theme-gadget .phone-preview .socials a:hover {
+  background: #ffd54f;
+  border-color: #c98f12;
+  color: #2e3746;
+}
+
+.world.theme-gadget.public-page footer,
+.world.theme-gadget .phone-preview footer {
+  color: #2e3746;
+}
+
+.world.theme-gadget.public-page .footer-star,
+.world.theme-gadget .phone-preview .footer-star {
+  color: #e6a112;
+}
+
+.world.theme-gadget.public-page footer p,
+.world.theme-gadget .phone-preview footer p {
+  color: #2e3746;
+  font-weight: 500;
+}
+
+.world.theme-gadget.public-page footer small,
+.world.theme-gadget .phone-preview footer small {
+  color: #55657a;
+  font-weight: 600;
+}
+
+/* Floating Ambient Bar & Scene Caption (Public Only) */
+.world.theme-gadget.public-page .ambient-bar {
+  position: fixed;
+  background: rgba(255, 253, 247, 0.96);
+  border: 2.5px solid #2b8be0;
+  box-shadow:
+    inset 0 0 0 2px rgba(229, 71, 78, 0.25),
+    0 8px 20px rgba(24, 78, 138, 0.22);
+  color: #2e3746;
+}
+
+.world.theme-gadget.public-page .ambient-bar::after {
+  content: '';
+  position: absolute;
+  top: -7px;
+  right: 10px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, #fff8b0 0%, #ffd54f 58%, #d49212 100%);
+  border: 1.8px solid #8c5d06;
+  box-shadow: 0 2px 4px rgba(46, 55, 70, 0.24);
+  pointer-events: none;
+}
+
+.world.theme-gadget.public-page .ambient-bar button {
+  color: #1d4e80;
+  font-weight: 600;
+}
+
+.world.theme-gadget.public-page .ambient-divider {
+  background: #e5474e;
+  opacity: 0.75;
+}
+
+.world.theme-gadget.public-page .ambient-bar > span:last-child {
+  color: #2e3746;
+  font-weight: 600;
+}
+
+.world.theme-gadget.public-page .sound-bars i {
+  background: #2b8be0;
+}
+
+.world.theme-gadget.public-page .scene-caption {
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow:
+    0 1.5px 4px rgba(18, 56, 30, 0.85),
+    0 0 10px rgba(18, 56, 30, 0.45);
+}
+
+.world.theme-gadget.public-page .scene-caption small {
+  color: #f4fce8;
+}
+
+@media (max-width: 850px) {
+  .world.theme-gadget.public-page .ambient-bar {
+    position: relative;
+  }
+}
+
+@media (max-width: 540px) {
+  .world.theme-gadget .scene-shade {
+    background: transparent;
+  }
+
+  .world.theme-gadget.public-page .profile h1 {
+    font-size: 31px;
+    -webkit-text-stroke: 5px #266fb8;
+  }
+}

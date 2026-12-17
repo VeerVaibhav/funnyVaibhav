@@ -1,0 +1,484 @@
+.theme-swatch.manga {
+  background: linear-gradient(135deg, #ffffff 48%, #111111 52%);
+  border: 1.5px solid #111111;
+}
+
+.world.theme-manga.public-page {
+  color: #111111;
+  background: #f5f5f5;
+}
+
+.world.theme-manga.public-page button:focus-visible,
+.world.theme-manga.public-page a:focus-visible,
+.world.theme-manga .phone-preview button:focus-visible,
+.world.theme-manga .phone-preview a:focus-visible {
+  outline: 2.5px solid #111111;
+  outline-offset: 4px;
+}
+
+.world.theme-manga.public-page .scene-shade {
+  background: transparent;
+}
+
+.world.theme-manga.public-page .grain {
+  opacity: 0.02;
+  filter: invert(1);
+}
+
+.world.theme-manga.public-page .topbar {
+  position: relative;
+  z-index: 2;
+}
+
+.world.theme-manga.public-page .wordmark {
+  color: #111111;
+  font-family: 'Fredoka', 'Outfit', sans-serif;
+  font-weight: 700;
+  text-shadow:
+    -2px -2px 0 #ffffff,
+    2px -2px 0 #ffffff,
+    -2px 2px 0 #ffffff,
+    2px 2px 0 #ffffff,
+    0 -2px 0 #ffffff,
+    0 2px 0 #ffffff,
+    -2px 0 0 #ffffff,
+    2px 0 0 #ffffff,
+    2.5px 2.5px 0 #111111;
+}
+
+.world.theme-manga.public-page .wordmark > span:first-child {
+  color: #111111;
+  font-weight: 700;
+}
+
+.world.theme-manga.public-page .wordmark .wordmark-dot {
+  color: #111111;
+}
+
+.world.theme-manga.public-page .slow-note {
+  color: #111111;
+  font-weight: 700;
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 999px;
+  padding: 6px 13px;
+  box-shadow: 2px 2px 0 #111111;
+}
+
+.world.theme-manga.public-page .slow-note > span {
+  background: #111111;
+}
+
+.world.theme-manga.public-page .round-button {
+  background: #ffffff;
+  color: #111111;
+  border: 2px solid #111111;
+  box-shadow: 2px 2px 0 #111111;
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.world.theme-manga.public-page .round-button:hover {
+  background: #111111;
+  color: #ffffff;
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 #111111;
+}
+
+.world.theme-manga.public-page .round-button.is-active {
+  background: #111111;
+  color: #ffffff;
+  border-color: #111111;
+}
+
+.world.theme-manga.public-page > .profile,
+.world.theme-manga .phone-preview .profile {
+  background: #ffffff;
+  border: 3px solid #111111;
+  border-radius: 14px;
+  box-shadow: 7px 7px 0 #111111, 0 18px 42px rgba(0, 0, 0, 0.16);
+  backdrop-filter: none;
+  color: #111111;
+}
+
+.world.theme-manga .phone-preview .profile {
+  padding: 18px 13px 16px;
+  box-shadow: 4px 4px 0 #111111;
+}
+
+.world.theme-manga.public-page .profile-intro,
+.world.theme-manga .phone-preview .profile-intro {
+  position: relative;
+  overflow: hidden;
+  padding: 24px 20px 24px;
+  margin: -8px -6px 0;
+  border: 2.5px solid #111111;
+  border-radius: 10px;
+  background:
+    radial-gradient(ellipse 66% 60% at 50% 56%, #ffffff 36%, rgba(255, 255, 255, 0.88) 66%, rgba(255, 255, 255, 0.12) 100%),
+    repeating-conic-gradient(
+      from 0deg at 50% 34%,
+      rgba(17, 17, 17, 0.16) 0deg 1.1deg,
+      transparent 1.1deg 5.2deg,
+      rgba(17, 17, 17, 0.08) 5.2deg 6deg,
+      transparent 6deg 10.5deg
+    ),
+    #ffffff;
+}
+
+.world.theme-manga .phone-preview .profile-intro {
+  padding: 16px 12px;
+  margin: -4px -2px 0;
+}
+
+.world.theme-manga.public-page .profile-intro::after,
+.world.theme-manga .phone-preview .profile-intro::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(17, 17, 17, 0.25) 1px, transparent 1.3px) 0 0 / 7px 7px;
+  -webkit-mask-image: radial-gradient(ellipse 78% 70% at 50% 50%, transparent 56%, #000 100%);
+  mask-image: radial-gradient(ellipse 78% 70% at 50% 50%, transparent 56%, #000 100%);
+  opacity: 0.45;
+}
+
+.world.theme-manga.public-page .profile-intro > *,
+.world.theme-manga .phone-preview .profile-intro > * {
+  position: relative;
+  z-index: 1;
+}
+
+.world.theme-manga.public-page .eyebrow,
+.world.theme-manga .phone-preview .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #111111;
+  font-weight: 700;
+  letter-spacing: 2px;
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 6px;
+  padding: 5px 13px;
+  box-shadow: 2px 2px 0 #111111;
+}
+
+.world.theme-manga.public-page .profile-intro .eyebrow {
+  margin-bottom: 22px;
+}
+
+.world.theme-manga .phone-preview .profile-intro .eyebrow {
+  margin-bottom: 14px;
+  padding: 4px 9px;
+}
+
+.world.theme-manga.public-page .eyebrow > span,
+.world.theme-manga .phone-preview .eyebrow > span {
+  background: #111111;
+  margin-right: 0;
+}
+
+.world.theme-manga.public-page .avatar,
+.world.theme-manga .phone-preview .avatar {
+  border: 3px solid #111111;
+  background: #f2f2f2;
+  box-shadow: 0 0 0 4px #ffffff, 0 0 0 6px #111111;
+}
+
+.world.theme-manga.public-page .avatar img,
+.world.theme-manga .phone-preview .avatar img {
+  filter: grayscale(100%) contrast(1.12);
+}
+
+.world.theme-manga.public-page .online,
+.world.theme-manga .phone-preview .online {
+  background: #111111;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 0 0 1.5px #111111;
+}
+
+.world.theme-manga.public-page .profile h1,
+.world.theme-manga .phone-preview .profile h1 {
+  font-family: 'Fredoka', 'Outfit', sans-serif;
+  color: #111111;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  text-shadow:
+    -2px -2px 0 #ffffff,
+    2px -2px 0 #ffffff,
+    -2px 2px 0 #ffffff,
+    2px 2px 0 #ffffff,
+    0 -2px 0 #ffffff,
+    0 2px 0 #ffffff,
+    -2px 0 0 #ffffff,
+    2px 0 0 #ffffff,
+    3px 3px 0 rgba(17, 17, 17, 0.25);
+}
+
+.world.theme-manga.public-page .handle,
+.world.theme-manga .phone-preview .handle {
+  color: #333333;
+  font-weight: 600;
+}
+
+.world.theme-manga.public-page .bio,
+.world.theme-manga .phone-preview .bio {
+  color: #111111;
+  font-weight: 500;
+}
+
+.world.theme-manga.public-page .status,
+.world.theme-manga .phone-preview .status {
+  color: #111111;
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 #111111;
+  font-weight: 600;
+}
+
+.world.theme-manga.public-page .status > span,
+.world.theme-manga .phone-preview .status > span {
+  background: #111111;
+  box-shadow: none;
+}
+
+.world.theme-manga.public-page .link-heading,
+.world.theme-manga .phone-preview .link-heading {
+  color: #111111;
+  font-weight: 700;
+  border-bottom: 2.5px solid #111111;
+  padding-bottom: 10px;
+  margin-top: 26px;
+}
+
+.world.theme-manga.public-page .link-heading > span:last-child,
+.world.theme-manga .phone-preview .link-heading > span:last-child {
+  color: #111111;
+  font-weight: 700;
+}
+
+.world.theme-manga.public-page .link-card,
+.world.theme-manga .phone-preview .link-card {
+  background:
+    radial-gradient(circle at 100% 50%, rgba(17, 17, 17, 0.05) 0%, transparent 42%),
+    #ffffff;
+  border: 2.5px solid #111111;
+  border-radius: 8px;
+  box-shadow: 3px 3px 0 #111111;
+  backdrop-filter: none;
+  color: #111111;
+  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, box-shadow 0.22s;
+}
+
+.world.theme-manga.public-page .link-card:hover,
+.world.theme-manga .phone-preview .link-card:hover {
+  transform: translate(-3px, -3px);
+  background:
+    radial-gradient(circle at 100% 50%, rgba(17, 17, 17, 0.08) 0%, transparent 45%),
+    #f5f5f5;
+  border-color: #111111;
+  box-shadow: 6px 6px 0 #111111;
+}
+
+.world.theme-manga.public-page .link-card:active,
+.world.theme-manga .phone-preview .link-card:active {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0 #111111;
+}
+
+.world.theme-manga.public-page .link-card.featured,
+.world.theme-manga .phone-preview .link-card.featured {
+  background:
+    radial-gradient(circle at 100% 50%, rgba(17, 17, 17, 0.06) 0%, transparent 46%),
+    #ffffff;
+  border: 2.5px solid #111111;
+  box-shadow: 5px 5px 0 #111111;
+}
+
+.world.theme-manga.public-page .link-card.featured:hover,
+.world.theme-manga .phone-preview .link-card.featured:hover {
+  background: #f5f5f5;
+  border-color: #111111;
+  box-shadow: 8px 8px 0 #111111;
+}
+
+.world.theme-manga.public-page .featured-label,
+.world.theme-manga .phone-preview .featured-label {
+  display: inline-block;
+  width: fit-content;
+  padding: 2px 9px;
+  border: 1.5px solid #111111;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #111111;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  margin-bottom: 3px;
+}
+
+.world.theme-manga.public-page .link-icon,
+.world.theme-manga .phone-preview .link-icon {
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 50%;
+  color: #111111;
+  transition: background 0.2s, color 0.2s;
+}
+
+.world.theme-manga.public-page .link-card:hover .link-icon,
+.world.theme-manga .phone-preview .link-card:hover .link-icon {
+  background: #111111;
+  color: #ffffff;
+}
+
+.world.theme-manga.public-page .link-copy strong,
+.world.theme-manga .phone-preview .link-copy strong {
+  color: #111111;
+  font-weight: 700;
+}
+
+.world.theme-manga.public-page .link-copy small,
+.world.theme-manga .phone-preview .link-copy small {
+  color: #333333;
+  font-weight: 500;
+}
+
+.world.theme-manga.public-page .link-arrow,
+.world.theme-manga .phone-preview .link-arrow {
+  color: #111111;
+}
+
+.world.theme-manga.public-page .link-card:hover .link-arrow,
+.world.theme-manga .phone-preview .link-card:hover .link-arrow {
+  color: #111111;
+  transform: translate(3px, -3px);
+}
+
+.world.theme-manga.public-page .socials,
+.world.theme-manga .phone-preview .socials {
+  color: #111111;
+  gap: 14px;
+}
+
+.world.theme-manga.public-page .socials a,
+.world.theme-manga .phone-preview .socials a {
+  color: #111111;
+  background: #ffffff;
+  border: 2px solid #111111;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  box-shadow: 2px 2px 0 #111111;
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s, color 0.2s;
+}
+
+.world.theme-manga.public-page .socials a:hover,
+.world.theme-manga .phone-preview .socials a:hover {
+  background: #111111;
+  color: #ffffff;
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 #111111;
+}
+
+.world.theme-manga.public-page footer,
+.world.theme-manga .phone-preview footer {
+  color: #222222;
+}
+
+.world.theme-manga.public-page .footer-star,
+.world.theme-manga .phone-preview .footer-star {
+  color: #111111;
+}
+
+.world.theme-manga.public-page footer p,
+.world.theme-manga .phone-preview footer p {
+  color: #111111;
+  font-weight: 600;
+}
+
+.world.theme-manga.public-page footer small,
+.world.theme-manga .phone-preview footer small {
+  color: #444444;
+  font-weight: 700;
+}
+
+.world.theme-manga.public-page .ambient-bar {
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 #111111;
+  backdrop-filter: none;
+  color: #111111;
+  font-weight: 600;
+}
+
+.world.theme-manga.public-page .ambient-bar button {
+  color: #111111;
+  font-weight: 700;
+}
+
+.world.theme-manga.public-page .ambient-divider {
+  background: #111111;
+}
+
+.world.theme-manga.public-page .sound-bars i {
+  background: #111111;
+}
+
+.world.theme-manga.public-page .scene-caption {
+  color: #111111;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  border-radius: 8px;
+  padding: 9px 14px;
+  box-shadow: 4px 4px 0 #111111;
+}
+
+.world.theme-manga.public-page .scene-caption span {
+  color: #111111;
+  font-weight: 800;
+}
+
+.world.theme-manga.public-page .scene-caption small {
+  color: #333333;
+  font-weight: 600;
+}
+
+.world.theme-manga.public-page .petals i {
+  background: #ffffff;
+  border: 1.5px solid #111111;
+  box-shadow: 1px 1px 0 rgba(17, 17, 17, 0.35);
+  animation-name: manga-fall;
+}
+
+.world.theme-manga.public-page .loading {
+  color: #111111;
+  font-weight: 700;
+}
+
+@keyframes manga-fall {
+  0% {
+    transform: translate(0, -10px) rotate(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.92;
+  }
+  90% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate(var(--drift), 110vh) rotate(400deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .world.theme-manga.public-page .profile-intro {
+    margin: -6px -2px 0;
+    padding: 20px 14px 20px;
+  }
+}

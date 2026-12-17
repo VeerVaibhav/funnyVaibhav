@@ -1,4 +1,43 @@
-export default function Scene(){return <svg className="landscape" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+import type { ComponentType } from 'react';
+import type { Theme } from '@/lib/config';
+import TerminalScene from '@/components/themes/terminal-scene';
+import CyberScene from '@/components/themes/cyber-scene';
+import BeachScene from '@/components/themes/beach-scene';
+import CosmosScene from '@/components/themes/cosmos-scene';
+import CartoonScene from '@/components/themes/cartoon-scene';
+import TrainerScene from '@/components/themes/trainer-scene';
+import GadgetScene from '@/components/themes/gadget-scene';
+import BricksScene from '@/components/themes/bricks-scene';
+import ClayScene from '@/components/themes/clay-scene';
+import PopartScene from '@/components/themes/popart-scene';
+import MatsuriScene from '@/components/themes/matsuri-scene';
+import SakuraScene from '@/components/themes/sakura-scene';
+import PixelScene from '@/components/themes/pixel-scene';
+import MangaScene from '@/components/themes/manga-scene';
+import ColorMangaScene from '@/components/themes/color-manga-scene';
+
+const customScenes: Partial<Record<Theme, ComponentType>> = {
+ terminal: TerminalScene,
+ cyber: CyberScene,
+ beach: BeachScene,
+ cosmos: CosmosScene,
+ cartoon: CartoonScene,
+ trainer: TrainerScene,
+ gadget: GadgetScene,
+ bricks: BricksScene,
+ clay: ClayScene,
+ popart: PopartScene,
+ matsuri: MatsuriScene,
+ sakura: SakuraScene,
+ pixel: PixelScene,
+ manga: MangaScene,
+ 'color-manga': ColorMangaScene,
+};
+
+export default function Scene({ theme = 'dusk' }: { theme?: Theme }){
+ const CustomScene = customScenes[theme];
+ if (CustomScene) return <CustomScene />;
+ return <svg className="landscape" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stopColor="#292b53"/><stop offset=".48" stopColor="#7e729c"/><stop offset=".8" stopColor="#dfaaa9"/><stop offset="1" stopColor="#f2c6a5"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stopColor="#b69ab2"/><stop offset="1" stopColor="#41445e"/></linearGradient><linearGradient id="hill" x2="0" y2="1"><stop stopColor="#595a81"/><stop offset="1" stopColor="#303d58"/></linearGradient><radialGradient id="glow"><stop stopColor="#ffe9d3" stopOpacity=".5"/><stop offset="1" stopColor="#ffe9d3" stopOpacity="0"/></radialGradient><filter id="blur"><feGaussianBlur stdDeviation="15"/></filter></defs>
 <path fill="url(#sky)" d="M0 0h1600v1000H0z"/><circle cx="1190" cy="280" r="180" fill="url(#glow)"/><circle cx="1190" cy="280" r="47" fill="#ffe9d8" opacity=".9"/>
 <g fill="#f4d5d1" opacity=".16" filter="url(#blur)" className="clouds"><path d="M-100 315q150-70 350 0t330 8v24H-100z"/><path d="M900 420q150-60 350-10t450 0v26H900z"/><path d="M700 130q200-30 400 0t300 0v14H700z"/></g>

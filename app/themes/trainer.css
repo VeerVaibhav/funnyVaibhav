@@ -1,0 +1,575 @@
+.theme-swatch.trainer {
+  background: linear-gradient(135deg, #3b95e8 0%, #facc3c 55%, #4cc35b 100%);
+  border: 1.5px solid #2459a8;
+}
+
+.world.theme-trainer .scene-shade {
+  background: transparent;
+}
+
+.world.theme-trainer .grain {
+  opacity: 0.015;
+}
+
+.world.theme-trainer .petals i {
+  background: linear-gradient(135deg, #ffd6e5, #ff9ebe);
+  box-shadow: 0 1px 4px rgba(242, 137, 173, 0.35);
+}
+
+/* Public Page Topbar */
+.world.theme-trainer.public-page .topbar {
+  color: #1c3a69;
+}
+
+.world.theme-trainer.public-page .wordmark {
+  font-family: 'Fredoka', 'Outfit', sans-serif;
+  color: #facc3c;
+  font-weight: 700;
+  text-shadow:
+    -1.5px -1.5px 0 #2459a8,
+     1.5px -1.5px 0 #2459a8,
+    -1.5px  1.5px 0 #2459a8,
+     1.5px  1.5px 0 #2459a8,
+     0 3px 0 #193e7a,
+     0 5px 12px rgba(25, 62, 122, 0.25);
+}
+
+.world.theme-trainer.public-page .wordmark > span:first-child {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.world.theme-trainer.public-page .wordmark .wordmark-dot {
+  color: #f46e6e;
+}
+
+.world.theme-trainer.public-page .slow-note {
+  color: #1f4478;
+  font-weight: 600;
+  background: rgba(253, 249, 234, 0.88);
+  border: 1.5px solid #2e78c755;
+  border-radius: 999px;
+  padding: 5px 12px;
+  backdrop-filter: blur(8px);
+}
+
+.world.theme-trainer.public-page .slow-note > span {
+  background: #4cc35b;
+  box-shadow: 0 0 0 2px #fdf9ea;
+}
+
+.world.theme-trainer.public-page .round-button {
+  background: #fdf9eaeb;
+  border: 2px solid #2e78c7;
+  color: #2459a8;
+  box-shadow: 0 3px 10px rgba(36, 89, 168, 0.18);
+}
+
+.world.theme-trainer.public-page .round-button:hover {
+  background: #ffffff;
+  border-color: #facc3c;
+  color: #1d4a8f;
+}
+
+.world.theme-trainer.public-page .round-button.is-active {
+  background: #3b95e8;
+  border-color: #facc3c;
+  color: #ffffff;
+}
+
+/* Main Trainer Profile Card (Public Page & Admin Phone Preview) */
+.world.theme-trainer.public-page > .profile,
+.world.theme-trainer .phone-preview .profile {
+  background: #fdf9eaf7;
+  border: 3px solid #2e78c7;
+  border-radius: 20px;
+  padding: 42px 30px 30px;
+  color: #2c3444;
+  box-shadow:
+    inset 0 0 0 2px rgba(250, 204, 60, 0.45),
+    0 20px 52px rgba(22, 58, 112, 0.28);
+  backdrop-filter: blur(8px);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Blue & Gold Top Frame Bar + Pokeball Corner Accents */
+.world.theme-trainer.public-page > .profile::before,
+.world.theme-trainer .phone-preview .profile::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 16px;
+  background:
+    radial-gradient(circle at 18px 8px, #ffffff 0 3px, #243044 3.5px 4.5px, transparent 5px),
+    radial-gradient(circle at calc(100% - 18px) 8px, #ffffff 0 3px, #243044 3.5px 4.5px, transparent 5px),
+    linear-gradient(90deg, #74b9f7 0%, #3b95e8 22%, #2e78c7 50%, #3b95e8 78%, #74b9f7 100%);
+  border-bottom: 3px solid #facc3c;
+  box-shadow: 0 2px 6px rgba(36, 89, 168, 0.2);
+}
+
+.world.theme-trainer.public-page .profile-intro .eyebrow,
+.world.theme-trainer .phone-preview .profile-intro .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: -30px auto 22px;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #3b95e8 0%, #2468b8 100%);
+  border: 2px solid #facc3c;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 4px 12px rgba(24, 61, 120, 0.25);
+  position: relative;
+  z-index: 2;
+}
+
+.world.theme-trainer.public-page .profile-intro .eyebrow > span,
+.world.theme-trainer .phone-preview .profile-intro .eyebrow > span {
+  width: 10px;
+  height: 10px;
+  margin-right: 0;
+  border-radius: 50%;
+  border: 1.5px solid #1e2a3d;
+  background: linear-gradient(
+    180deg,
+    #f45959 0 42%,
+    #1e2a3d 42% 58%,
+    #ffffff 58% 100%
+  );
+}
+
+/* Avatar with Pokeball-inspired Ring */
+.world.theme-trainer.public-page .avatar,
+.world.theme-trainer .phone-preview .avatar {
+  width: 92px;
+  height: 92px;
+  padding: 5px;
+  border: 3px solid #243044;
+  background: linear-gradient(
+    180deg,
+    #e84545 0 47%,
+    #243044 47% 55%,
+    #ffffff 55% 100%
+  );
+  box-shadow:
+    0 0 0 3px #facc3c,
+    0 10px 24px rgba(46, 120, 199, 0.24);
+}
+
+.world.theme-trainer.public-page .online,
+.world.theme-trainer .phone-preview .online {
+  width: 14px;
+  height: 14px;
+  background: #4cc35b;
+  border: 3px solid #fdf9ea;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Fredoka Golden-Yellow Title with Thick Blue Outline */
+.world.theme-trainer.public-page .profile h1,
+.world.theme-trainer .phone-preview .profile h1 {
+  font-family: 'Fredoka', 'Outfit', sans-serif;
+  color: #facc3c;
+  font-weight: 700;
+  font-size: 40px;
+  letter-spacing: -0.3px;
+  text-shadow:
+    -2px -2px 0 #2459a8,
+     2px -2px 0 #2459a8,
+    -2px  2px 0 #2459a8,
+     2px  2px 0 #2459a8,
+     0   -2.5px 0 #2459a8,
+     0    2.5px 0 #2459a8,
+    -2.5px 0 0 #2459a8,
+     2.5px 0 0 #2459a8,
+     0    4.5px 0 #193e7a,
+     0    7px 14px rgba(25, 62, 122, 0.26);
+}
+
+.world.theme-trainer.public-page .handle,
+.world.theme-trainer .phone-preview .handle {
+  color: #4f607d;
+  font-weight: 600;
+}
+
+.world.theme-trainer.public-page .bio,
+.world.theme-trainer .phone-preview .bio {
+  color: #2c3444;
+  font-weight: 500;
+}
+
+.world.theme-trainer.public-page .status,
+.world.theme-trainer .phone-preview .status {
+  background: linear-gradient(180deg, #ffeba1 0%, #fbd35c 100%);
+  border: 1.5px solid #d99a1e;
+  color: #4e3609;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 6px 14px;
+  box-shadow: 0 2px 8px rgba(217, 154, 30, 0.2);
+}
+
+.world.theme-trainer.public-page .status > span,
+.world.theme-trainer .phone-preview .status > span {
+  width: 6px;
+  height: 6px;
+  background: #e67e22;
+  box-shadow: 0 0 0 2px #fff7d6;
+}
+
+/* Link Section Heading */
+.world.theme-trainer.public-page .link-heading,
+.world.theme-trainer .phone-preview .link-heading {
+  color: #2c3444;
+  font-size: 9px;
+  font-weight: 700;
+  border-bottom: 2px solid #2e78c72e;
+  padding-bottom: 11px;
+  margin-top: 28px;
+}
+
+.world.theme-trainer.public-page .link-heading > span:first-child,
+.world.theme-trainer .phone-preview .link-heading > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.world.theme-trainer.public-page .link-heading > span:first-child::after,
+.world.theme-trainer .phone-preview .link-heading > span:first-child::after {
+  content: '';
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  border: 1.5px solid #2c3444;
+  background: linear-gradient(
+    180deg,
+    #e84545 0 44%,
+    #2c3444 44% 58%,
+    #ffffff 58% 100%
+  );
+  display: inline-block;
+}
+
+.world.theme-trainer.public-page .link-heading > span:last-child,
+.world.theme-trainer .phone-preview .link-heading > span:last-child {
+  color: #d48c16;
+  font-weight: 700;
+}
+
+/* Glossy Adventure Link Cards */
+.world.theme-trainer.public-page .link-card,
+.world.theme-trainer .phone-preview .link-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 2px solid #1f60a3;
+  color: #ffffff;
+  backdrop-filter: none;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.16),
+    0 6px 16px rgba(32, 62, 108, 0.16);
+}
+
+/* Glossy Top Highlight */
+.world.theme-trainer.public-page .link-card::before,
+.world.theme-trainer .phone-preview .link-card::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 48%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0));
+  pointer-events: none;
+}
+
+/* Pokeball-Inspired Corner Emblems */
+.world.theme-trainer.public-page .link-card::after,
+.world.theme-trainer .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-size: 14px 14px;
+  background-position:
+    left top,
+    right top,
+    left bottom,
+    right bottom;
+  background-image:
+    radial-gradient(circle, #ffffff 0 2.5px, #243044 2.5px 3.6px, transparent 3.7px),
+    radial-gradient(circle, #ffffff 0 2.5px, #243044 2.5px 3.6px, transparent 3.7px),
+    radial-gradient(circle, #ffffff 0 2.5px, #243044 2.5px 3.6px, transparent 3.7px),
+    radial-gradient(circle, #ffffff 0 2.5px, #243044 2.5px 3.6px, transparent 3.7px);
+  opacity: 0.78;
+}
+
+.world.theme-trainer.public-page .link-card:nth-child(4n + 1),
+.world.theme-trainer .phone-preview .link-card:nth-child(4n + 1) {
+  background: linear-gradient(180deg, #52adf8 0%, #3b95e8 55%, #2a7ed0 100%);
+  border-color: #1f60a3;
+}
+
+.world.theme-trainer.public-page .link-card:nth-child(4n + 2),
+.world.theme-trainer .phone-preview .link-card:nth-child(4n + 2) {
+  background: linear-gradient(180deg, #64d973 0%, #4cc35b 55%, #38a847 100%);
+  border-color: #278034;
+}
+
+.world.theme-trainer.public-page .link-card:nth-child(4n + 3),
+.world.theme-trainer .phone-preview .link-card:nth-child(4n + 3) {
+  background: linear-gradient(180deg, #a676f5 0%, #8f5ce6 55%, #7340cc 100%);
+  border-color: #562aa3;
+}
+
+.world.theme-trainer.public-page .link-card:nth-child(4n + 4),
+.world.theme-trainer .phone-preview .link-card:nth-child(4n + 4) {
+  background: linear-gradient(180deg, #ff8787 0%, #f46e6e 55%, #dc5151 100%);
+  border-color: #b53636;
+}
+
+.world.theme-trainer.public-page .link-card:hover,
+.world.theme-trainer .phone-preview .link-card:hover {
+  transform: translateY(-3px) scale(1.012);
+  border-color: #facc3c;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.18),
+    0 10px 24px rgba(36, 89, 168, 0.28);
+}
+
+.world.theme-trainer.public-page .link-card.featured,
+.world.theme-trainer .phone-preview .link-card.featured {
+  min-height: 92px;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.18),
+    0 8px 22px rgba(46, 120, 199, 0.24);
+}
+
+.world.theme-trainer.public-page .link-icon,
+.world.theme-trainer .phone-preview .link-icon {
+  position: relative;
+  z-index: 1;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.24);
+  border: 2px solid rgba(255, 255, 255, 0.65);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.world.theme-trainer.public-page .featured-label,
+.world.theme-trainer .phone-preview .featured-label {
+  display: inline-flex;
+  align-items: center;
+  width: max-content;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f4f8f;
+  font-size: 7.5px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 3px;
+}
+
+.world.theme-trainer.public-page .link-copy,
+.world.theme-trainer .phone-preview .link-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.world.theme-trainer.public-page .link-copy strong,
+.world.theme-trainer .phone-preview .link-copy strong {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+.world.theme-trainer.public-page .link-copy small,
+.world.theme-trainer .phone-preview .link-copy small {
+  color: rgba(255, 255, 255, 0.94);
+  font-weight: 500;
+}
+
+.world.theme-trainer.public-page .link-arrow,
+.world.theme-trainer .phone-preview .link-arrow {
+  position: relative;
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Socials & Footer */
+.world.theme-trainer.public-page .socials,
+.world.theme-trainer .phone-preview .socials {
+  color: #2e78c7;
+}
+
+.world.theme-trainer.public-page .socials a,
+.world.theme-trainer .phone-preview .socials a {
+  border-radius: 50%;
+  padding: 6px;
+  transition: transform 0.25s, color 0.25s, background 0.25s;
+}
+
+.world.theme-trainer.public-page .socials a:hover,
+.world.theme-trainer .phone-preview .socials a:hover {
+  color: #1d4a8f;
+  background: #e5f1fd;
+}
+
+.world.theme-trainer.public-page footer,
+.world.theme-trainer .phone-preview footer {
+  color: #2c3444;
+}
+
+.world.theme-trainer.public-page .footer-star,
+.world.theme-trainer .phone-preview .footer-star {
+  color: #eab308;
+}
+
+.world.theme-trainer.public-page footer p,
+.world.theme-trainer .phone-preview footer p {
+  color: #2c3444;
+  font-weight: 500;
+}
+
+.world.theme-trainer.public-page footer small,
+.world.theme-trainer .phone-preview footer small {
+  color: #5c6a82;
+  font-weight: 600;
+}
+
+/* Side Poem */
+.world.theme-trainer.public-page .side-poem {
+  color: #1c3963;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.9);
+}
+
+.world.theme-trainer.public-page .side-poem p {
+  color: #19355c;
+  font-weight: 500;
+}
+
+.world.theme-trainer.public-page .side-poem i {
+  color: #2d558c;
+  font-weight: 600;
+}
+
+/* Bottom Ambient Bar & Scene Caption */
+.world.theme-trainer.public-page .ambient-bar {
+  background: #fdf9eaf5;
+  border: 2px solid #2e78c7;
+  color: #2c3444;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(250, 204, 60, 0.6),
+    0 6px 20px rgba(25, 62, 122, 0.22);
+}
+
+.world.theme-trainer.public-page .ambient-bar button {
+  color: #2c3444;
+  font-weight: 600;
+}
+
+.world.theme-trainer.public-page .ambient-bar button svg {
+  color: #e84545;
+}
+
+.world.theme-trainer.public-page .ambient-divider {
+  background: #2e78c744;
+}
+
+.world.theme-trainer.public-page .ambient-bar > span:last-child {
+  color: #2459a8;
+  font-weight: 700;
+}
+
+.world.theme-trainer.public-page .sound-bars i {
+  background: #e6a319;
+}
+
+.world.theme-trainer.public-page .scene-caption {
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(18, 42, 22, 0.78);
+}
+
+.world.theme-trainer.public-page .scene-caption span {
+  font-weight: 600;
+}
+
+.world.theme-trainer.public-page .scene-caption small {
+  color: #f3fde8;
+  font-weight: 500;
+}
+
+/* Admin Phone Preview Scaling */
+.world.theme-trainer .phone-preview .profile {
+  padding: 34px 12px 18px;
+}
+
+.world.theme-trainer .phone-preview .profile-intro .eyebrow {
+  font-size: 6.5px;
+  margin: -26px auto 14px;
+  padding: 4px 12px;
+}
+
+.world.theme-trainer .phone-preview .avatar {
+  width: 67px;
+  height: 67px;
+}
+
+.world.theme-trainer .phone-preview .profile h1 {
+  font-size: 28px;
+}
+
+.world.theme-trainer .phone-preview .link-card {
+  padding: 13px 11px;
+  min-height: 65px;
+}
+
+.world.theme-trainer .phone-preview .link-card.featured {
+  min-height: 78px;
+}
+
+.world.theme-trainer .phone-preview .link-icon {
+  width: 33px;
+  height: 33px;
+}
+
+.world.theme-trainer .phone-preview .link-copy strong {
+  font-size: 11px;
+}
+
+.world.theme-trainer .phone-preview .link-copy small {
+  font-size: 8px;
+}
+
+@media (max-width: 540px) {
+  .world.theme-trainer.public-page > .profile {
+    padding: 36px 16px 24px;
+  }
+
+  .world.theme-trainer.public-page .profile-intro .eyebrow {
+    font-size: 7.5px;
+    letter-spacing: 1.4px;
+    margin: -26px auto 18px;
+    padding: 5px 14px;
+  }
+
+  .world.theme-trainer.public-page .profile h1 {
+    font-size: 32px;
+  }
+}
