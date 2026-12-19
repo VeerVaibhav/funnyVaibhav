@@ -36,36 +36,36 @@
 }
 
 .world.theme-cosmos.public-page .round-button {
-  background: #171a34b8;
-  border-color: #8fa8e644;
+  background: #141732e0;
+  border-color: #8fa8e64d;
   color: #dce5ff;
-  backdrop-filter: blur(12px);
+  backdrop-filter: none;
 }
 
 .world.theme-cosmos.public-page .round-button:hover {
-  background: #252b54db;
-  border-color: #b4c8ff80;
+  background: #222752f0;
+  border-color: #b4c8ff8c;
   color: #ffffff;
-  box-shadow: 0 0 18px #6e86eb44;
+  box-shadow: 0 0 18px #6e86eb4d;
 }
 
 .world.theme-cosmos.public-page > .profile,
 .world.theme-cosmos .phone-preview .profile {
-  background-color: #171a34cf;
+  background-color: #141732eb;
   background-image:
-    radial-gradient(circle at 14px 14px, #c4d5ff99 0 1.4px, #6072a855 1.5px 3px, transparent 3.4px),
-    radial-gradient(circle at calc(100% - 14px) 14px, #c4d5ff99 0 1.4px, #6072a855 1.5px 3px, transparent 3.4px),
-    radial-gradient(circle at 14px calc(100% - 14px), #c4d5ff99 0 1.4px, #6072a855 1.5px 3px, transparent 3.4px),
-    radial-gradient(circle at calc(100% - 14px) calc(100% - 14px), #c4d5ff99 0 1.4px, #6072a855 1.5px 3px, transparent 3.4px),
-    linear-gradient(165deg, #1d2246a6 0%, #171a34cc 52%, #13162ee0 100%);
-  border: 1px solid #8ea8ea57;
+    radial-gradient(circle at 14px 14px, #c4d5ffaa 0 1.4px, #6072a866 1.5px 3px, transparent 3.4px),
+    radial-gradient(circle at calc(100% - 14px) 14px, #c4d5ffaa 0 1.4px, #6072a866 1.5px 3px, transparent 3.4px),
+    radial-gradient(circle at 14px calc(100% - 14px), #c4d5ffaa 0 1.4px, #6072a866 1.5px 3px, transparent 3.4px),
+    radial-gradient(circle at calc(100% - 14px) calc(100% - 14px), #c4d5ffaa 0 1.4px, #6072a866 1.5px 3px, transparent 3.4px),
+    linear-gradient(165deg, #1a1f42eb 0%, #141732eb 52%, #10132be8 100%);
+  border: 1px solid #8ea8ea5c;
   border-radius: 22px;
-  backdrop-filter: blur(18px);
+  backdrop-filter: none;
   box-shadow:
-    0 26px 80px #040612d9,
-    0 0 42px #4c59b82a,
-    inset 0 0 0 1px #a6beff1f,
-    inset 0 1px 0 #d5e3ff36;
+    0 26px 80px #040612e0,
+    0 0 48px #505ec433,
+    inset 0 0 0 1px #a6beff22,
+    inset 0 1px 0 #d5e3ff3b;
 }
 
 .world.theme-cosmos .phone-preview .profile {
@@ -78,7 +78,7 @@
   content: '';
   position: absolute;
   inset: 9px;
-  border: 1px solid #88a4e626;
+  border: 1px solid #88a4e629;
   border-radius: 15px;
   pointer-events: none;
   z-index: 0;
@@ -95,8 +95,8 @@
   position: relative;
   padding: 4px 0 2px;
   background-image:
-    radial-gradient(ellipse 72% 55% at 50% 44%, #7e64ff3a 0%, #4d88e81e 50%, transparent 78%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 260'%3E%3Cg stroke='%239cb5f8' stroke-opacity='0.26' stroke-width='0.9' fill='none'%3E%3Cpath d='M32 162 L66 146 L94 176 L58 196 Z M66 146 L104 118 M404 52 L446 72 L478 48 M446 72 L434 114 L476 128 M408 182 L442 164 L474 190'/%3E%3C/g%3E%3Cg fill='%23dce8ff' fill-opacity='0.58'%3E%3Ccircle cx='32' cy='162' r='1.7'/%3E%3Ccircle cx='66' cy='146' r='2.1'/%3E%3Ccircle cx='94' cy='176' r='1.5'/%3E%3Ccircle cx='58' cy='196' r='1.5'/%3E%3Ccircle cx='104' cy='118' r='1.8'/%3E%3Ccircle cx='404' cy='52' r='1.6'/%3E%3Ccircle cx='446' cy='72' r='2.2'/%3E%3Ccircle cx='478' cy='48' r='1.6'/%3E%3Ccircle cx='434' cy='114' r='1.7'/%3E%3Ccircle cx='476' cy='128' r='1.5'/%3E%3Ccircle cx='408' cy='182' r='1.5'/%3E%3Ccircle cx='442' cy='164' r='2'/%3E%3Ccircle cx='474' cy='190' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
+    radial-gradient(ellipse 72% 55% at 50% 44%, #7e64ff3d 0%, #4d88e822 50%, transparent 78%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 260'%3E%3Cg stroke='%239cb5f8' stroke-opacity='0.28' stroke-width='0.95' fill='none'%3E%3Cpath d='M32 162 L66 146 L94 176 L58 196 Z M66 146 L104 118 M404 52 L446 72 L478 48 M446 72 L434 114 L476 128 M408 182 L442 164 L474 190'/%3E%3C/g%3E%3Cg fill='%23dce8ff' fill-opacity='0.64'%3E%3Ccircle cx='32' cy='162' r='1.7'/%3E%3Ccircle cx='66' cy='146' r='2.1'/%3E%3Ccircle cx='94' cy='176' r='1.5'/%3E%3Ccircle cx='58' cy='196' r='1.5'/%3E%3Ccircle cx='104' cy='118' r='1.8'/%3E%3Ccircle cx='404' cy='52' r='1.6'/%3E%3Ccircle cx='446' cy='72' r='2.2'/%3E%3Ccircle cx='478' cy='48' r='1.6'/%3E%3Ccircle cx='434' cy='114' r='1.7'/%3E%3Ccircle cx='476' cy='128' r='1.5'/%3E%3Ccircle cx='408' cy='182' r='1.5'/%3E%3Ccircle cx='442' cy='164' r='2'/%3E%3Ccircle cx='474' cy='190' r='1.6'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100% 100%;
@@ -110,11 +110,11 @@
   gap: 8px;
   padding: 6px 16px;
   border-radius: 999px;
-  border: 1px solid #8ea7ec5c;
-  background: linear-gradient(90deg, #1b2144d4, #2b2454d4, #1b2144d4);
+  border: 1px solid #8ea7ec66;
+  background: linear-gradient(90deg, #1b2144eb, #2b2454eb, #1b2144eb);
   color: #e0e7ff;
   letter-spacing: 2.2px;
-  box-shadow: 0 0 22px #6a76eb38, inset 0 1px 0 #d4e2ff28;
+  box-shadow: 0 0 22px #6a76eb3d, inset 0 1px 0 #d4e2ff2e;
 }
 
 .world.theme-cosmos.public-page .eyebrow > span,
@@ -126,17 +126,17 @@
 
 .world.theme-cosmos.public-page .avatar,
 .world.theme-cosmos .phone-preview .avatar {
-  border: 2.5px solid #aac5ffa6;
+  border: 2.5px solid #aac5ffb0;
   background: #1f2447;
   box-shadow:
-    0 0 0 4px #6b76d424,
-    0 0 32px #7c6bf766,
-    0 0 14px #7ed2ff47;
+    0 0 0 4px #6b76d429,
+    0 0 32px #7c6bf76b,
+    0 0 14px #7ed2ff4d;
 }
 
 .world.theme-cosmos.public-page .online,
 .world.theme-cosmos .phone-preview .online {
-  border-color: #171a34;
+  border-color: #141732;
   background: #8af0c9;
   box-shadow: 0 0 8px #8af0c999;
 }
@@ -147,8 +147,8 @@
   color: #f4f0ff;
   letter-spacing: -1px;
   text-shadow:
-    0 0 24px #a896ff8c,
-    0 0 8px #d7ccff44,
+    0 0 24px #a896ff94,
+    0 0 8px #d7ccff4d,
     0 2px 10px #060816b3;
 }
 
@@ -164,10 +164,10 @@
 
 .world.theme-cosmos.public-page .status,
 .world.theme-cosmos .phone-preview .status {
-  border: 1px solid #d7a05e6b;
-  background: linear-gradient(90deg, #2a2229bd, #36292abd);
+  border: 1px solid #d7a05e70;
+  background: linear-gradient(90deg, #2a2229db, #36292adb);
   color: #f3dab6;
-  box-shadow: 0 0 18px #d7a05e28, inset 0 1px 0 #ffe3b81f;
+  box-shadow: 0 0 18px #d7a05e2e, inset 0 1px 0 #ffe3b822;
 }
 
 .world.theme-cosmos.public-page .status > span,
@@ -179,7 +179,7 @@
 .world.theme-cosmos.public-page .link-heading,
 .world.theme-cosmos .phone-preview .link-heading {
   color: #b8c4e8;
-  border-bottom: 1px solid #7f97db33;
+  border-bottom: 1px solid #7f97db38;
   padding-bottom: 12px;
 }
 
@@ -199,7 +199,7 @@
   position: relative;
   overflow: hidden;
   border-radius: 14px;
-  backdrop-filter: blur(12px);
+  backdrop-filter: none;
   box-shadow: none;
   transition: transform .32s cubic-bezier(.2, .8, .2, 1), border-color .3s, box-shadow .3s, background .3s;
 }
@@ -217,6 +217,8 @@
   inset: 0;
   pointer-events: none;
   z-index: 0;
+  opacity: 0.92;
+  transition: opacity .3s ease, transform .4s cubic-bezier(.2, .8, .2, 1);
 }
 
 .world.theme-cosmos.public-page .link-card::after,
@@ -234,6 +236,11 @@
   z-index: 0;
 }
 
+.world.theme-cosmos.public-page .link-card:hover::before,
+.world.theme-cosmos .phone-preview .link-card:hover::before {
+  opacity: 1;
+}
+
 .world.theme-cosmos.public-page .link-card:hover::after,
 .world.theme-cosmos .phone-preview .link-card:hover::after {
   transform: translateX(430%) rotate(12deg);
@@ -241,7 +248,7 @@
 
 .world.theme-cosmos.public-page .link-card:hover,
 .world.theme-cosmos .phone-preview .link-card:hover {
-  transform: translateY(-3px) scale(1.01);
+  transform: translateY(-3px) scale(1.012);
 }
 
 .world.theme-cosmos.public-page .link-copy strong,
@@ -269,148 +276,312 @@
   border-radius: 11px;
 }
 
-/* Card 1: Deep Cerulean + Satellite inline SVG accent */
+/* Card 1: Deep Cerulean + Crisp Satellite Motif + Corner Starlight Ticks */
 .world.theme-cosmos.public-page .link-card:nth-child(4n+1),
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+1) {
-  background: linear-gradient(112deg, #163360d4 0%, #1e467ac4 58%, #285b92d4 100%);
-  border: 1px solid #66b2ff6b;
-  box-shadow: 0 8px 26px #07132c55, inset 0 1px 0 #9fd3ff30;
+  background:
+    linear-gradient(#9dd6ff, #9dd6ff) 8px 8px / 7px 1px no-repeat,
+    linear-gradient(#9dd6ff, #9dd6ff) 8px 8px / 1px 7px no-repeat,
+    linear-gradient(#9dd6ff, #9dd6ff) calc(100% - 8px) 8px / 7px 1px no-repeat,
+    linear-gradient(#9dd6ff, #9dd6ff) calc(100% - 8px) 8px / 1px 7px no-repeat,
+    linear-gradient(#9dd6ff, #9dd6ff) 8px calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#9dd6ff, #9dd6ff) 8px calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(#9dd6ff, #9dd6ff) calc(100% - 8px) calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#9dd6ff, #9dd6ff) calc(100% - 8px) calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(112deg, #142f5aeb 0%, #1b4174e6 58%, #25558ceb 100%);
+  border: 1px solid #6ab5ff78;
+  box-shadow: 0 8px 24px #07132c66, inset 0 1px 0 #a8d8ff36;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+1)::before,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+1)::before {
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 60'%3E%3Cg stroke='%23b5e0ff' stroke-opacity='0.6' stroke-width='1.4' fill='none'%3E%3Crect x='34' y='24' width='12' height='12' rx='2' fill='%237cc4ff' fill-opacity='0.28'/%3E%3Crect x='14' y='16' width='16' height='10' rx='1.5' transform='rotate(-22 22 21)' fill='%2366b2ff' fill-opacity='0.22'/%3E%3Crect x='50' y='34' width='16' height='10' rx='1.5' transform='rotate(-22 58 39)' fill='%2366b2ff' fill-opacity='0.22'/%3E%3Cpath d='M30 25 L34 28 M46 32 L50 35 M40 36 L40 44'/%3E%3Ccircle cx='40' cy='46' r='1.8' fill='%23ffffff' fill-opacity='0.8'/%3E%3C/g%3E%3Cg fill='%23dceeff' fill-opacity='0.65'%3E%3Ccircle cx='12' cy='45' r='1.1'/%3E%3Ccircle cx='66' cy='14' r='1.3'/%3E%3Ccircle cx='25' cy='10' r='0.9'/%3E%3C/g%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 60'%3E%3Cg stroke='%23c4e6ff' stroke-opacity='0.78' stroke-width='1.45' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Crect x='35' y='24' width='12' height='12' rx='2' fill='%237cc4ff' fill-opacity='0.34'/%3E%3Crect x='14' y='16' width='17' height='10' rx='1.5' transform='rotate(-22 22 21)' fill='%2366b2ff' fill-opacity='0.28'/%3E%3Crect x='51' y='34' width='17' height='10' rx='1.5' transform='rotate(-22 59 39)' fill='%2366b2ff' fill-opacity='0.28'/%3E%3Cpath d='M18 19 L28 24 M54 36 L64 41 M30 25 L35 28 M47 32 L51 35 M41 36 L41 44'/%3E%3Cpath d='M36 47 Q41 51 46 47' stroke-opacity='0.5'/%3E%3Ccircle cx='41' cy='45' r='1.8' fill='%23ffffff' fill-opacity='0.9'/%3E%3C/g%3E%3Cg fill='%23e8f4ff' fill-opacity='0.8'%3E%3Cpath d='M67 10 L68 13 L71 14 L68 15 L67 18 L66 15 L63 14 L66 13 Z'/%3E%3Ccircle cx='12' cy='45' r='1.2'/%3E%3Ccircle cx='25' cy='10' r='1'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 44px center;
-  background-size: 74px 56px;
+  background-size: 78px 56px;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+1) .link-icon,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+1) .link-icon {
-  background: #142f59de;
-  border: 1px solid #7cc4ff54;
-  color: #a8daff;
+  background: #122b52eb;
+  border: 1px solid #7cc4ff60;
+  color: #b0deff;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+1) .featured-label,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+1) .featured-label {
-  color: #b5e0ff;
+  color: #bde4ff;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+1):hover,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+1):hover {
-  background: linear-gradient(112deg, #1c3f75e6 0%, #245390db 58%, #306caae6 100%);
-  border-color: #8fd0ff;
-  box-shadow: 0 12px 32px #1a5ca65c, inset 0 1px 0 #cbe8ff4a;
+  background:
+    linear-gradient(#c4e8ff, #c4e8ff) 8px 8px / 8px 1px no-repeat,
+    linear-gradient(#c4e8ff, #c4e8ff) 8px 8px / 1px 8px no-repeat,
+    linear-gradient(#c4e8ff, #c4e8ff) calc(100% - 8px) 8px / 8px 1px no-repeat,
+    linear-gradient(#c4e8ff, #c4e8ff) calc(100% - 8px) 8px / 1px 8px no-repeat,
+    linear-gradient(#c4e8ff, #c4e8ff) 8px calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#c4e8ff, #c4e8ff) 8px calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(#c4e8ff, #c4e8ff) calc(100% - 8px) calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#c4e8ff, #c4e8ff) calc(100% - 8px) calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(112deg, #1b3d73f5 0%, #24528ff0 58%, #2e69a8f5 100%);
+  border-color: #99d5ff;
+  box-shadow:
+    0 12px 34px #2478d466,
+    0 0 36px #58a6ff44,
+    inset 0 1px 0 #d4edff52;
 }
 
-/* Card 2: Emerald Teal Nebula + Orbiting Globe inline SVG accent */
+/* Card 2: Teal Nebula + Crisp Ringed Planet Motif + Corner Starlight Ticks */
 .world.theme-cosmos.public-page .link-card:nth-child(4n+2),
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+2) {
-  background: linear-gradient(112deg, #123e48d4 0%, #185157c4 58%, #206869d4 100%);
-  border: 1px solid #59dfc46b;
-  box-shadow: 0 8px 26px #061c2255, inset 0 1px 0 #8ff5df30;
+  background:
+    linear-gradient(#8ef5de, #8ef5de) 8px 8px / 7px 1px no-repeat,
+    linear-gradient(#8ef5de, #8ef5de) 8px 8px / 1px 7px no-repeat,
+    linear-gradient(#8ef5de, #8ef5de) calc(100% - 8px) 8px / 7px 1px no-repeat,
+    linear-gradient(#8ef5de, #8ef5de) calc(100% - 8px) 8px / 1px 7px no-repeat,
+    linear-gradient(#8ef5de, #8ef5de) 8px calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#8ef5de, #8ef5de) 8px calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(#8ef5de, #8ef5de) calc(100% - 8px) calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#8ef5de, #8ef5de) calc(100% - 8px) calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(112deg, #103a44eb 0%, #164c52e6 58%, #1e6264eb 100%);
+  border: 1px solid #5ee2c778;
+  box-shadow: 0 8px 24px #061c2266, inset 0 1px 0 #9cf8e436;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+2)::before,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+2)::before {
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 60'%3E%3Cg stroke='%239bf7e2' stroke-opacity='0.6' stroke-width='1.3' fill='none'%3E%3Ccircle cx='40' cy='30' r='13' fill='%2359dfc4' fill-opacity='0.22'/%3E%3Cellipse cx='40' cy='30' rx='26' ry='8' transform='rotate(-20 40 30)'/%3E%3Ccircle cx='63' cy='21' r='2.2' fill='%23ffffff' fill-opacity='0.85'/%3E%3C/g%3E%3Cg fill='%23c8fff1' fill-opacity='0.65'%3E%3Ccircle cx='14' cy='18' r='1.2'/%3E%3Ccircle cx='68' cy='46' r='1.1'/%3E%3C/g%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 60'%3E%3Cg stroke='%23a6f9e7' stroke-opacity='0.78' stroke-width='1.4' stroke-linecap='round' fill='none'%3E%3Ccircle cx='42' cy='30' r='13' fill='%2359dfc4' fill-opacity='0.28'/%3E%3Cpath d='M32 26 Q42 29 52 24' stroke-opacity='0.55'/%3E%3Cpath d='M31 33 Q42 36 53 31' stroke-opacity='0.45'/%3E%3Cellipse cx='42' cy='30' rx='27' ry='8.5' transform='rotate(-20 42 30)'/%3E%3Ccircle cx='65' cy='21' r='2.3' fill='%23ffffff' fill-opacity='0.92'/%3E%3C/g%3E%3Cg fill='%23d4fff4' fill-opacity='0.8'%3E%3Cpath d='M16 14 L17 17 L20 18 L17 19 L16 22 L15 19 L12 18 L15 17 Z'/%3E%3Ccircle cx='69' cy='46' r='1.2'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 44px center;
-  background-size: 74px 56px;
+  background-size: 78px 56px;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+2) .link-icon,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+2) .link-icon {
-  background: #103942de;
-  border: 1px solid #6cebd054;
-  color: #9bf7e2;
+  background: #0e343deb;
+  border: 1px solid #6cebd060;
+  color: #a4fae6;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+2) .featured-label,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+2) .featured-label {
-  color: #aaf9e6;
+  color: #b2fbe9;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+2):hover,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+2):hover {
-  background: linear-gradient(112deg, #174b57e6 0%, #1e6269db 58%, #277b7ce6 100%);
-  border-color: #85f2da;
-  box-shadow: 0 12px 32px #17786e5c, inset 0 1px 0 #bdfbeb4a;
+  background:
+    linear-gradient(#b8fce9, #b8fce9) 8px 8px / 8px 1px no-repeat,
+    linear-gradient(#b8fce9, #b8fce9) 8px 8px / 1px 8px no-repeat,
+    linear-gradient(#b8fce9, #b8fce9) calc(100% - 8px) 8px / 8px 1px no-repeat,
+    linear-gradient(#b8fce9, #b8fce9) calc(100% - 8px) 8px / 1px 8px no-repeat,
+    linear-gradient(#b8fce9, #b8fce9) 8px calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#b8fce9, #b8fce9) 8px calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(#b8fce9, #b8fce9) calc(100% - 8px) calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#b8fce9, #b8fce9) calc(100% - 8px) calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(112deg, #164954f5 0%, #1d5f66f0 58%, #25787af5 100%);
+  border-color: #8cf5de;
+  box-shadow:
+    0 12px 34px #1d9a8c66,
+    0 0 36px #55e2c644,
+    inset 0 1px 0 #c9fcf052;
 }
 
-/* Card 3: Violet Cosmos + Shooting Comet inline SVG accent */
+/* Card 3: Violet Cosmos + Crisp Comet Motif + Corner Starlight Ticks */
 .world.theme-cosmos.public-page .link-card:nth-child(4n+3),
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+3) {
-  background: linear-gradient(112deg, #271f54d4 0%, #372970c4 58%, #4a3488d4 100%);
-  border: 1px solid #9d82ff6b;
-  box-shadow: 0 8px 26px #100b2955, inset 0 1px 0 #c6b5ff30;
+  background:
+    linear-gradient(#c2b0ff, #c2b0ff) 8px 8px / 7px 1px no-repeat,
+    linear-gradient(#c2b0ff, #c2b0ff) 8px 8px / 1px 7px no-repeat,
+    linear-gradient(#c2b0ff, #c2b0ff) calc(100% - 8px) 8px / 7px 1px no-repeat,
+    linear-gradient(#c2b0ff, #c2b0ff) calc(100% - 8px) 8px / 1px 7px no-repeat,
+    linear-gradient(#c2b0ff, #c2b0ff) 8px calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#c2b0ff, #c2b0ff) 8px calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(#c2b0ff, #c2b0ff) calc(100% - 8px) calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#c2b0ff, #c2b0ff) calc(100% - 8px) calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(112deg, #241d4feb 0%, #34266be6 58%, #463182eb 100%);
+  border: 1px solid #a288ff78;
+  box-shadow: 0 8px 24px #100b2966, inset 0 1px 0 #cbbaff36;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+3)::before,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+3)::before {
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 60'%3E%3Cdefs%3E%3ClinearGradient id='cm' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23ffffff' stop-opacity='0.9'/%3E%3Cstop offset='1' stop-color='%239d82ff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M22 44 L64 16' stroke='url(%23cm)' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M26 46 L58 26' stroke='%23cbbcff' stroke-opacity='0.5' stroke-width='1.5' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='44' r='4.2' fill='%23ffffff' fill-opacity='0.92'/%3E%3Cg fill='%23e0d4ff' fill-opacity='0.7'%3E%3Ccircle cx='14' cy='18' r='1.3'/%3E%3Ccircle cx='66' cy='44' r='1.1'/%3E%3Ccircle cx='42' cy='14' r='0.9'/%3E%3C/g%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 60'%3E%3Cdefs%3E%3ClinearGradient id='cm2' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23ffffff' stop-opacity='0.95'/%3E%3Cstop offset='0.45' stop-color='%23cbbcff' stop-opacity='0.65'/%3E%3Cstop offset='1' stop-color='%239d82ff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M22 44 L67 14' stroke='url(%23cm2)' stroke-width='4.8' stroke-linecap='round'/%3E%3Cpath d='M25 46 L59 25' stroke='%23d8ccff' stroke-opacity='0.65' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='22' cy='44' r='4.4' fill='%23ffffff'/%3E%3Ccircle cx='22' cy='44' r='7.2' fill='%23b59eff' fill-opacity='0.3'/%3E%3Cg fill='%23eadfff' fill-opacity='0.82'%3E%3Cpath d='M16 14 L17 17 L20 18 L17 19 L16 22 L15 19 L12 18 L15 17 Z'/%3E%3Ccircle cx='66' cy='44' r='1.2'/%3E%3Ccircle cx='42' cy='14' r='1'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 44px center;
-  background-size: 74px 56px;
+  background-size: 78px 56px;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+3) .link-icon,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+3) .link-icon {
-  background: #231b4dde;
-  border: 1px solid #ab92ff54;
-  color: #cbbcff;
+  background: #201847eb;
+  border: 1px solid #ab92ff60;
+  color: #d2c4ff;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+3) .featured-label,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+3) .featured-label {
-  color: #d6c8ff;
+  color: #dcd0ff;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+3):hover,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+3):hover {
-  background: linear-gradient(112deg, #312769e6 0%, #423185db 58%, #583fa1e6 100%);
-  border-color: #bda8ff;
-  box-shadow: 0 12px 32px #4e34a85c, inset 0 1px 0 #ded3ff4a;
+  background:
+    linear-gradient(#ded3ff, #ded3ff) 8px 8px / 8px 1px no-repeat,
+    linear-gradient(#ded3ff, #ded3ff) 8px 8px / 1px 8px no-repeat,
+    linear-gradient(#ded3ff, #ded3ff) calc(100% - 8px) 8px / 8px 1px no-repeat,
+    linear-gradient(#ded3ff, #ded3ff) calc(100% - 8px) 8px / 1px 8px no-repeat,
+    linear-gradient(#ded3ff, #ded3ff) 8px calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#ded3ff, #ded3ff) 8px calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(#ded3ff, #ded3ff) calc(100% - 8px) calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#ded3ff, #ded3ff) calc(100% - 8px) calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(112deg, #2e2463f5 0%, #402f82f0 58%, #543c9cf5 100%);
+  border-color: #c4b0ff;
+  box-shadow:
+    0 12px 34px #6344c466,
+    0 0 36px #9574ff44,
+    inset 0 1px 0 #e6ddff52;
 }
 
-/* Card 4: Cosmic Rose + Spiral Galaxy inline SVG accent */
+/* Card 4: Cosmic Rose + Crisp Spiral Galaxy Motif + Corner Starlight Ticks */
 .world.theme-cosmos.public-page .link-card:nth-child(4n+4),
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+4) {
-  background: linear-gradient(112deg, #47203ed4 0%, #5e294ec4 58%, #773360d4 100%);
-  border: 1px solid #ec82a86b;
-  box-shadow: 0 8px 26px #1f0a1b55, inset 0 1px 0 #ffb3cf30;
+  background:
+    linear-gradient(#ffb0ce, #ffb0ce) 8px 8px / 7px 1px no-repeat,
+    linear-gradient(#ffb0ce, #ffb0ce) 8px 8px / 1px 7px no-repeat,
+    linear-gradient(#ffb0ce, #ffb0ce) calc(100% - 8px) 8px / 7px 1px no-repeat,
+    linear-gradient(#ffb0ce, #ffb0ce) calc(100% - 8px) 8px / 1px 7px no-repeat,
+    linear-gradient(#ffb0ce, #ffb0ce) 8px calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#ffb0ce, #ffb0ce) 8px calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(#ffb0ce, #ffb0ce) calc(100% - 8px) calc(100% - 8px) / 7px 1px no-repeat,
+    linear-gradient(#ffb0ce, #ffb0ce) calc(100% - 8px) calc(100% - 8px) / 1px 7px no-repeat,
+    linear-gradient(112deg, #431d3aeb 0%, #59264ae6 58%, #73305ceb 100%);
+  border: 1px solid #ee86ab78;
+  box-shadow: 0 8px 24px #1f0a1b66, inset 0 1px 0 #ffb8d336;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+4)::before,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+4)::before {
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 60'%3E%3Cg transform='rotate(-18 40 30)' stroke='%23ffc4dc' stroke-opacity='0.6' stroke-width='1.4' fill='none'%3E%3Cpath d='M40 30 C44 26 52 28 53 34 C54 41 42 45 33 41 C22 36 22 22 35 17 C49 12 63 21 62 35'/%3E%3Cpath d='M40 30 C36 34 28 32 27 26 C26 19 38 15 47 19'/%3E%3C/g%3E%3Ccircle cx='40' cy='30' r='3.5' fill='%23ffe3ef' fill-opacity='0.9'/%3E%3Cg fill='%23ffd6e8' fill-opacity='0.7'%3E%3Ccircle cx='14' cy='42' r='1.2'/%3E%3Ccircle cx='66' cy='15' r='1.3'/%3E%3Ccircle cx='22' cy='14' r='0.9'/%3E%3C/g%3E%3C/svg%3E");
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 84 60'%3E%3Cg transform='rotate(-18 42 30)' stroke='%23ffcee0' stroke-opacity='0.78' stroke-width='1.5' stroke-linecap='round' fill='none'%3E%3Cpath d='M42 30 C46 26 54 28 55 34 C56 41 44 45 35 41 C24 36 24 22 37 17 C51 12 65 21 64 35'/%3E%3Cpath d='M42 30 C38 34 30 32 29 26 C28 19 40 15 49 19 C58 23 59 35 49 41' stroke-opacity='0.6'/%3E%3C/g%3E%3Ccircle cx='42' cy='30' r='3.6' fill='%23ffeef5'/%3E%3Ccircle cx='42' cy='30' r='6.8' fill='%23ff9cc2' fill-opacity='0.32'/%3E%3Cg fill='%23ffdce9' fill-opacity='0.82'%3E%3Cpath d='M67 11 L68 14 L71 15 L68 16 L67 19 L66 16 L63 15 L66 14 Z'/%3E%3Ccircle cx='14' cy='42' r='1.2'/%3E%3Ccircle cx='22' cy='14' r='1'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 44px center;
-  background-size: 74px 56px;
+  background-size: 78px 56px;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+4) .link-icon,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+4) .link-icon {
-  background: #421c39de;
-  border: 1px solid #f48fb354;
-  color: #ffb9d3;
+  background: #3d1934eb;
+  border: 1px solid #f48fb360;
+  color: #ffc2d9;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+4) .featured-label,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+4) .featured-label {
-  color: #ffc7dc;
+  color: #ffcee0;
 }
 
 .world.theme-cosmos.public-page .link-card:nth-child(4n+4):hover,
 .world.theme-cosmos .phone-preview .link-card:nth-child(4n+4):hover {
-  background: linear-gradient(112deg, #57274ce6 0%, #70315ddb 58%, #8c3c71e6 100%);
-  border-color: #ffa6c6;
-  box-shadow: 0 12px 32px #9c34645c, inset 0 1px 0 #ffd0e24a;
+  background:
+    linear-gradient(#ffd4e4, #ffd4e4) 8px 8px / 8px 1px no-repeat,
+    linear-gradient(#ffd4e4, #ffd4e4) 8px 8px / 1px 8px no-repeat,
+    linear-gradient(#ffd4e4, #ffd4e4) calc(100% - 8px) 8px / 8px 1px no-repeat,
+    linear-gradient(#ffd4e4, #ffd4e4) calc(100% - 8px) 8px / 1px 8px no-repeat,
+    linear-gradient(#ffd4e4, #ffd4e4) 8px calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#ffd4e4, #ffd4e4) 8px calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(#ffd4e4, #ffd4e4) calc(100% - 8px) calc(100% - 8px) / 8px 1px no-repeat,
+    linear-gradient(#ffd4e4, #ffd4e4) calc(100% - 8px) calc(100% - 8px) / 1px 8px no-repeat,
+    linear-gradient(112deg, #542449f5 0%, #6e2f5bf0 58%, #8c3a71f5 100%);
+  border-color: #ffaccb;
+  box-shadow:
+    0 12px 34px #b83d7566,
+    0 0 36px #f27aa844,
+    inset 0 1px 0 #ffd6e652;
+}
+
+/* Featured boost */
+.world.theme-cosmos.public-page .link-card.featured,
+.world.theme-cosmos .phone-preview .link-card.featured {
+  box-shadow:
+    0 10px 28px #07132c77,
+    0 0 26px #5faeff2e,
+    inset 0 1px 0 #bde2ff42;
+}
+
+.world.theme-cosmos.public-page .link-card.featured:hover,
+.world.theme-cosmos .phone-preview .link-card.featured:hover {
+  box-shadow:
+    0 14px 36px #2478d477,
+    0 0 42px #66b8ff55,
+    inset 0 1px 0 #daf0ff5e;
+}
+
+/* Floating Theme Elements (.theme-floater tf-1..tf-6): Starlight Glow & Orbital Hover Reaction */
+.world.theme-cosmos.public-page .theme-floater,
+.world.theme-cosmos .phone-preview .theme-floater {
+  color: #dbe8ff;
+  filter: drop-shadow(0 0 8px #8cb8ffaa) drop-shadow(0 0 18px #7b5eff66);
+  transition:
+    transform .55s cubic-bezier(.22, 1, .36, 1),
+    filter .4s ease,
+    opacity .35s ease;
+}
+
+.world.theme-cosmos.public-page .theme-floater.tf-2,
+.world.theme-cosmos.public-page .theme-floater.tf-5,
+.world.theme-cosmos .phone-preview .theme-floater.tf-2,
+.world.theme-cosmos .phone-preview .theme-floater.tf-5 {
+  color: #ffe2a8;
+  filter: drop-shadow(0 0 9px #ffd180aa) drop-shadow(0 0 18px #c986ff55);
+}
+
+.world.theme-cosmos.public-page .theme-floater.tf-3,
+.world.theme-cosmos.public-page .theme-floater.tf-6,
+.world.theme-cosmos .phone-preview .theme-floater.tf-3,
+.world.theme-cosmos .phone-preview .theme-floater.tf-6 {
+  color: #d6c4ff;
+  filter: drop-shadow(0 0 9px #ae92ffaa) drop-shadow(0 0 18px #66b2ff55);
+}
+
+.world.theme-cosmos.public-page > .profile:hover .theme-floater.tf-1,
+.world.theme-cosmos .phone-preview .profile:hover .theme-floater.tf-1 {
+  transform: translate(-8px, -6px) rotate(16deg) scale(1.14);
+  filter: drop-shadow(0 0 12px #a6d0ffdd) drop-shadow(0 0 26px #785eff88);
+}
+
+.world.theme-cosmos.public-page > .profile:hover .theme-floater.tf-2,
+.world.theme-cosmos .phone-preview .profile:hover .theme-floater.tf-2 {
+  transform: translate(8px, -8px) rotate(-18deg) scale(1.14);
+  filter: drop-shadow(0 0 12px #ffe09edd) drop-shadow(0 0 26px #b57bff88);
+}
+
+.world.theme-cosmos.public-page > .profile:hover .theme-floater.tf-3,
+.world.theme-cosmos .phone-preview .profile:hover .theme-floater.tf-3 {
+  transform: translate(-10px, 2px) rotate(14deg) scale(1.12);
+  filter: drop-shadow(0 0 12px #c2a8ffdd) drop-shadow(0 0 26px #6bb8ff88);
+}
+
+.world.theme-cosmos.public-page > .profile:hover .theme-floater.tf-4,
+.world.theme-cosmos .phone-preview .profile:hover .theme-floater.tf-4 {
+  transform: translate(10px, 3px) rotate(-15deg) scale(1.12);
+  filter: drop-shadow(0 0 12px #9cd4ffdd) drop-shadow(0 0 26px #8266ff88);
+}
+
+.world.theme-cosmos.public-page > .profile:hover .theme-floater.tf-5,
+.world.theme-cosmos .phone-preview .profile:hover .theme-floater.tf-5 {
+  transform: translate(-7px, 8px) rotate(18deg) scale(1.14);
+  filter: drop-shadow(0 0 12px #ffe09edd) drop-shadow(0 0 26px #ff8ec488);
+}
+
+.world.theme-cosmos.public-page > .profile:hover .theme-floater.tf-6,
+.world.theme-cosmos .phone-preview .profile:hover .theme-floater.tf-6 {
+  transform: translate(7px, 8px) rotate(-16deg) scale(1.14);
+  filter: drop-shadow(0 0 12px #d2baffdd) drop-shadow(0 0 26px #68c4ff88);
 }
 
 .world.theme-cosmos.public-page .socials,
@@ -441,9 +612,10 @@
 }
 
 .world.theme-cosmos.public-page .ambient-bar {
-  background: #13172fd6;
+  background: #13172fe6;
   border: 1px solid #7d96db4d;
   color: #c8d3f5;
+  backdrop-filter: none;
   box-shadow: 0 10px 30px #040714ab, 0 0 16px #5872d429, inset 0 1px 0 #c9d9ff1c;
 }
 
@@ -523,13 +695,16 @@
   }
 }
 
-.world.theme-cosmos.public-page.still .petals i {
+.world.theme-cosmos.public-page.still .petals i,
+.world.theme-cosmos.public-page.still .theme-floater {
   animation-play-state: paused !important;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .world.theme-cosmos.public-page .link-card::after,
-  .world.theme-cosmos .phone-preview .link-card::after {
+  .world.theme-cosmos .phone-preview .link-card::after,
+  .world.theme-cosmos.public-page .theme-floater,
+  .world.theme-cosmos .phone-preview .theme-floater {
     transition: none !important;
   }
 }

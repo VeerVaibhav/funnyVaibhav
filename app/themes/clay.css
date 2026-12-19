@@ -20,7 +20,7 @@
 .world.theme-clay.public-page .topbar .wordmark {
   font-family: 'Nunito', 'Outfit', sans-serif;
   color: #fcf7ed;
-  font-weight: 700;
+  font-weight: 800;
   text-shadow: 0 2px 8px #1e334252;
 }
 
@@ -64,13 +64,14 @@
 
 .world.theme-clay.public-page > .profile,
 .world.theme-clay .phone-preview .profile {
-  background: #f2e8d5;
+  background: radial-gradient(circle at 22% 14%, #f8f1e4 0%, #f2e8d5 58%, #eadcc3 100%);
   color: #4a3e35;
-  border: 2px solid #e2d2b7;
-  border-radius: 26px;
+  border: 2px solid #e1d0b4;
+  border-radius: 26px 28px 25px 27px;
   backdrop-filter: none;
-  box-shadow: inset 0 4px 10px #ffffffb3, inset 0 -6px 12px #8c704c2b, 0 18px 42px #2a211838,
-    0 4px 10px #2a21181f;
+  -webkit-backdrop-filter: none;
+  box-shadow: inset 0 4px 10px #ffffffc4, inset 0 -6px 14px #8c704c30, inset 0 0 0 4px #ede0ca78,
+    0 20px 44px #2a211838, 0 5px 12px #2a211822;
 }
 
 .world.theme-clay .phone-preview {
@@ -178,73 +179,152 @@
 
 .world.theme-clay.public-page .link-card,
 .world.theme-clay .phone-preview .link-card {
-  border: 1px solid #ffffff3d;
-  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid #ffffff52;
+  border-radius: 18px 20px 17px 19px;
   color: #4a3e35;
   backdrop-filter: none;
-  box-shadow: inset 0 2px 4px #ffffff80, inset 0 -3px 6px #0000001c, 0 6px 14px #2a211826;
+  -webkit-backdrop-filter: none;
+  box-shadow: inset 0 2px 4px #ffffff88, inset 0 -4px 7px #00000020, 0 6px 14px #2a211826;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease,
+    box-shadow 0.32s ease, border-color 0.25s ease;
 }
 
+.world.theme-clay.public-page .link-card::after,
+.world.theme-clay .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  right: 46px;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  transform: translateY(-50%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.42;
+  pointer-events: none;
+  z-index: 0;
+  transition: transform 0.32s ease, opacity 0.32s ease;
+}
+
+.world.theme-clay .phone-preview .link-card::after {
+  right: 34px;
+  width: 40px;
+  height: 40px;
+}
+
+/* Card 1: Powder Blue with embossed clay cloud bump */
 .world.theme-clay.public-page .link-card:nth-child(4n + 1),
 .world.theme-clay.public-page .link-card.featured:nth-child(4n + 1),
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 1),
 .world.theme-clay .phone-preview .link-card.featured:nth-child(4n + 1) {
-  background: #95bddb;
-  border-color: #ffffff44;
+  background: linear-gradient(170deg, #a2c7e2 0%, #95bddb 62%, #87b1d1 100%);
+  border-color: #ffffff5c;
+  border-radius: 19px 17px 20px 18px;
 }
 
+.world.theme-clay.public-page .link-card:nth-child(4n + 1)::after,
+.world.theme-clay .phone-preview .link-card:nth-child(4n + 1)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M16 42c-5 0-8-3-8-7 0-4 3-7 7-7 1-6 7-11 13-11 5 0 9 3 11 7 2-1 4-1 6-1 6 0 11 5 11 11 0 5-4 8-9 8H16z' fill='%235684a8' opacity='.55' transform='translate(0,2)'/%3E%3Cpath d='M16 42c-5 0-8-3-8-7 0-4 3-7 7-7 1-6 7-11 13-11 5 0 9 3 11 7 2-1 4-1 6-1 6 0 11 5 11 11 0 5-4 8-9 8H16z' fill='%23dcecf8' opacity='.75'/%3E%3C/svg%3E");
+}
+
+/* Card 2: Buttercream with embossed clay sun dot */
 .world.theme-clay.public-page .link-card:nth-child(4n + 2),
 .world.theme-clay.public-page .link-card.featured:nth-child(4n + 2),
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 2),
 .world.theme-clay .phone-preview .link-card.featured:nth-child(4n + 2) {
-  background: #ebd08b;
-  border-color: #ffffff44;
+  background: linear-gradient(170deg, #f2da9a 0%, #ebd08b 62%, #dfc176 100%);
+  border-color: #ffffff5c;
+  border-radius: 17px 20px 18px 19px;
 }
 
+.world.theme-clay.public-page .link-card:nth-child(4n + 2)::after,
+.world.theme-clay .phone-preview .link-card:nth-child(4n + 2)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='34' r='13' fill='%23b5872b' opacity='.5'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%23fff2c7' opacity='.78'/%3E%3Cg stroke='%23b5872b' stroke-width='3.5' stroke-linecap='round' opacity='.45'%3E%3Cpath d='M32 10v5M32 49v5M10 32h5M49 32h5M17 17l3.5 3.5M43.5 43.5L47 47M47 17l-3.5 3.5M20.5 43.5L17 47'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Card 3: Soft Lavender with concave clay crescent indent */
 .world.theme-clay.public-page .link-card:nth-child(4n + 3),
 .world.theme-clay.public-page .link-card.featured:nth-child(4n + 3),
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 3),
 .world.theme-clay .phone-preview .link-card.featured:nth-child(4n + 3) {
-  background: #b7a2d1;
-  border-color: #ffffff44;
+  background: linear-gradient(170deg, #c4b0dc 0%, #b7a2d1 62%, #a68ec4 100%);
+  border-color: #ffffff5c;
+  border-radius: 20px 18px 19px 17px;
 }
 
+.world.theme-clay.public-page .link-card:nth-child(4n + 3)::after,
+.world.theme-clay .phone-preview .link-card:nth-child(4n + 3)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M38 14c-10 2-17 11-16 21 1 11 11 18 22 16-6 3-13 2-19-2-8-6-11-17-6-26 4-7 11-11 19-9z' fill='%236d5391' opacity='.55'/%3E%3Cpath d='M39 16c-9 2-15 10-14 20 1 10 10 16 19 14-5 2-11 1-16-2-7-5-10-15-5-23 3-6 9-10 16-9z' fill='%23ede5f7' opacity='.72'/%3E%3Ccircle cx='46' cy='22' r='3' fill='%236d5391' opacity='.42'/%3E%3Ccircle cx='50' cy='34' r='2.2' fill='%23ede5f7' opacity='.7'/%3E%3C/svg%3E");
+}
+
+/* Card 4: Terracotta Rose with pressed clay sakura petal imprint */
 .world.theme-clay.public-page .link-card:nth-child(4n + 4),
 .world.theme-clay.public-page .link-card.featured:nth-child(4n + 4),
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 4),
 .world.theme-clay .phone-preview .link-card.featured:nth-child(4n + 4) {
-  background: #e39a93;
-  border-color: #ffffff44;
+  background: linear-gradient(170deg, #eba9a2 0%, #e39a93 62%, #d78880 100%);
+  border-color: #ffffff5c;
+  border-radius: 18px 19px 17px 20px;
+}
+
+.world.theme-clay.public-page .link-card:nth-child(4n + 4)::after,
+.world.theme-clay .phone-preview .link-card:nth-child(4n + 4)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg transform='translate(32,33)' fill='%23a64c47' opacity='.45'%3E%3Cellipse cy='-11' rx='5.5' ry='8'/%3E%3Cellipse cy='-11' rx='5.5' ry='8' transform='rotate(72)'/%3E%3Cellipse cy='-11' rx='5.5' ry='8' transform='rotate(144)'/%3E%3Cellipse cy='-11' rx='5.5' ry='8' transform='rotate(216)'/%3E%3Cellipse cy='-11' rx='5.5' ry='8' transform='rotate(288)'/%3E%3C/g%3E%3Cg transform='translate(32,31)' fill='%23fce2df' opacity='.72'%3E%3Cellipse cy='-11' rx='5' ry='7.5'/%3E%3Cellipse cy='-11' rx='5' ry='7.5' transform='rotate(72)'/%3E%3Cellipse cy='-11' rx='5' ry='7.5' transform='rotate(144)'/%3E%3Cellipse cy='-11' rx='5' ry='7.5' transform='rotate(216)'/%3E%3Cellipse cy='-11' rx='5' ry='7.5' transform='rotate(288)'/%3E%3Ccircle r='4.2' fill='%23f5d178'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 .world.theme-clay.public-page .link-card:hover,
 .world.theme-clay .phone-preview .link-card:hover {
-  transform: translateY(-3px) scale(1.012);
-  box-shadow: inset 0 3px 5px #ffffff99, inset 0 -3px 6px #00000022, 0 10px 22px #2a211833;
+  transform: translateY(-4px) scale(1.014);
+  box-shadow: inset 0 3px 6px #ffffffa6, inset 0 -4px 7px #00000024, 0 12px 24px #2a211833,
+    0 0 18px #f2e8d566;
+}
+
+.world.theme-clay.public-page .link-card:active,
+.world.theme-clay .phone-preview .link-card:active {
+  transform: translateY(1px) scale(0.99);
+}
+
+.world.theme-clay.public-page .link-card:hover::after,
+.world.theme-clay .phone-preview .link-card:hover::after {
+  opacity: 0.64;
+  transform: translateY(-50%) scale(1.08) rotate(5deg);
 }
 
 .world.theme-clay.public-page .link-card:nth-child(4n + 1):hover,
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 1):hover {
-  background: #a2c7e3;
-  border-color: #ffffff66;
+  background: linear-gradient(170deg, #add0ea 0%, #a2c7e3 62%, #92bad9 100%);
+  border-color: #ffffff80;
 }
 
 .world.theme-clay.public-page .link-card:nth-child(4n + 2):hover,
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 2):hover {
-  background: #f0d797;
-  border-color: #ffffff66;
+  background: linear-gradient(170deg, #f6e1a7 0%, #f0d797 62%, #e6c97f 100%);
+  border-color: #ffffff80;
 }
 
 .world.theme-clay.public-page .link-card:nth-child(4n + 3):hover,
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 3):hover {
-  background: #c3afd9;
-  border-color: #ffffff66;
+  background: linear-gradient(170deg, #cebce4 0%, #c3afd9 62%, #b199cc 100%);
+  border-color: #ffffff80;
 }
 
 .world.theme-clay.public-page .link-card:nth-child(4n + 4):hover,
 .world.theme-clay .phone-preview .link-card:nth-child(4n + 4):hover {
-  background: #e9a7a0;
-  border-color: #ffffff66;
+  background: linear-gradient(170deg, #f0b5af 0%, #e9a7a0 62%, #de938b 100%);
+  border-color: #ffffff80;
+}
+
+.world.theme-clay.public-page .link-icon,
+.world.theme-clay.public-page .link-copy,
+.world.theme-clay.public-page .link-arrow,
+.world.theme-clay .phone-preview .link-icon,
+.world.theme-clay .phone-preview .link-copy,
+.world.theme-clay .phone-preview .link-arrow {
+  position: relative;
+  z-index: 1;
 }
 
 .world.theme-clay.public-page .featured-label,
@@ -356,6 +436,7 @@
   border: 1.5px solid #dfd0b6;
   border-radius: 999px;
   backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   box-shadow: inset 0 2px 4px #ffffff80, inset 0 -3px 6px #0000001c, 0 6px 14px #2a211826;
 }
 
@@ -389,6 +470,47 @@
 
 .world.theme-clay.public-page .scene-caption small {
   color: #6e5c4d;
+}
+
+/* Tactile polymer clay floaters */
+.world.theme-clay.public-page .theme-floater,
+.world.theme-clay .phone-preview .theme-floater {
+  filter: drop-shadow(0 5px 8px rgba(42, 33, 24, 0.28)) drop-shadow(0 1px 0 rgba(255, 255, 255, 0.55));
+}
+
+.world.theme-clay.public-page > .profile:hover .theme-floater,
+.world.theme-clay .phone-preview .profile:hover .theme-floater {
+  filter: drop-shadow(0 8px 13px rgba(42, 33, 24, 0.34)) drop-shadow(0 0 8px rgba(242, 232, 213, 0.45));
+}
+
+.world.theme-clay.public-page > .profile:hover .theme-floater.tf-1,
+.world.theme-clay .phone-preview .profile:hover .theme-floater.tf-1 {
+  transform: translate(-4px, -4px) rotate(-10deg) scale(1.08);
+}
+
+.world.theme-clay.public-page > .profile:hover .theme-floater.tf-2,
+.world.theme-clay .phone-preview .profile:hover .theme-floater.tf-2 {
+  transform: translate(5px, -3px) rotate(12deg) scale(1.08);
+}
+
+.world.theme-clay.public-page > .profile:hover .theme-floater.tf-3,
+.world.theme-clay .phone-preview .profile:hover .theme-floater.tf-3 {
+  transform: translate(-5px, 2px) rotate(-8deg) scale(1.06);
+}
+
+.world.theme-clay.public-page > .profile:hover .theme-floater.tf-4,
+.world.theme-clay .phone-preview .profile:hover .theme-floater.tf-4 {
+  transform: translate(4px, 3px) rotate(10deg) scale(1.06);
+}
+
+.world.theme-clay.public-page > .profile:hover .theme-floater.tf-5,
+.world.theme-clay .phone-preview .profile:hover .theme-floater.tf-5 {
+  transform: translate(-3px, 4px) rotate(-12deg) scale(1.08);
+}
+
+.world.theme-clay.public-page > .profile:hover .theme-floater.tf-6,
+.world.theme-clay .phone-preview .profile:hover .theme-floater.tf-6 {
+  transform: translate(5px, 4px) rotate(9deg) scale(1.08);
 }
 
 .world.theme-clay .petals i {

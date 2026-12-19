@@ -7,8 +7,8 @@
 
 .world.theme-cyber .scene-shade {
   background:
-    linear-gradient(90deg, #0d0f241f, #12132933 35%, #12132938 65%, #0d0f241a),
-    linear-gradient(0deg, #0b0d207a, transparent 58%);
+    linear-gradient(90deg, #0d0f241a, #1213292b 35%, #12132930 65%, #0d0f2417),
+    linear-gradient(0deg, #0b0d2070, transparent 58%);
 }
 
 /* Top bar (public page only) */
@@ -32,38 +32,38 @@
 }
 
 .world.theme-cyber.public-page .round-button {
-  border: 1px solid #52e8ff47;
-  background: #14173688;
+  border: 1px solid #52e8ff55;
+  background: #141630e0;
   color: #e4ecff;
-  backdrop-filter: blur(10px);
-  box-shadow: 0 0 12px #3de8ff1a;
+  backdrop-filter: none;
+  box-shadow: 0 0 12px #3de8ff1f;
 }
 
 .world.theme-cyber.public-page .round-button:hover {
   border-color: #54f0ff;
-  background: #1e254fcc;
+  background: #1c244ef0;
   color: #ffffff;
-  box-shadow: 0 0 18px #54f0ff4d;
+  box-shadow: 0 0 18px #54f0ff59;
 }
 
 .world.theme-cyber.public-page .round-button.is-active {
   border-color: #54f0ff;
-  background: #233c63cc;
+  background: #233c63f0;
   box-shadow: 0 0 16px #54f0ff55;
 }
 
-/* Translucent dark glass profile panel with glowing cyan-violet border */
+/* Crisp dark glass profile panel with glowing cyan-violet border (zero side blur) */
 .world.theme-cyber.public-page > .profile,
 .world.theme-cyber .phone-preview .profile {
   background:
-    radial-gradient(circle at 50% 10%, #3ad2ff22, transparent 46%) padding-box,
-    linear-gradient(#171934d4, #171934d4) padding-box,
-    linear-gradient(135deg, #4df3ffcc, #8f6bffaa 52%, #ff6ec7aa) border-box;
+    radial-gradient(circle at 50% 8%, #38d6ff22, transparent 44%) padding-box,
+    linear-gradient(180deg, #141630eb 0%, #11132af2 100%) padding-box,
+    linear-gradient(135deg, #4df3ffdd, #8f6bffbb 52%, #ff6ec7bb) border-box;
   border: 1.5px solid transparent;
   border-radius: 22px;
-  backdrop-filter: blur(22px);
+  backdrop-filter: none;
   box-shadow:
-    0 22px 64px #0607148f,
+    0 22px 64px #06071499,
     0 0 36px #3ceeff26,
     0 0 56px #9661ff26,
     inset 0 1px 0 #8ef6ff2e;
@@ -81,8 +81,8 @@
   gap: 8px;
   padding: 6px 14px;
   border-radius: 999px;
-  background: #ffffff0a;
-  border: 1px solid #96b4ff33;
+  background: #1d2248b3;
+  border: 1px solid #96b4ff3d;
   color: #cbd5f5;
   margin-bottom: 22px;
 }
@@ -90,8 +90,8 @@
 .world.theme-cyber.public-page .eyebrow > span,
 .world.theme-cyber .phone-preview .eyebrow > span {
   margin-right: 0;
-  background: #a5b4fc;
-  box-shadow: 0 0 8px #a5b4fcaa;
+  background: #5cf2ff;
+  box-shadow: 0 0 8px #5cf2ffcc;
 }
 
 /* Rainbow neon-ring avatar */
@@ -114,7 +114,7 @@
 
 .world.theme-cyber.public-page .online,
 .world.theme-cyber .phone-preview .online {
-  border-color: #171934;
+  border-color: #141630;
   background: #52f7b8;
   box-shadow: 0 0 10px #52f7b8cc;
 }
@@ -142,7 +142,7 @@
 .world.theme-cyber.public-page .status,
 .world.theme-cyber .phone-preview .status {
   border: 1px solid #e6b86a66;
-  background: #e6b86a14;
+  background: #e6b86a17;
   color: #f6e7c8;
   box-shadow: 0 0 16px #e6b86a22;
 }
@@ -157,7 +157,7 @@
 .world.theme-cyber.public-page .link-heading,
 .world.theme-cyber .phone-preview .link-heading {
   color: #b7c2e6;
-  border-bottom: 1px solid #6b76b836;
+  border-bottom: 1px solid #6b76b83d;
 }
 
 .world.theme-cyber.public-page .link-heading > span:last-child,
@@ -171,12 +171,35 @@
   text-shadow: 0 0 8px #5cf2ffbb;
 }
 
-/* Per-card glowing neon glass borders */
+/* Link cards: crisp cyber surfaces (no backdrop blur), circuit brackets & waveforms */
 .world.theme-cyber.public-page .link-card,
 .world.theme-cyber .phone-preview .link-card {
+  position: relative;
+  overflow: hidden;
   border: 1.5px solid transparent;
   border-radius: 14px;
-  backdrop-filter: blur(14px);
+  backdrop-filter: none;
+  transition:
+    transform 0.32s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.32s ease,
+    background 0.32s ease;
+}
+
+.world.theme-cyber.public-page .link-card::before,
+.world.theme-cyber .phone-preview .link-card::before,
+.world.theme-cyber.public-page .link-card::after,
+.world.theme-cyber .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.world.theme-cyber.public-page .link-card > *,
+.world.theme-cyber .phone-preview .link-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .world.theme-cyber.public-page .link-copy strong,
@@ -189,38 +212,60 @@
   color: #b9c2e0;
 }
 
-/* Card 1: Cyan / Violet */
+/* Card 1: Cyan / Violet — micro-grid, cyan circuit brackets & pulse waveform */
 .world.theme-cyber.public-page .link-card:nth-child(4n + 1),
 .world.theme-cyber.public-page .link-card.featured:nth-child(4n + 1),
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 1),
 .world.theme-cyber .phone-preview .link-card.featured:nth-child(4n + 1) {
   background:
-    linear-gradient(115deg, #1b3859a8, #24214ea8) padding-box,
-    linear-gradient(125deg, #4df3ffcc, #9970ffbb) border-box;
+    linear-gradient(90deg, #52f0ff0b 1px, transparent 1px) 0 0 / 22px 22px padding-box,
+    linear-gradient(0deg, #52f0ff08 1px, transparent 1px) 0 0 / 22px 22px padding-box,
+    linear-gradient(115deg, #162e4fe6, #1d1b44eb) padding-box,
+    linear-gradient(125deg, #4df3ffdd, #9970ffcc) border-box;
   box-shadow:
-    0 0 24px #3ce8ff2b,
+    0 0 22px #3ce8ff29,
     inset 0 1px 0 #82f6ff2e;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 1)::before,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 1)::before {
+  background:
+    linear-gradient(#66f7ff, #66f7ff) 8px 8px / 14px 2px no-repeat,
+    linear-gradient(#66f7ff, #66f7ff) 8px 8px / 2px 14px no-repeat,
+    linear-gradient(#a78bff, #a78bff) calc(100% - 8px) calc(100% - 8px) / 14px 2px no-repeat,
+    linear-gradient(#a78bff, #a78bff) calc(100% - 8px) calc(100% - 8px) / 2px 14px no-repeat;
+  opacity: 0.8;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 1)::after,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 1)::after {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='110' height='36' viewBox='0 0 110 36'%3E%3Cpath d='M2 20h18l5-12 6 22 6-16 5 8 7-13 5 11h18l4-7 4 7h28' fill='none' stroke='%2354f0ff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round' opacity='.35'/%3E%3Ccircle cx='2' cy='20' r='2' fill='%2354f0ff' opacity='.5'/%3E%3Ccircle cx='106' cy='20' r='2' fill='%23a78bff' opacity='.5'/%3E%3C/svg%3E")
+    right 48px center / 110px 36px no-repeat;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 1):hover,
 .world.theme-cyber.public-page .link-card.featured:nth-child(4n + 1):hover,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 1):hover,
 .world.theme-cyber .phone-preview .link-card.featured:nth-child(4n + 1):hover {
+  transform: translateY(-3px) scale(1.012);
   background:
-    linear-gradient(115deg, #21456ec9, #2b275ec9) padding-box,
-    linear-gradient(125deg, #6ef7ffea, #b18effea) border-box;
+    linear-gradient(90deg, #52f0ff14 1px, transparent 1px) 0 0 / 22px 22px padding-box,
+    linear-gradient(0deg, #52f0ff10 1px, transparent 1px) 0 0 / 22px 22px padding-box,
+    linear-gradient(115deg, #1c3d66f0, #252256f2) padding-box,
+    linear-gradient(125deg, #74f8ff, #b392ff) border-box;
   box-shadow:
-    0 8px 30px #3ce8ff44,
-    0 0 28px #9970ff33,
-    inset 0 1px 0 #9cf8ff44;
+    0 10px 34px #3ce8ff4f,
+    0 0 42px #8b5cf642,
+    0 0 14px #52f3ff55,
+    inset 0 1px 0 #a5f8ff47;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 1) .link-icon,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 1) .link-icon {
-  background: #234b6d66;
-  border: 1px solid #4df3ff88;
+  background: #1d3f60b8;
+  border: 1px solid #4df3ff99;
   color: #75f6ff;
-  box-shadow: 0 0 12px #4df3ff33;
+  box-shadow: 0 0 14px #4df3ff3d;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 1) .featured-label,
@@ -234,33 +279,53 @@
   color: #75f6ff;
 }
 
-/* Card 2: Emerald / Mint-Teal */
+/* Card 2: Emerald / Mint-Teal — scanlines, mint brackets & spectrum bars */
 .world.theme-cyber.public-page .link-card:nth-child(4n + 2),
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 2) {
   background:
-    linear-gradient(115deg, #163a45a8, #1a2844a8) padding-box,
-    linear-gradient(125deg, #4bf2bcaa, #36c9d9aa) border-box;
+    repeating-linear-gradient(0deg, #4bf2bc08 0 1px, transparent 1px 6px) padding-box,
+    linear-gradient(115deg, #12313ce8, #16223ced) padding-box,
+    linear-gradient(125deg, #4bf2bcc2, #36c9d9c2) border-box;
   box-shadow:
     0 0 20px #4bf2bc22,
-    inset 0 1px 0 #7bffd624;
+    inset 0 1px 0 #7bffd626;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 2)::before,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 2)::before {
+  background:
+    linear-gradient(#64f8ca, #64f8ca) calc(100% - 8px) 8px / 14px 2px no-repeat,
+    linear-gradient(#64f8ca, #64f8ca) calc(100% - 8px) 8px / 2px 14px no-repeat,
+    linear-gradient(#45d8eb, #45d8eb) 8px calc(100% - 8px) / 14px 2px no-repeat,
+    linear-gradient(#45d8eb, #45d8eb) 8px calc(100% - 8px) / 2px 14px no-repeat;
+  opacity: 0.78;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 2)::after,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 2)::after {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='32' viewBox='0 0 84 32'%3E%3Cg fill='%2356f4c4' opacity='.32'%3E%3Crect x='4' y='18' width='4' height='10' rx='1'/%3E%3Crect x='13' y='10' width='4' height='18' rx='1'/%3E%3Crect x='22' y='5' width='4' height='23' rx='1'/%3E%3Crect x='31' y='13' width='4' height='15' rx='1'/%3E%3Crect x='40' y='8' width='4' height='20' rx='1'/%3E%3Crect x='49' y='16' width='4' height='12' rx='1'/%3E%3Crect x='58' y='11' width='4' height='17' rx='1'/%3E%3Crect x='67' y='20' width='4' height='8' rx='1'/%3E%3C/g%3E%3C/svg%3E")
+    right 48px center / 84px 32px no-repeat;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 2):hover,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 2):hover {
+  transform: translateY(-3px) scale(1.012);
   background:
-    linear-gradient(115deg, #1c4a58c9, #203254c9) padding-box,
-    linear-gradient(125deg, #68ffcee6, #52e2f2e6) border-box;
+    repeating-linear-gradient(0deg, #4bf2bc12 0 1px, transparent 1px 6px) padding-box,
+    linear-gradient(115deg, #17404ef0, #1b2c4ef2) padding-box,
+    linear-gradient(125deg, #6cffd2, #58e7f5) border-box;
   box-shadow:
-    0 8px 28px #4bf2bc3b,
-    inset 0 1px 0 #94ffe03d;
+    0 10px 32px #4bf2bc47,
+    0 0 38px #2dd4bf38,
+    inset 0 1px 0 #94ffe042;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 2) .link-icon,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 2) .link-icon {
-  background: #1a4b4666;
-  border: 1px solid #4bf2bc80;
+  background: #17413eb8;
+  border: 1px solid #4bf2bc8f;
   color: #6af8c9;
-  box-shadow: 0 0 12px #4bf2bc2e;
+  box-shadow: 0 0 14px #4bf2bc33;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 2) .link-arrow,
@@ -268,33 +333,53 @@
   color: #6af8c9;
 }
 
-/* Card 3: Violet */
+/* Card 3: Electric Violet — diagonal cyber mesh, violet brackets & circuit trace */
 .world.theme-cyber.public-page .link-card:nth-child(4n + 3),
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 3) {
   background:
-    linear-gradient(115deg, #272054a8, #1e1a3ea8) padding-box,
-    linear-gradient(125deg, #9d75ffbb, #c07cff99) border-box;
+    repeating-linear-gradient(-45deg, #9d75ff0a 0 1px, transparent 1px 12px) padding-box,
+    linear-gradient(115deg, #211b48e8, #1a1738ed) padding-box,
+    linear-gradient(125deg, #a278ffcc, #d47effb3) border-box;
   box-shadow:
     0 0 20px #9d75ff24,
-    inset 0 1px 0 #bda0ff24;
+    inset 0 1px 0 #bda0ff26;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 3)::before,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 3)::before {
+  background:
+    linear-gradient(#bfa0ff, #bfa0ff) 8px 8px / 14px 2px no-repeat,
+    linear-gradient(#bfa0ff, #bfa0ff) 8px 8px / 2px 14px no-repeat,
+    linear-gradient(#e09eff, #e09eff) calc(100% - 8px) calc(100% - 8px) / 14px 2px no-repeat,
+    linear-gradient(#e09eff, #e09eff) calc(100% - 8px) calc(100% - 8px) / 2px 14px no-repeat;
+  opacity: 0.8;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 3)::after,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 3)::after {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='36' viewBox='0 0 100 36'%3E%3Cg fill='none' stroke='%23b794ff' stroke-width='1.5' opacity='.36'%3E%3Cpath d='M6 10h24l8 8h28l8-8h18'/%3E%3Cpath d='M16 26h20l6-8'/%3E%3Ccircle cx='6' cy='10' r='2.3' fill='%23b794ff'/%3E%3Ccircle cx='16' cy='26' r='2.3' fill='%23d89eff'/%3E%3Ccircle cx='92' cy='10' r='2.3' fill='%23d89eff'/%3E%3C/g%3E%3C/svg%3E")
+    right 48px center / 100px 36px no-repeat;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 3):hover,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 3):hover {
+  transform: translateY(-3px) scale(1.012);
   background:
-    linear-gradient(115deg, #32286bc9, #25204ec9) padding-box,
-    linear-gradient(125deg, #b594ffe6, #d499ffe6) border-box;
+    repeating-linear-gradient(-45deg, #9d75ff14 0 1px, transparent 1px 12px) padding-box,
+    linear-gradient(115deg, #2b235cf0, #221d48f2) padding-box,
+    linear-gradient(125deg, #b898ff, #dc9eff) border-box;
   box-shadow:
-    0 8px 28px #9d75ff3d,
-    inset 0 1px 0 #d0baff3d;
+    0 10px 32px #9d75ff4d,
+    0 0 40px #c084fc38,
+    inset 0 1px 0 #d5c0ff42;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 3) .link-icon,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 3) .link-icon {
-  background: #36276866;
-  border: 1px solid #9d75ff88;
+  background: #30225cb8;
+  border: 1px solid #9d75ff99;
   color: #bfa0ff;
-  box-shadow: 0 0 12px #9d75ff33;
+  box-shadow: 0 0 14px #9d75ff38;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 3) .link-arrow,
@@ -302,33 +387,53 @@
   color: #bfa0ff;
 }
 
-/* Card 4: Coral-Pink */
+/* Card 4: Magenta / Coral-Pink — dot matrix, pink brackets & synth wave */
 .world.theme-cyber.public-page .link-card:nth-child(4n + 4),
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 4) {
   background:
-    linear-gradient(115deg, #3c203aa8, #221b3ca8) padding-box,
-    linear-gradient(125deg, #ff7490bb, #ff9b7099) border-box;
+    radial-gradient(#ff75b514 1px, transparent 1px) 0 0 / 12px 12px padding-box,
+    linear-gradient(115deg, #341b35e8, #1e1735ed) padding-box,
+    linear-gradient(125deg, #ff6eb8cc, #ff8f74bb) border-box;
   box-shadow:
     0 0 20px #ff749024,
-    inset 0 1px 0 #ffa2b624;
+    inset 0 1px 0 #ffa2b626;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 4)::before,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 4)::before {
+  background:
+    linear-gradient(#ff8ec7, #ff8ec7) calc(100% - 8px) 8px / 14px 2px no-repeat,
+    linear-gradient(#ff8ec7, #ff8ec7) calc(100% - 8px) 8px / 2px 14px no-repeat,
+    linear-gradient(#ffa088, #ffa088) 8px calc(100% - 8px) / 14px 2px no-repeat,
+    linear-gradient(#ffa088, #ffa088) 8px calc(100% - 8px) / 2px 14px no-repeat;
+  opacity: 0.8;
+}
+
+.world.theme-cyber.public-page .link-card:nth-child(4n + 4)::after,
+.world.theme-cyber .phone-preview .link-card:nth-child(4n + 4)::after {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='32' viewBox='0 0 96 32'%3E%3Cpath d='M2 16Q12 4 22 16T42 16T62 16T82 16T94 16' fill='none' stroke='%23ff82c4' stroke-width='1.5' opacity='.36'/%3E%3Cpath d='M2 16Q12 28 22 16T42 16T62 16T82 16' fill='none' stroke='%23ffa68d' stroke-width='1.2' opacity='.24'/%3E%3C/svg%3E")
+    right 48px center / 96px 32px no-repeat;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 4):hover,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 4):hover {
+  transform: translateY(-3px) scale(1.012);
   background:
-    linear-gradient(115deg, #4b2749c9, #2b214bc9) padding-box,
-    linear-gradient(125deg, #ff8fa6e6, #ffb28ce6) border-box;
+    radial-gradient(#ff75b522 1px, transparent 1px) 0 0 / 12px 12px padding-box,
+    linear-gradient(115deg, #432244f0, #271d44f2) padding-box,
+    linear-gradient(125deg, #ff8ece, #ffad90) border-box;
   box-shadow:
-    0 8px 28px #ff74903d,
-    inset 0 1px 0 #ffb8c73d;
+    0 10px 32px #ff6ec74a,
+    0 0 40px #ff749038,
+    inset 0 1px 0 #ffb8d442;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 4) .link-icon,
 .world.theme-cyber .phone-preview .link-card:nth-child(4n + 4) .link-icon {
-  background: #58273e66;
-  border: 1px solid #ff749088;
+  background: #4e2239b8;
+  border: 1px solid #ff749099;
   color: #ff94aa;
-  box-shadow: 0 0 12px #ff749033;
+  box-shadow: 0 0 14px #ff749038;
 }
 
 .world.theme-cyber.public-page .link-card:nth-child(4n + 4) .link-arrow,
@@ -339,6 +444,47 @@
 .world.theme-cyber.public-page .link-card:hover .link-arrow,
 .world.theme-cyber .phone-preview .link-card:hover .link-arrow {
   color: #ffffff;
+}
+
+/* Floating theme elements (cyan & neon sakura pink glow) */
+.world.theme-cyber.public-page .theme-floater,
+.world.theme-cyber .phone-preview .theme-floater {
+  opacity: 0.92;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.35s ease, opacity 0.35s ease;
+}
+
+.world.theme-cyber.public-page .theme-floater.tf-1,
+.world.theme-cyber.public-page .theme-floater.tf-3,
+.world.theme-cyber.public-page .theme-floater.tf-5,
+.world.theme-cyber .phone-preview .theme-floater.tf-1,
+.world.theme-cyber .phone-preview .theme-floater.tf-3,
+.world.theme-cyber .phone-preview .theme-floater.tf-5 {
+  color: #63f5ff;
+  filter: drop-shadow(0 0 7px #3ce8ffcc) drop-shadow(0 0 16px #3ce8ff66);
+}
+
+.world.theme-cyber.public-page .theme-floater.tf-2,
+.world.theme-cyber.public-page .theme-floater.tf-4,
+.world.theme-cyber.public-page .theme-floater.tf-6,
+.world.theme-cyber .phone-preview .theme-floater.tf-2,
+.world.theme-cyber .phone-preview .theme-floater.tf-4,
+.world.theme-cyber .phone-preview .theme-floater.tf-6 {
+  color: #ff7ed1;
+  filter: drop-shadow(0 0 7px #ff6ec7cc) drop-shadow(0 0 16px #ff6ec766);
+}
+
+.world.theme-cyber.public-page > .profile:hover .theme-floater.tf-1,
+.world.theme-cyber.public-page > .profile:hover .theme-floater.tf-3,
+.world.theme-cyber.public-page > .profile:hover .theme-floater.tf-5 {
+  opacity: 1;
+  filter: drop-shadow(0 0 10px #52f3ff) drop-shadow(0 0 22px #3ce8ffaa);
+}
+
+.world.theme-cyber.public-page > .profile:hover .theme-floater.tf-2,
+.world.theme-cyber.public-page > .profile:hover .theme-floater.tf-4,
+.world.theme-cyber.public-page > .profile:hover .theme-floater.tf-6 {
+  opacity: 1;
+  filter: drop-shadow(0 0 10px #ff8fd8) drop-shadow(0 0 22px #ff6ec7aa);
 }
 
 /* Socials & Footer */
@@ -372,10 +518,10 @@
 /* Glowing neon ambient bar (public page only) */
 .world.theme-cyber.public-page .ambient-bar {
   background:
-    linear-gradient(#131736d4, #131736d4) padding-box,
-    linear-gradient(120deg, #49f0ffaa, #9a6eff99) border-box;
+    linear-gradient(#131736eb, #131736eb) padding-box,
+    linear-gradient(120deg, #49f0ffbb, #9a6effaa) border-box;
   border: 1.5px solid transparent;
-  backdrop-filter: blur(14px);
+  backdrop-filter: none;
   color: #ced8f6;
   box-shadow:
     0 0 22px #42eaff33,

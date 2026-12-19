@@ -63,6 +63,7 @@
   border-radius: 999px;
   padding: 6px 13px;
   box-shadow: 2px 2px 0 #111111;
+  backdrop-filter: none;
 }
 
 .world.theme-manga.public-page .slow-note > span {
@@ -74,6 +75,7 @@
   color: #111111;
   border: 2px solid #111111;
   box-shadow: 2px 2px 0 #111111;
+  backdrop-filter: none;
   transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, color 0.2s, box-shadow 0.2s;
 }
 
@@ -113,6 +115,7 @@
   margin: -8px -6px 0;
   border: 2.5px solid #111111;
   border-radius: 10px;
+  backdrop-filter: none;
   background:
     radial-gradient(ellipse 66% 60% at 50% 56%, #ffffff 36%, rgba(255, 255, 255, 0.88) 66%, rgba(255, 255, 255, 0.12) 100%),
     repeating-conic-gradient(
@@ -161,6 +164,7 @@
   border-radius: 6px;
   padding: 5px 13px;
   box-shadow: 2px 2px 0 #111111;
+  backdrop-filter: none;
 }
 
 .world.theme-manga.public-page .profile-intro .eyebrow {
@@ -234,6 +238,7 @@
   border: 2px solid #111111;
   border-radius: 999px;
   box-shadow: 2px 2px 0 #111111;
+  backdrop-filter: none;
   font-weight: 600;
 }
 
@@ -258,49 +263,191 @@
   font-weight: 700;
 }
 
+/* Numbered manga comic panel stack */
+.world.theme-manga.public-page .links,
+.world.theme-manga .phone-preview .links {
+  counter-reset: manga-panel;
+}
+
 .world.theme-manga.public-page .link-card,
 .world.theme-manga .phone-preview .link-card {
-  background:
-    radial-gradient(circle at 100% 50%, rgba(17, 17, 17, 0.05) 0%, transparent 42%),
-    #ffffff;
+  position: relative;
+  overflow: hidden;
+  counter-increment: manga-panel;
+  background-color: #ffffff;
   border: 2.5px solid #111111;
   border-radius: 8px;
   box-shadow: 3px 3px 0 #111111;
   backdrop-filter: none;
   color: #111111;
-  transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.2s, box-shadow 0.22s;
+  transition:
+    transform 0.2s cubic-bezier(0.2, 0.85, 0.25, 1),
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s cubic-bezier(0.2, 0.85, 0.25, 1),
+    color 0.18s ease;
 }
 
-.world.theme-manga.public-page .link-card:hover,
-.world.theme-manga .phone-preview .link-card:hover {
-  transform: translate(-3px, -3px);
+.world.theme-manga.public-page .link-card > *,
+.world.theme-manga .phone-preview .link-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Panel numbering tag (01, 02, 03, 04...) */
+.world.theme-manga.public-page .link-card::before,
+.world.theme-manga .phone-preview .link-card::before {
+  content: counter(manga-panel, decimal-leading-zero);
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  z-index: 3;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 8.5px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.6px;
+  padding: 2px 5px;
+  border: 1.5px solid #111111;
+  border-radius: 3px;
+  background: #ffffff;
+  color: #111111;
+  pointer-events: none;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.world.theme-manga .phone-preview .link-card::before {
+  top: 5px;
+  right: 7px;
+  font-size: 7px;
+  padding: 1.5px 4px;
+}
+
+/* Ink corner brackets overlay */
+.world.theme-manga.public-page .link-card::after,
+.world.theme-manga .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  z-index: 1;
+  pointer-events: none;
+  background-repeat: no-repeat;
+  background-image:
+    linear-gradient(#111111, #111111),
+    linear-gradient(#111111, #111111),
+    linear-gradient(#111111, #111111),
+    linear-gradient(#111111, #111111);
+  background-size: 10px 2px, 2px 10px, 10px 2px, 2px 10px;
+  background-position: 0 0, 0 0, 100% 100%, 100% 100%;
+  opacity: 0.72;
+  transition: opacity 0.2s, filter 0.2s;
+}
+
+/* Panel 01: Diagonal speedline burst + halftone wedge */
+.world.theme-manga.public-page .link-card:nth-child(4n+1),
+.world.theme-manga .phone-preview .link-card:nth-child(4n+1) {
   background:
-    radial-gradient(circle at 100% 50%, rgba(17, 17, 17, 0.08) 0%, transparent 45%),
-    #f5f5f5;
+    linear-gradient(112deg, #ffffff 58%, rgba(255, 255, 255, 0.76) 76%, rgba(255, 255, 255, 0.08) 100%),
+    repeating-linear-gradient(
+      -26deg,
+      rgba(17, 17, 17, 0.14) 0 1.5px,
+      transparent 1.5px 7px
+    ),
+    radial-gradient(circle, rgba(17, 17, 17, 0.18) 1px, transparent 1.3px) 0 0 / 6px 6px,
+    #ffffff;
+}
+
+/* Panel 02: Ben-Day screentone wedge + alternate diagonal corner brackets */
+.world.theme-manga.public-page .link-card:nth-child(4n+2),
+.world.theme-manga .phone-preview .link-card:nth-child(4n+2) {
+  background:
+    linear-gradient(125deg, #ffffff 54%, rgba(255, 255, 255, 0.72) 76%, rgba(255, 255, 255, 0.06) 100%),
+    radial-gradient(circle, rgba(17, 17, 17, 0.22) 1.15px, transparent 1.4px) 0 0 / 6px 6px,
+    #ffffff;
+}
+
+.world.theme-manga.public-page .link-card:nth-child(4n+2)::after,
+.world.theme-manga .phone-preview .link-card:nth-child(4n+2)::after {
+  background-position: 100% 0, 100% 0, 0 100%, 0 100%;
+}
+
+/* Panel 03: Crisp angled ink streaks + stepped screentone band */
+.world.theme-manga.public-page .link-card:nth-child(4n+3),
+.world.theme-manga .phone-preview .link-card:nth-child(4n+3) {
+  background:
+    linear-gradient(96deg, #ffffff 62%, rgba(255, 255, 255, 0.78) 80%, rgba(255, 255, 255, 0.12) 100%),
+    repeating-linear-gradient(
+      78deg,
+      rgba(17, 17, 17, 0.15) 0 1.2px,
+      transparent 1.2px 6px
+    ),
+    #ffffff;
+}
+
+.world.theme-manga.public-page .link-card:nth-child(4n+3)::after,
+.world.theme-manga .phone-preview .link-card:nth-child(4n+3)::after {
+  background-size: 13px 2px, 2px 7px, 13px 2px, 2px 7px;
+  background-position: 0 0, 0 0, 100% 100%, 100% 100%;
+}
+
+/* Panel 04: Radial Ben-Day corner burst + symmetric double corner brackets */
+.world.theme-manga.public-page .link-card:nth-child(4n+4),
+.world.theme-manga .phone-preview .link-card:nth-child(4n+4) {
+  background:
+    radial-gradient(ellipse 68% 95% at 28% 50%, #ffffff 54%, rgba(255, 255, 255, 0.72) 82%, rgba(255, 255, 255, 0.08) 100%),
+    radial-gradient(circle, rgba(17, 17, 17, 0.2) 1.1px, transparent 1.35px) 0 0 / 5.5px 5.5px,
+    #ffffff;
+}
+
+.world.theme-manga.public-page .link-card:nth-child(4n+4)::after,
+.world.theme-manga .phone-preview .link-card:nth-child(4n+4)::after {
+  background-size: 8px 2px, 2px 12px, 8px 2px, 2px 12px;
+  background-position: 0 100%, 0 100%, 100% 0, 100% 0;
+}
+
+.world.theme-manga.public-page .link-card.featured,
+.world.theme-manga .phone-preview .link-card.featured {
+  border: 2.5px solid #111111;
+  box-shadow: 5px 5px 0 #111111;
+}
+
+/* Dramatic ink-swipe hover inversion & shift */
+.world.theme-manga.public-page .link-card:hover,
+.world.theme-manga .phone-preview .link-card:hover,
+.world.theme-manga.public-page .link-card.featured:hover,
+.world.theme-manga .phone-preview .link-card.featured:hover {
+  transform: translate(-4px, -2px);
+  background:
+    linear-gradient(112deg, #111111 54%, rgba(17, 17, 17, 0.84) 78%, rgba(17, 17, 17, 0.72) 100%),
+    repeating-linear-gradient(
+      -26deg,
+      rgba(255, 255, 255, 0.2) 0 1.5px,
+      transparent 1.5px 7px
+    ),
+    radial-gradient(circle, rgba(255, 255, 255, 0.16) 1px, transparent 1.3px) 0 0 / 6px 6px,
+    #111111;
   border-color: #111111;
-  box-shadow: 6px 6px 0 #111111;
+  color: #ffffff;
+  box-shadow: 2px 2px 0 #ffffff, 5px 5px 0 #111111, 0 10px 24px rgba(17, 17, 17, 0.28);
+}
+
+.world.theme-manga.public-page .link-card:hover::before,
+.world.theme-manga .phone-preview .link-card:hover::before {
+  background: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
+}
+
+.world.theme-manga.public-page .link-card:hover::after,
+.world.theme-manga .phone-preview .link-card:hover::after {
+  filter: invert(1);
+  opacity: 0.9;
 }
 
 .world.theme-manga.public-page .link-card:active,
 .world.theme-manga .phone-preview .link-card:active {
   transform: translate(1px, 1px);
   box-shadow: 1px 1px 0 #111111;
-}
-
-.world.theme-manga.public-page .link-card.featured,
-.world.theme-manga .phone-preview .link-card.featured {
-  background:
-    radial-gradient(circle at 100% 50%, rgba(17, 17, 17, 0.06) 0%, transparent 46%),
-    #ffffff;
-  border: 2.5px solid #111111;
-  box-shadow: 5px 5px 0 #111111;
-}
-
-.world.theme-manga.public-page .link-card.featured:hover,
-.world.theme-manga .phone-preview .link-card.featured:hover {
-  background: #f5f5f5;
-  border-color: #111111;
-  box-shadow: 8px 8px 0 #111111;
 }
 
 .world.theme-manga.public-page .featured-label,
@@ -315,6 +462,14 @@
   font-weight: 700;
   letter-spacing: 1.4px;
   margin-bottom: 3px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.world.theme-manga.public-page .link-card:hover .featured-label,
+.world.theme-manga .phone-preview .link-card:hover .featured-label {
+  background: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
 }
 
 .world.theme-manga.public-page .link-icon,
@@ -323,36 +478,136 @@
   border: 2px solid #111111;
   border-radius: 50%;
   color: #111111;
-  transition: background 0.2s, color 0.2s;
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
 }
 
 .world.theme-manga.public-page .link-card:hover .link-icon,
 .world.theme-manga .phone-preview .link-card:hover .link-icon {
-  background: #111111;
-  color: #ffffff;
+  background: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
+  transform: scale(1.06);
 }
 
 .world.theme-manga.public-page .link-copy strong,
 .world.theme-manga .phone-preview .link-copy strong {
   color: #111111;
   font-weight: 700;
+  transition: color 0.18s;
 }
 
 .world.theme-manga.public-page .link-copy small,
 .world.theme-manga .phone-preview .link-copy small {
   color: #333333;
   font-weight: 500;
+  transition: color 0.18s;
+}
+
+.world.theme-manga.public-page .link-card:hover .link-copy strong,
+.world.theme-manga .phone-preview .link-card:hover .link-copy strong {
+  color: #ffffff;
+}
+
+.world.theme-manga.public-page .link-card:hover .link-copy small,
+.world.theme-manga .phone-preview .link-card:hover .link-copy small {
+  color: #e4e4e4;
 }
 
 .world.theme-manga.public-page .link-arrow,
 .world.theme-manga .phone-preview .link-arrow {
   color: #111111;
+  margin-top: 8px;
+  transition: transform 0.2s, color 0.18s;
 }
 
 .world.theme-manga.public-page .link-card:hover .link-arrow,
 .world.theme-manga .phone-preview .link-card:hover .link-arrow {
-  color: #111111;
+  color: #ffffff;
   transform: translate(3px, -3px);
+}
+
+/* Floating B&W ink manga blend elements */
+.world.theme-manga.public-page .theme-floater,
+.world.theme-manga .phone-preview .theme-floater {
+  color: #111111;
+  filter: drop-shadow(2px 2px 0 #111111) drop-shadow(-1px -1px 0 #ffffff);
+  transition:
+    translate 0.28s cubic-bezier(0.2, 0.9, 0.25, 1.4),
+    scale 0.28s cubic-bezier(0.2, 0.9, 0.25, 1.4),
+    rotate 0.28s ease,
+    filter 0.25s ease;
+}
+
+.world.theme-manga.public-page .theme-floater.tf-1,
+.world.theme-manga .phone-preview .theme-floater.tf-1 {
+  rotate: -12deg;
+}
+
+.world.theme-manga.public-page .theme-floater.tf-2,
+.world.theme-manga .phone-preview .theme-floater.tf-2 {
+  rotate: 14deg;
+}
+
+.world.theme-manga.public-page .theme-floater.tf-3,
+.world.theme-manga .phone-preview .theme-floater.tf-3 {
+  rotate: -8deg;
+}
+
+.world.theme-manga.public-page .theme-floater.tf-4,
+.world.theme-manga .phone-preview .theme-floater.tf-4 {
+  rotate: 10deg;
+}
+
+.world.theme-manga.public-page .theme-floater.tf-5,
+.world.theme-manga .phone-preview .theme-floater.tf-5 {
+  rotate: -16deg;
+}
+
+.world.theme-manga.public-page .theme-floater.tf-6,
+.world.theme-manga .phone-preview .theme-floater.tf-6 {
+  rotate: 12deg;
+}
+
+.world.theme-manga.public-page > .profile:hover .theme-floater,
+.world.theme-manga .phone-preview .profile:hover .theme-floater {
+  scale: 1.18;
+  filter: drop-shadow(3px 3px 0 #111111) drop-shadow(-1.5px -1.5px 0 #ffffff);
+}
+
+.world.theme-manga.public-page > .profile:hover .theme-floater.tf-1,
+.world.theme-manga .phone-preview .profile:hover .theme-floater.tf-1 {
+  translate: -7px -5px;
+  rotate: -22deg;
+}
+
+.world.theme-manga.public-page > .profile:hover .theme-floater.tf-2,
+.world.theme-manga .phone-preview .profile:hover .theme-floater.tf-2 {
+  translate: 7px -5px;
+  rotate: 24deg;
+}
+
+.world.theme-manga.public-page > .profile:hover .theme-floater.tf-3,
+.world.theme-manga .phone-preview .profile:hover .theme-floater.tf-3 {
+  translate: -8px 0;
+  rotate: -16deg;
+}
+
+.world.theme-manga.public-page > .profile:hover .theme-floater.tf-4,
+.world.theme-manga .phone-preview .profile:hover .theme-floater.tf-4 {
+  translate: 8px 0;
+  rotate: 18deg;
+}
+
+.world.theme-manga.public-page > .profile:hover .theme-floater.tf-5,
+.world.theme-manga .phone-preview .profile:hover .theme-floater.tf-5 {
+  translate: -6px 6px;
+  rotate: -24deg;
+}
+
+.world.theme-manga.public-page > .profile:hover .theme-floater.tf-6,
+.world.theme-manga .phone-preview .profile:hover .theme-floater.tf-6 {
+  translate: 6px 6px;
+  rotate: 20deg;
 }
 
 .world.theme-manga.public-page .socials,
@@ -435,6 +690,7 @@
   border-radius: 8px;
   padding: 9px 14px;
   box-shadow: 4px 4px 0 #111111;
+  backdrop-filter: none;
 }
 
 .world.theme-manga.public-page .scene-caption span {

@@ -51,6 +51,7 @@
   background: #f6efe0;
   color: #33302b;
   border: 1.5px solid #e5dcc6;
+  backdrop-filter: none;
   box-shadow: 0 4px 0 #cfc4ab, 0 8px 16px rgba(14, 34, 58, 0.32), inset 0 1.5px 0 #ffffff;
   transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
 }
@@ -83,13 +84,14 @@
     radial-gradient(circle at 15px 15px, rgba(255, 255, 255, 0.68) 0 3.8px, rgba(213, 203, 180, 0.34) 4.4px 5.4px, transparent 6px);
   background-size: 100% 100%, 100% 100%, 30px 30px;
   background-repeat: no-repeat, no-repeat, repeat;
-  border: 2px solid #e8dfc9;
+  border: 2px solid #e5dcc4;
   border-radius: 26px;
   color: #33302b;
   backdrop-filter: none;
   box-shadow:
     0 12px 0 #d5cbb4,
-    0 24px 48px rgba(13, 35, 61, 0.44),
+    0 22px 44px rgba(13, 35, 61, 0.38),
+    0 0 0 1px rgba(24, 58, 94, 0.14),
     inset 0 2px 0 #ffffff,
     inset 0 -3px 0 #e3d9c1;
 }
@@ -213,70 +215,99 @@
 .world.theme-bricks.public-page .link-card,
 .world.theme-bricks .phone-preview .link-card {
   --brick-shadow: #226aa6;
+  --brick-glow: rgba(54, 143, 214, 0.34);
   background-color: #368fd6;
-  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.2) 0%, rgba(255, 255, 255, 0) 50%, rgba(0, 0, 0, 0.06) 100%);
-  border: 1.5px solid rgba(255, 255, 255, 0.36);
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0.03) 46%, rgba(0, 0, 0, 0.08) 100%),
+    radial-gradient(circle at 12px 11px, rgba(255, 255, 255, 0.16) 0 4.5px, transparent 5.2px),
+    radial-gradient(circle at 12px 13px, rgba(0, 0, 0, 0.11) 0 4.5px, transparent 5.2px);
+  background-size: 100% 100%, 24px 24px, 24px 24px;
+  background-position: 0 0, 6px 4px, 6px 4px;
+  border: 1.5px solid rgba(255, 255, 255, 0.38);
   border-radius: 14px;
   color: #ffffff;
   backdrop-filter: none;
   box-shadow:
-    inset 0 2.5px 0 rgba(255, 255, 255, 0.48),
-    inset 0 -2px 0 rgba(0, 0, 0, 0.14),
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.16),
     0 6px 0 var(--brick-shadow),
-    0 11px 20px rgba(40, 34, 24, 0.2);
-  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease, filter 0.2s ease;
+    0 11px 18px rgba(45, 38, 28, 0.18),
+    0 16px 26px rgba(19, 53, 88, 0.12);
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease, filter 0.2s ease, border-color 0.2s ease;
 }
 
 .world.theme-bricks.public-page .link-card:nth-child(4n+1),
 .world.theme-bricks .phone-preview .link-card:nth-child(4n+1) {
   --brick-shadow: #226aa6;
+  --brick-glow: rgba(54, 143, 214, 0.38);
   background-color: #368fd6;
-  border-color: #63aee8;
+  border-color: #6ab5ee;
   color: #ffffff;
 }
 
 .world.theme-bricks.public-page .link-card:nth-child(4n+2),
 .world.theme-bricks .phone-preview .link-card:nth-child(4n+2) {
   --brick-shadow: #c99d12;
+  --brick-glow: rgba(246, 203, 56, 0.42);
   background-color: #f6cb38;
-  border-color: #ffe47d;
+  border-color: #ffe78a;
   color: #33302b;
 }
 
 .world.theme-bricks.public-page .link-card:nth-child(4n+3),
 .world.theme-bricks .phone-preview .link-card:nth-child(4n+3) {
   --brick-shadow: #583795;
+  --brick-glow: rgba(126, 87, 194, 0.38);
   background-color: #7e57c2;
-  border-color: #a180dc;
+  border-color: #a787e0;
   color: #ffffff;
 }
 
 .world.theme-bricks.public-page .link-card:nth-child(4n+4),
 .world.theme-bricks .phone-preview .link-card:nth-child(4n+4) {
   --brick-shadow: #b33438;
+  --brick-glow: rgba(223, 88, 91, 0.38);
   background-color: #df585b;
-  border-color: #ef8083;
+  border-color: #f2878a;
   color: #ffffff;
+}
+
+.world.theme-bricks.public-page .link-card.featured,
+.world.theme-bricks .phone-preview .link-card.featured {
+  box-shadow:
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.6),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.16),
+    0 6px 0 var(--brick-shadow),
+    0 0 0 2px rgba(246, 203, 56, 0.55),
+    0 14px 24px rgba(34, 29, 22, 0.22);
 }
 
 .world.theme-bricks.public-page .link-card:hover,
 .world.theme-bricks .phone-preview .link-card:hover {
-  transform: translateY(-3px);
-  filter: brightness(1.04);
+  transform: translateY(-4px);
+  filter: brightness(1.05);
   box-shadow:
-    inset 0 2.5px 0 rgba(255, 255, 255, 0.58),
-    inset 0 -2px 0 rgba(0, 0, 0, 0.12),
-    0 9px 0 var(--brick-shadow),
-    0 15px 24px rgba(40, 34, 24, 0.24);
+    inset 0 2.5px 0 rgba(255, 255, 255, 0.62),
+    inset 0 -3px 0 rgba(0, 0, 0, 0.14),
+    0 10px 0 var(--brick-shadow),
+    0 16px 28px rgba(40, 34, 24, 0.24),
+    0 0 22px var(--brick-glow);
 }
 
 .world.theme-bricks.public-page .link-card:active,
 .world.theme-bricks .phone-preview .link-card:active {
   transform: translateY(3px);
+  filter: brightness(0.99);
   box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.32),
+    inset 0 2px 0 rgba(255, 255, 255, 0.35),
+    inset 0 -1.5px 0 rgba(0, 0, 0, 0.16),
     0 3px 0 var(--brick-shadow),
     0 5px 10px rgba(40, 34, 24, 0.16);
+}
+
+.world.theme-bricks.public-page .link-card:hover .link-icon,
+.world.theme-bricks .phone-preview .link-card:hover .link-icon {
+  transform: scale(1.06);
 }
 
 /* Link Card Icon Tiles */
@@ -287,6 +318,7 @@
   border-radius: 11px;
   color: #ffffff;
   box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.18), 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
 .world.theme-bricks.public-page .link-card:nth-child(4n+2) .link-icon,
@@ -422,6 +454,80 @@
 .world.theme-bricks.public-page .scene-caption small {
   color: #6b6153;
   font-weight: 600;
+}
+
+/* 3D Plastic Theme Floaters */
+.world.theme-bricks.public-page .theme-floater,
+.world.theme-bricks .phone-preview .theme-floater {
+  filter:
+    drop-shadow(0 3px 0 rgba(20, 44, 72, 0.3))
+    drop-shadow(0 8px 14px rgba(16, 40, 68, 0.24));
+  transition: transform 0.28s cubic-bezier(0.2, 0.85, 0.3, 1.2), filter 0.25s ease;
+}
+
+.world.theme-bricks.public-page .theme-floater.tf-1,
+.world.theme-bricks .phone-preview .theme-floater.tf-1 {
+  filter:
+    drop-shadow(0 3px 0 #226aa6)
+    drop-shadow(0 8px 14px rgba(16, 40, 68, 0.24));
+}
+
+.world.theme-bricks.public-page .theme-floater.tf-2,
+.world.theme-bricks .phone-preview .theme-floater.tf-2 {
+  filter:
+    drop-shadow(0 3px 0 #c99d12)
+    drop-shadow(0 8px 14px rgba(16, 40, 68, 0.24));
+}
+
+.world.theme-bricks.public-page .theme-floater.tf-3,
+.world.theme-bricks .phone-preview .theme-floater.tf-3 {
+  filter:
+    drop-shadow(0 3px 0 #b33438)
+    drop-shadow(0 8px 14px rgba(16, 40, 68, 0.24));
+}
+
+.world.theme-bricks.public-page .theme-floater.tf-4,
+.world.theme-bricks .phone-preview .theme-floater.tf-4 {
+  filter:
+    drop-shadow(0 3px 0 #583795)
+    drop-shadow(0 8px 14px rgba(16, 40, 68, 0.24));
+}
+
+.world.theme-bricks.public-page .theme-floater.tf-5,
+.world.theme-bricks .phone-preview .theme-floater.tf-5 {
+  filter:
+    drop-shadow(0 3px 0 #1b7e82)
+    drop-shadow(0 8px 14px rgba(16, 40, 68, 0.24));
+}
+
+.world.theme-bricks.public-page .theme-floater.tf-6,
+.world.theme-bricks .phone-preview .theme-floater.tf-6 {
+  filter:
+    drop-shadow(0 3px 0 #d5771b)
+    drop-shadow(0 8px 14px rgba(16, 40, 68, 0.24));
+}
+
+.world.theme-bricks.public-page > .profile:hover .theme-floater,
+.world.theme-bricks .phone-preview .profile:hover .theme-floater {
+  transform: translateY(-5px) scale(1.12);
+  filter:
+    drop-shadow(0 5px 0 rgba(20, 44, 72, 0.34))
+    drop-shadow(0 12px 18px rgba(16, 40, 68, 0.3));
+}
+
+.world.theme-bricks.public-page > .profile:hover .theme-floater.tf-1,
+.world.theme-bricks.public-page > .profile:hover .theme-floater.tf-4 {
+  transform: translate(-4px, -6px) scale(1.14) rotate(-8deg);
+}
+
+.world.theme-bricks.public-page > .profile:hover .theme-floater.tf-2,
+.world.theme-bricks.public-page > .profile:hover .theme-floater.tf-5 {
+  transform: translate(4px, -6px) scale(1.14) rotate(8deg);
+}
+
+.world.theme-bricks.public-page > .profile:hover .theme-floater.tf-3,
+.world.theme-bricks.public-page > .profile:hover .theme-floater.tf-6 {
+  transform: translateY(-7px) scale(1.15) rotate(-4deg);
 }
 
 /* Plastic Sakura Blossom Petals */

@@ -5,13 +5,13 @@
   border: 1px solid #d4b88c;
 }
 
-/* Transparent scene shade on public page & phone preview */
+/* Transparent scene shade on public page */
 .world.theme-matsuri.public-page .scene-shade {
   background: transparent;
 }
 
 .world.theme-matsuri.public-page .grain {
-  opacity: 0.02;
+  opacity: 0.018;
 }
 
 /* Top navigation bar (public page only) */
@@ -21,7 +21,7 @@
 
 .world.theme-matsuri.public-page .wordmark {
   color: #47392e;
-  text-shadow: 0 1px 10px rgba(255, 250, 240, 0.92);
+  text-shadow: 0 1px 10px rgba(255, 250, 240, 0.94);
 }
 
 .world.theme-matsuri.public-page .wordmark > span:first-child {
@@ -34,7 +34,7 @@
 
 .world.theme-matsuri.public-page .slow-note {
   color: #47392e;
-  background: rgba(253, 247, 232, 0.88);
+  background: rgba(253, 247, 232, 0.92);
   border: 1px solid #d4b88c;
   border-radius: 20px;
   padding: 5px 12px;
@@ -46,7 +46,7 @@
 }
 
 .world.theme-matsuri.public-page .round-button {
-  background: rgba(253, 247, 232, 0.9);
+  background: rgba(253, 247, 232, 0.94);
   border: 1.5px solid #d4b88c;
   color: #47392e;
   box-shadow: 0 2px 10px rgba(71, 57, 46, 0.1);
@@ -64,17 +64,19 @@
   color: #a94e1f;
 }
 
-/* Cream menu card .profile with warm tan double-ruled border */
+/* Crisp #fdf7e8 festival menu card with warm tan double-ruled border (zero backdrop blur) */
 .world.theme-matsuri.public-page > .profile,
 .world.theme-matsuri .phone-preview .profile {
-  background: #fdf7e8f7;
+  background: #fdf7e8;
   border: 2px solid #d4b88c;
   border-radius: 20px;
   box-shadow:
     inset 0 0 0 5px #fdf7e8,
     inset 0 0 0 6.5px #d4b88c,
-    0 18px 46px rgba(71, 57, 46, 0.16);
-  backdrop-filter: blur(10px);
+    0 18px 44px rgba(71, 57, 46, 0.16),
+    0 0 32px rgba(255, 224, 166, 0.25);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   color: #47392e;
 }
 
@@ -180,13 +182,39 @@
   color: #725945;
 }
 
-/* Soft pastel bento cards */
+/* Soft pastel bento cards with crisp ticket borders & festival watermark stickers (no blur) */
 .world.theme-matsuri.public-page .links .link-card,
 .world.theme-matsuri .phone-preview .links .link-card {
+  position: relative;
+  overflow: hidden;
   border-radius: 14px;
   backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   color: #47392e;
-  box-shadow: 0 3px 10px rgba(71, 57, 46, 0.06);
+  background-repeat: no-repeat;
+  background-position: right 44px center;
+  background-size: 38px 38px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 3px 10px rgba(71, 57, 46, 0.06);
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s, border-color 0.25s, background-color 0.25s;
+}
+
+/* Dashed festival food-ticket inner frame */
+.world.theme-matsuri.public-page .links .link-card::before,
+.world.theme-matsuri .phone-preview .links .link-card::before {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 10px;
+  border: 1px dashed rgba(140, 102, 62, 0.26);
+  pointer-events: none;
+}
+
+.world.theme-matsuri.public-page .links .link-card > *,
+.world.theme-matsuri .phone-preview .links .link-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 .world.theme-matsuri.public-page .link-copy strong,
@@ -205,30 +233,40 @@
   color: #a8643c;
 }
 
+/* Warm lantern glow hover */
 .world.theme-matsuri.public-page .links .link-card:hover,
 .world.theme-matsuri .phone-preview .links .link-card:hover {
-  transform: translateY(-3px) scale(1.01);
-  box-shadow: 0 8px 22px rgba(71, 57, 46, 0.13);
+  transform: translateY(-3px) scale(1.012);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 10px 26px rgba(217, 120, 62, 0.22),
+    0 0 0 3px rgba(255, 218, 152, 0.55);
 }
 
 .world.theme-matsuri.public-page .links .link-card:hover .link-arrow,
 .world.theme-matsuri .phone-preview .links .link-card:hover .link-arrow {
-  color: #47392e;
+  color: #b85826;
 }
 
-/* Card 1: Sky */
+/* Card 1: Sky + Ramen/Lantern festival sticker */
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+1),
 .world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+1),
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+1),
 .world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+1) {
-  background: #e6f2fa;
-  border: 1.5px solid #96c1df;
+  background-color: #e6f2fa;
+  border: 1.5px solid #88b8db;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg opacity='.72'%3E%3Cpath d='M9 20h22c0 8-5 12-11 12s-11-4-11-12z' fill='%23d9783e' stroke='%235c3d28' stroke-width='1.6'/%3E%3Cellipse cx='20' cy='20' rx='11' ry='3.2' fill='%23ffe6a8' stroke='%235c3d28' stroke-width='1.4'/%3E%3Cpath d='M16 14c-1-2.5 1-4.5 0-6.5M21 13c-1-2.5 1-4.5 0-6.5M26 14c-1-2.5 1-4.5 0-6.5' fill='none' stroke='%237aa4c4' stroke-width='1.5' stroke-linecap='round'/%3E%3Cline x1='24' y1='17' x2='33' y2='11' stroke='%237c4e28' stroke-width='1.6' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+1)::before,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+1)::before {
+  border-color: rgba(47, 105, 148, 0.25);
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+1):hover,
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+1):hover {
-  background: #dceefa;
-  border-color: #639ec9;
+  background-color: #dceefa;
+  border-color: #5b99c7;
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+1) .link-icon,
@@ -243,19 +281,25 @@
   color: #2f6994;
 }
 
-/* Card 2: Matcha */
+/* Card 2: Matcha + Matcha Leaf sticker */
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+2),
 .world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+2),
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+2),
 .world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+2) {
-  background: #e6f3d8;
-  border: 1.5px solid #a0ca7b;
+  background-color: #e6f3d8;
+  border: 1.5px solid #96c470;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg opacity='.72'%3E%3Cpath d='M10 29c2-11 11-18 21-19-1 10-8 18-19 20l-2-1z' fill='%238dc262' stroke='%23456f28' stroke-width='1.5' stroke-linejoin='round'/%3E%3Cpath d='M11 28c6-5 11-10 17-15' fill='none' stroke='%23456f28' stroke-width='1.4' stroke-linecap='round'/%3E%3Ccircle cx='30' cy='27' r='3' fill='%23f6c86e' stroke='%237c5a24' stroke-width='1.2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+2)::before,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+2)::before {
+  border-color: rgba(69, 111, 40, 0.24);
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+2):hover,
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+2):hover {
-  background: #dceecc;
-  border-color: #77ab4d;
+  background-color: #dceecc;
+  border-color: #6fa444;
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+2) .link-icon,
@@ -270,19 +314,25 @@
   color: #456f28;
 }
 
-/* Card 3: Taro */
+/* Card 3: Taro + Hanami Dango dots sticker */
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+3),
 .world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+3),
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+3),
 .world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+3) {
-  background: #ede5f7;
-  border: 1.5px solid #bba4db;
+  background-color: #ede5f7;
+  border: 1.5px solid #b39ad8;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg opacity='.78' transform='rotate(32 20 20)'%3E%3Cline x1='20' y1='6' x2='20' y2='36' stroke='%237c5234' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='11' r='4.8' fill='%23f7b4c6' stroke='%235c3d28' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='19.5' r='4.8' fill='%23fffaf0' stroke='%235c3d28' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='28' r='4.8' fill='%23a4d17c' stroke='%235c3d28' stroke-width='1.3'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+3)::before,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+3)::before {
+  border-color: rgba(94, 65, 143, 0.24);
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+3):hover,
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+3):hover {
-  background: #e5daf4;
-  border-color: #9376bf;
+  background-color: #e5daf4;
+  border-color: #8b6cb9;
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+3) .link-icon,
@@ -297,19 +347,25 @@
   color: #5e418f;
 }
 
-/* Card 4: Strawberry */
+/* Card 4: Strawberry + Golden Taiyaki / Strawberry accent sticker */
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+4),
 .world.theme-matsuri.public-page .links .link-card.featured:nth-child(4n+4),
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+4),
 .world.theme-matsuri .phone-preview .links .link-card.featured:nth-child(4n+4) {
-  background: #fbe5eb;
-  border: 1.5px solid #e29eb1;
+  background-color: #fbe5eb;
+  border: 1.5px solid #df95aa;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg opacity='.76'%3E%3Cellipse cx='18' cy='21' rx='10' ry='6.5' fill='%23e8a454' stroke='%236c4218' stroke-width='1.5'/%3E%3Cpolygon points='27,21 34,15 34,27' fill='%23e8a454' stroke='%236c4218' stroke-width='1.5' stroke-linejoin='round'/%3E%3Ccircle cx='13' cy='19.5' r='1.3' fill='%2347392e'/%3E%3Ccircle cx='11' cy='11' r='2.5' fill='%23e86f8c'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.world.theme-matsuri.public-page .links .link-card:nth-child(4n+4)::before,
+.world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+4)::before {
+  border-color: rgba(166, 61, 92, 0.24);
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+4):hover,
 .world.theme-matsuri .phone-preview .links .link-card:nth-child(4n+4):hover {
-  background: #f8d9e2;
-  border-color: #cc738c;
+  background-color: #f8d9e2;
+  border-color: #c76b85;
 }
 
 .world.theme-matsuri.public-page .links .link-card:nth-child(4n+4) .link-icon,
@@ -324,16 +380,49 @@
   color: #a63d5c;
 }
 
+/* Featured card polish */
+.world.theme-matsuri.public-page .links .link-card.featured,
+.world.theme-matsuri .phone-preview .links .link-card.featured {
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.78),
+    0 5px 16px rgba(217, 120, 62, 0.14);
+}
+
 /* Featured label pill */
 .world.theme-matsuri.public-page .featured-label,
 .world.theme-matsuri .phone-preview .featured-label {
   display: inline-block;
   width: fit-content;
-  background: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.78);
   border-radius: 999px;
   padding: 2px 8px;
   margin-bottom: 3px;
   font-weight: 600;
+}
+
+/* Floating festival blend elements (.theme-floater tf-1..tf-6) */
+.world.theme-matsuri.public-page .theme-floater,
+.world.theme-matsuri .phone-preview .theme-floater {
+  filter:
+    drop-shadow(0 5px 10px rgba(105, 62, 28, 0.28))
+    drop-shadow(0 0 8px rgba(255, 206, 125, 0.45));
+}
+
+.world.theme-matsuri.public-page > .profile:hover .theme-floater,
+.world.theme-matsuri .phone-preview .profile:hover .theme-floater {
+  transform: translateY(-6px) rotate(-4deg) scale(1.08);
+  filter:
+    drop-shadow(0 8px 16px rgba(217, 120, 62, 0.36))
+    drop-shadow(0 0 12px rgba(255, 214, 130, 0.68));
+}
+
+.world.theme-matsuri.public-page > .profile:hover .theme-floater:nth-child(even),
+.world.theme-matsuri .phone-preview .profile:hover .theme-floater:nth-child(even) {
+  transform: translateY(-6px) rotate(5deg) scale(1.08);
+}
+
+.world.theme-matsuri.still .theme-floater {
+  animation: none;
 }
 
 /* Socials & Footer */
@@ -417,5 +506,10 @@
 
   .world.theme-matsuri.public-page > .profile {
     padding: 30px 18px 26px;
+  }
+
+  .world.theme-matsuri.public-page .links .link-card {
+    background-position: right 36px center;
+    background-size: 32px 32px;
   }
 }

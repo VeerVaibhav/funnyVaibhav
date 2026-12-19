@@ -98,6 +98,7 @@
   border: 3px solid #2b241d;
   border-radius: 22px;
   box-shadow: 6px 6px 0 #2b241d;
+  -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
 
@@ -114,6 +115,64 @@
   margin: 0;
   padding: 20px 14px 18px;
   box-shadow: 4px 4px 0 #2b241d;
+}
+
+/* Theme floaters bridging card and background */
+.world.theme-cartoon.public-page .theme-floater,
+.world.theme-cartoon .phone-preview .theme-floater {
+  filter: drop-shadow(3px 3px 0 #2b241d);
+  transition:
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+    rotate 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+    filter 0.3s ease;
+}
+
+.world.theme-cartoon .phone-preview .theme-floater {
+  filter: drop-shadow(2px 2px 0 #2b241d);
+}
+
+.world.theme-cartoon.public-page .theme-floater.tf-1 { rotate: -8deg; }
+.world.theme-cartoon.public-page .theme-floater.tf-2 { rotate: 10deg; }
+.world.theme-cartoon.public-page .theme-floater.tf-3 { rotate: -6deg; }
+.world.theme-cartoon.public-page .theme-floater.tf-4 { rotate: 8deg; }
+.world.theme-cartoon.public-page .theme-floater.tf-5 { rotate: -10deg; }
+.world.theme-cartoon.public-page .theme-floater.tf-6 { rotate: 7deg; }
+
+.world.theme-cartoon.public-page > .profile:hover .theme-floater.tf-1 {
+  scale: 1.18;
+  rotate: -18deg;
+  filter: drop-shadow(4px 4px 0 #2b241d) drop-shadow(0 0 10px rgba(255, 217, 84, 0.9));
+}
+
+.world.theme-cartoon.public-page > .profile:hover .theme-floater.tf-2 {
+  scale: 1.2;
+  rotate: 20deg;
+  filter: drop-shadow(4px 4px 0 #2b241d) drop-shadow(0 0 10px rgba(77, 169, 247, 0.9));
+}
+
+.world.theme-cartoon.public-page > .profile:hover .theme-floater.tf-3 {
+  scale: 1.16;
+  rotate: -15deg;
+  filter: drop-shadow(4px 4px 0 #2b241d) drop-shadow(0 0 10px rgba(111, 220, 163, 0.9));
+}
+
+.world.theme-cartoon.public-page > .profile:hover .theme-floater.tf-4 {
+  scale: 1.18;
+  rotate: 16deg;
+  filter: drop-shadow(4px 4px 0 #2b241d) drop-shadow(0 0 10px rgba(255, 99, 125, 0.9));
+}
+
+.world.theme-cartoon.public-page > .profile:hover .theme-floater.tf-5 {
+  scale: 1.16;
+  rotate: -20deg;
+  filter: drop-shadow(4px 4px 0 #2b241d) drop-shadow(0 0 10px rgba(255, 217, 84, 0.9));
+}
+
+.world.theme-cartoon.public-page > .profile:hover .theme-floater.tf-6 {
+  scale: 1.2;
+  rotate: 18deg;
+  filter: drop-shadow(4px 4px 0 #2b241d) drop-shadow(0 0 10px rgba(233, 83, 79, 0.85));
 }
 
 /* Red & gold ribbon eyebrow */
@@ -322,85 +381,152 @@
     1px 1px 0 #2b241d;
 }
 
-/* Bold-outlined sky-blue / sunny-yellow / mint / coral-pink cards */
+/* Bold-outlined cartoon link cards with playful comic sticker watermarks */
 .world.theme-cartoon.public-page .links .link-card,
 .world.theme-cartoon .phone-preview .links .link-card {
-  background: #4da9f7;
+  position: relative;
+  overflow: hidden;
+  background-color: #4da9f7;
   color: #2b241d;
   border: 2.5px solid #2b241d;
   border-radius: 14px;
-  box-shadow: 4px 4px 0 #2b241d;
+  box-shadow: 4px 4px 0 #2b241d, inset 0 2px 0 rgba(255, 255, 255, 0.35);
+  -webkit-backdrop-filter: none;
   backdrop-filter: none;
-  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease, background 0.2s ease;
+  transition:
+    transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.22s ease,
+    background-color 0.2s ease;
 }
 
+/* Card 1 (4n+1): Sky blue + Star sticker */
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+1),
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+1) {
-  background: #4da9f7;
+  background-color: #4da9f7;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='68' viewBox='0 0 68 68'%3E%3Cg opacity='0.34'%3E%3Cpath d='M34 9l6.5 14.5L56 25.3 44.5 36l3 15.5L34 44l-13.5 7.5 3-15.5L12 25.3l15.5-1.8z' fill='%23ffe066' stroke='%232b241d' stroke-width='2.6' stroke-linejoin='round'/%3E%3Ccircle cx='12' cy='14' r='3' fill='%23fffdf2' stroke='%232b241d' stroke-width='1.8'/%3E%3Ccircle cx='57' cy='50' r='2.5' fill='%23fffdf2' stroke='%232b241d' stroke-width='1.6'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 48px center;
+  background-size: 54px 54px;
 }
 
+/* Card 2 (4n+2): Sunny yellow + Lightning bolt sticker */
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+2),
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+2) {
-  background: #ffd954;
+  background-color: #ffd954;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='68' viewBox='0 0 68 68'%3E%3Cg opacity='0.34'%3E%3Cpath d='M39 7L17 37h15l-5 24 24-31H36z' fill='%23ff7569' stroke='%232b241d' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M52 14l4 4m-4 0l4-4' stroke='%232b241d' stroke-width='2.2' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 48px center;
+  background-size: 52px 52px;
 }
 
+/* Card 3 (4n+3): Mint + 4-leaf Clover sticker */
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+3),
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+3) {
-  background: #6fdca3;
+  background-color: #6fdca3;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='68' viewBox='0 0 68 68'%3E%3Cg opacity='0.34'%3E%3Ccircle cx='27' cy='25' r='9' fill='%23fffdf2' stroke='%232b241d' stroke-width='2.4'/%3E%3Ccircle cx='41' cy='25' r='9' fill='%23fffdf2' stroke='%232b241d' stroke-width='2.4'/%3E%3Ccircle cx='27' cy='39' r='9' fill='%23fffdf2' stroke='%232b241d' stroke-width='2.4'/%3E%3Ccircle cx='41' cy='39' r='9' fill='%23fffdf2' stroke='%232b241d' stroke-width='2.4'/%3E%3Ccircle cx='34' cy='32' r='4.5' fill='%23ffd954' stroke='%232b241d' stroke-width='2'/%3E%3Cpath d='M34 44c0 8 4 12 10 15' fill='none' stroke='%232b241d' stroke-width='2.6' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 48px center;
+  background-size: 52px 52px;
 }
 
+/* Card 4 (4n+4): Coral + Heart & sparkle sticker */
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+4),
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+4) {
-  background: #ff637d;
+  background-color: #ff637d;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='68' viewBox='0 0 68 68'%3E%3Cg opacity='0.34'%3E%3Cpath d='M34 53S14 40 14 25c0-7 5.5-12 12-12 4.2 0 7.2 2.2 8 4.8.8-2.6 3.8-4.8 8-4.8 6.5 0 12 5 12 12 0 15-20 28-20 28z' fill='%23ffd954' stroke='%232b241d' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M55 12l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23fffdf2' stroke='%232b241d' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 48px center;
+  background-size: 52px 52px;
 }
 
-.world.theme-cartoon.public-page .links .link-card:hover,
-.world.theme-cartoon .phone-preview .links .link-card:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 6px 6px 0 #2b241d;
+/* Playful tilt, bounce, and colorful pop glow on hover */
+.world.theme-cartoon.public-page .links .link-card:nth-child(odd):hover,
+.world.theme-cartoon .phone-preview .links .link-card:nth-child(odd):hover {
+  transform: translate(-3px, -3px) rotate(-0.7deg) scale(1.01);
+  border-color: #2b241d;
+}
+
+.world.theme-cartoon.public-page .links .link-card:nth-child(even):hover,
+.world.theme-cartoon .phone-preview .links .link-card:nth-child(even):hover {
+  transform: translate(-3px, -3px) rotate(0.7deg) scale(1.01);
   border-color: #2b241d;
 }
 
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+1):hover,
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+1):hover {
-  background: #61b5fa;
+  background-color: #61b5fa;
+  box-shadow: 6px 6px 0 #2b241d, 0 0 22px rgba(77, 169, 247, 0.72), inset 0 2px 0 rgba(255, 255, 255, 0.45);
 }
 
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+2):hover,
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+2):hover {
-  background: #ffe16e;
+  background-color: #ffe16e;
+  box-shadow: 6px 6px 0 #2b241d, 0 0 22px rgba(255, 217, 84, 0.8), inset 0 2px 0 rgba(255, 255, 255, 0.5);
 }
 
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+3):hover,
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+3):hover {
-  background: #82e3b0;
+  background-color: #82e3b0;
+  box-shadow: 6px 6px 0 #2b241d, 0 0 22px rgba(111, 220, 163, 0.72), inset 0 2px 0 rgba(255, 255, 255, 0.45);
 }
 
 .world.theme-cartoon.public-page .links .link-card:nth-child(4n+4):hover,
 .world.theme-cartoon .phone-preview .links .link-card:nth-child(4n+4):hover {
-  background: #ff788f;
+  background-color: #ff788f;
+  box-shadow: 6px 6px 0 #2b241d, 0 0 22px rgba(255, 99, 125, 0.72), inset 0 2px 0 rgba(255, 255, 255, 0.45);
 }
 
 .world.theme-cartoon.public-page .links .link-card:active,
 .world.theme-cartoon .phone-preview .links .link-card:active {
-  transform: translate(2px, 2px);
+  transform: translate(2px, 2px) rotate(0deg) scale(0.99);
   box-shadow: 2px 2px 0 #2b241d;
 }
 
 .world.theme-cartoon.public-page .link-icon,
 .world.theme-cartoon .phone-preview .link-icon {
+  position: relative;
+  z-index: 1;
   background: #fffdf2;
   color: #2b241d;
   border: 2px solid #2b241d;
   border-radius: 10px;
   box-shadow: 2px 2px 0 #2b241d;
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.world.theme-cartoon.public-page .links .link-card:hover .link-icon,
+.world.theme-cartoon .phone-preview .links .link-card:hover .link-icon {
+  transform: rotate(-6deg) scale(1.07);
+}
+
+.world.theme-cartoon.public-page .link-copy,
+.world.theme-cartoon .phone-preview .link-copy,
+.world.theme-cartoon.public-page .link-arrow,
+.world.theme-cartoon .phone-preview .link-arrow {
+  position: relative;
+  z-index: 1;
 }
 
 .world.theme-cartoon.public-page .featured-label,
 .world.theme-cartoon .phone-preview .featured-label {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 2px 9px;
+  margin-bottom: 3px;
+  background: #fffdf2;
   color: #2b241d;
+  border: 1.5px solid #2b241d;
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 #2b241d;
+  font-size: 8px;
   font-weight: 800;
-  opacity: 0.9;
+  letter-spacing: 1.4px;
+}
+
+.world.theme-cartoon .phone-preview .featured-label {
+  padding: 1px 6px;
+  font-size: 6px;
 }
 
 .world.theme-cartoon.public-page .link-copy strong,
@@ -417,8 +543,8 @@
 .world.theme-cartoon.public-page .link-copy small,
 .world.theme-cartoon .phone-preview .link-copy small {
   color: #2b241d;
-  font-weight: 600;
-  opacity: 0.88;
+  font-weight: 700;
+  opacity: 0.9;
 }
 
 .world.theme-cartoon.public-page .link-copy small {
@@ -434,7 +560,7 @@
 .world.theme-cartoon.public-page .link-card:hover .link-arrow,
 .world.theme-cartoon .phone-preview .link-card:hover .link-arrow {
   color: #2b241d;
-  transform: translate(2px, -2px);
+  transform: translate(3px, -3px);
 }
 
 /* Socials & Footer */
@@ -455,13 +581,14 @@
   border-radius: 10px;
   box-shadow: 2px 2px 0 #2b241d;
   color: #2b241d;
+  transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
 }
 
 .world.theme-cartoon.public-page .socials a:hover,
 .world.theme-cartoon .phone-preview .socials a:hover {
   background: #ffd954;
   color: #2b241d;
-  transform: translate(-1px, -2px);
+  transform: translate(-1px, -2px) rotate(-4deg);
   box-shadow: 3px 4px 0 #2b241d;
 }
 
@@ -488,6 +615,7 @@
   color: #2b241d;
   border: 2.5px solid #2b241d;
   box-shadow: 4px 4px 0 #2b241d;
+  -webkit-backdrop-filter: none;
   backdrop-filter: none;
   font-weight: 700;
 }
@@ -548,5 +676,13 @@
 
   .world.theme-cartoon.public-page .profile h1 {
     font-size: 31px;
+  }
+
+  .world.theme-cartoon.public-page .links .link-card:nth-child(4n+1),
+  .world.theme-cartoon.public-page .links .link-card:nth-child(4n+2),
+  .world.theme-cartoon.public-page .links .link-card:nth-child(4n+3),
+  .world.theme-cartoon.public-page .links .link-card:nth-child(4n+4) {
+    background-position: right 36px center;
+    background-size: 42px 42px;
   }
 }

@@ -10,7 +10,7 @@
     linear-gradient(0deg, #0712147a, transparent 60%);
 }
 
-/* Public page root & typography */
+/* Public page & phone-preview root typography */
 .world.theme-terminal.public-page,
 .world.theme-terminal .phone-preview {
   font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -55,42 +55,55 @@
 }
 
 .world.theme-terminal.public-page .round-button {
-  border-color: #3c7c6b66;
-  background: #0f1d20d4;
+  border-color: #3c7c6b77;
+  background: #0c171af2;
   color: #cfece3;
-  backdrop-filter: blur(8px);
+  backdrop-filter: none;
 }
 
 .world.theme-terminal.public-page .round-button:hover {
-  background: #173034eb;
+  background: #142a2f;
   border-color: #4ef29b;
   color: #4ef29b;
+  box-shadow: 0 0 14px #4ef29b33;
 }
 
 .world.theme-terminal.public-page .round-button.is-active {
   border-color: #4ef29b;
-  background: #4ef29b24;
+  background: #14362d;
   color: #4ef29b;
 }
 
-/* Terminal window profile card */
+/* Terminal window profile card — crisp #0c171af2 surface with zero blur & visible overflow for floaters */
 .world.theme-terminal.public-page > .profile {
-  background: #0f1d20e8;
-  border: 1px solid #3c7c6b66;
+  background: #0c171af2;
+  border: 1px solid #3c7c6b80;
   border-radius: 12px;
   padding: 58px 30px 30px;
-  backdrop-filter: blur(18px);
-  box-shadow: 0 24px 72px #02080aa6, 0 0 0 1px #4ef29b14;
-  overflow: hidden;
+  backdrop-filter: none;
+  box-shadow:
+    0 24px 72px #02080ab8,
+    0 0 0 1px #4ef29b1a,
+    0 0 42px #4ef29b12;
+  overflow: visible;
+  transition: border-color 0.3s ease, box-shadow 0.35s ease;
+}
+
+.world.theme-terminal.public-page > .profile:hover {
+  border-color: #4ef29b66;
+  box-shadow:
+    0 26px 76px #02080acc,
+    0 0 0 1px #4ef29b28,
+    0 0 56px #4ef29b1c;
 }
 
 .world.theme-terminal .phone-preview .profile {
-  background: #0f1d20eb;
-  border: 1px solid #3c7c6b66;
+  background: #0c171af5;
+  border: 1px solid #3c7c6b77;
   border-radius: 10px;
   padding: 36px 12px 16px;
-  backdrop-filter: blur(12px);
-  overflow: hidden;
+  backdrop-filter: none;
+  overflow: visible;
 }
 
 /* macOS traffic-light dots + vaibhav@linux:~ titlebar via ::before */
@@ -101,6 +114,7 @@
   left: 0;
   right: 0;
   height: 32px;
+  border-radius: 11px 11px 0 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -112,7 +126,7 @@
     radial-gradient(circle at 18px 16px, #ff5f56 4.5px, transparent 5px),
     radial-gradient(circle at 36px 16px, #ffbd2e 4.5px, transparent 5px),
     radial-gradient(circle at 54px 16px, #27c93f 4.5px, transparent 5px),
-    linear-gradient(180deg, #16292d, #112124);
+    linear-gradient(180deg, #16292d, #102024);
   pointer-events: none;
 }
 
@@ -123,6 +137,7 @@
   left: 0;
   right: 0;
   height: 22px;
+  border-radius: 9px 9px 0 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -134,7 +149,7 @@
     radial-gradient(circle at 12px 11px, #ff5f56 3px, transparent 3.4px),
     radial-gradient(circle at 22px 11px, #ffbd2e 3px, transparent 3.4px),
     radial-gradient(circle at 32px 11px, #27c93f 3px, transparent 3.4px),
-    linear-gradient(180deg, #16292d, #112124);
+    linear-gradient(180deg, #16292d, #102024);
   pointer-events: none;
 }
 
@@ -148,7 +163,7 @@
   padding: 5px 14px;
   border: 1px solid #3c7c6b66;
   border-radius: 999px;
-  background: #132528cc;
+  background: #122427;
   color: #8fc7b8;
   font-size: 9px;
   letter-spacing: 1.8px;
@@ -172,7 +187,7 @@
 
 .world.theme-terminal.public-page .online,
 .world.theme-terminal .phone-preview .online {
-  border-color: #0f1d20;
+  border-color: #0c171a;
   background: #4ef29b;
   box-shadow: 0 0 8px #4ef29b;
 }
@@ -225,7 +240,7 @@
 .world.theme-terminal .phone-preview .status {
   color: #aad9cb;
   border: 1px solid #3c7c6b66;
-  background: #142629d4;
+  background: #122427;
 }
 
 .world.theme-terminal.public-page .status > span,
@@ -253,29 +268,85 @@
   color: #4ef29b;
 }
 
-/* Link cards */
+/* Link cards — zero blur, scanline hover beam (::before), terminal tag badge (::after), and >_ prompt */
 .world.theme-terminal.public-page .link-card,
 .world.theme-terminal .phone-preview .link-card {
-  background: #122124d9;
+  --card-accent: #4ef29b;
+  position: relative;
+  overflow: hidden;
+  background: #101e22;
   border: 1px solid #3c7c6b66;
   border-radius: 10px;
   box-shadow: none;
   backdrop-filter: none;
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.25s, border-color 0.25s, box-shadow 0.3s;
 }
 
-.world.theme-terminal.public-page .link-card:hover {
-  transform: translateY(-3px);
-  background: #172c30f0;
-  border-color: #4ef29b;
-  box-shadow: 0 8px 26px #02080a99, 0 0 14px #4ef29b24;
+.world.theme-terminal.public-page .link-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in srgb, var(--card-accent) 18%, transparent) 48%,
+    color-mix(in srgb, var(--card-accent) 28%, transparent) 50%,
+    transparent 100%
+  );
+  transform: translateX(-110%);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.25s ease;
+}
+
+.world.theme-terminal.public-page .link-card:hover::before {
+  transform: translateX(110%);
+  opacity: 1;
+}
+
+.world.theme-terminal.public-page .link-card::after,
+.world.theme-terminal .phone-preview .link-card::after {
+  content: '[00]';
+  position: absolute;
+  top: 8px;
+  right: 14px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  line-height: 1.4;
+  color: var(--card-accent);
+  background: color-mix(in srgb, var(--card-accent) 13%, #0c171a);
+  border: 1px solid color-mix(in srgb, var(--card-accent) 38%, transparent);
+  pointer-events: none;
+  transition: background 0.25s, border-color 0.25s, box-shadow 0.25s;
+}
+
+.world.theme-terminal .phone-preview .link-card::after {
+  top: 6px;
+  right: 9px;
+  font-size: 7px;
+  padding: 1px 4px;
+}
+
+.world.theme-terminal.public-page .link-card:hover::after {
+  background: color-mix(in srgb, var(--card-accent) 22%, #0c171a);
+  border-color: var(--card-accent);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--card-accent) 40%, transparent);
 }
 
 .world.theme-terminal.public-page .link-icon,
 .world.theme-terminal .phone-preview .link-icon {
-  background: #15292d;
+  background: #14272b;
   border: 1px solid #3c7c6b66;
   border-radius: 8px;
   color: #8ad6c0;
+  transition: border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+
+.world.theme-terminal.public-page .link-card:hover .link-icon {
+  transform: scale(1.04);
 }
 
 .world.theme-terminal.public-page .link-copy strong,
@@ -286,6 +357,20 @@
 
 .world.theme-terminal.public-page .link-copy strong {
   font-size: 13px;
+}
+
+.world.theme-terminal.public-page .link-copy strong::before,
+.world.theme-terminal .phone-preview .link-copy strong::before {
+  content: '>_ ';
+  color: var(--card-accent);
+  font-size: 0.88em;
+  opacity: 0.72;
+  transition: opacity 0.2s ease, text-shadow 0.2s ease;
+}
+
+.world.theme-terminal.public-page .link-card:hover .link-copy strong::before {
+  opacity: 1;
+  text-shadow: 0 0 8px var(--card-accent);
 }
 
 .world.theme-terminal.public-page .link-copy small,
@@ -299,43 +384,54 @@
 
 .world.theme-terminal.public-page .link-arrow,
 .world.theme-terminal .phone-preview .link-arrow {
-  color: #77a89c;
+  color: var(--card-accent);
+  margin-top: 14px;
+  opacity: 0.85;
+  transition: transform 0.28s, opacity 0.25s, filter 0.25s;
 }
 
 .world.theme-terminal.public-page .link-card:hover .link-arrow {
-  color: #e4f5ef;
+  opacity: 1;
+  transform: translate(3px, -3px);
+  filter: drop-shadow(0 0 6px var(--card-accent));
 }
 
-/* Featured / Link 1: Glowing emerald #4ef29b */
+/* [01] Emerald card (nth-child(4n+1) & featured) */
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 1),
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 1),
 .world.theme-terminal.public-page .link-card.featured,
-.world.theme-terminal.public-page .links > .link-card:nth-child(1),
-.world.theme-terminal .phone-preview .link-card.featured,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(1) {
-  background: linear-gradient(120deg, #163a31eb, #112625e0);
+.world.theme-terminal .phone-preview .link-card.featured {
+  --card-accent: #4ef29b;
+  background: linear-gradient(120deg, #133129, #0e201f);
   border: 1.5px solid #4ef29b;
-  box-shadow: 0 0 22px #4ef29b2b, inset 0 0 18px #4ef29b14;
+  box-shadow: 0 0 20px #4ef29b24, inset 0 0 18px #4ef29b12;
 }
 
-.world.theme-terminal.public-page .link-card.featured:hover,
-.world.theme-terminal.public-page .links > .link-card:nth-child(1):hover {
-  background: linear-gradient(120deg, #1b483df5, #14302eeb);
-  border-color: #6effb0;
-  box-shadow: 0 8px 28px #02080aa6, 0 0 24px #4ef29b40;
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 1)::after,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 1)::after,
+.world.theme-terminal.public-page .link-card.featured::after,
+.world.theme-terminal .phone-preview .link-card.featured::after {
+  content: '[01]';
 }
 
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 1):hover,
+.world.theme-terminal.public-page .link-card.featured:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(120deg, #173f34, #112927);
+  border-color: #74ffb5;
+  box-shadow:
+    0 0 0 1px #4ef29b88,
+    0 10px 30px #02080ab8,
+    0 0 28px #4ef29b45,
+    0 0 54px #4ef29b22;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 1) .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 1) .link-icon,
 .world.theme-terminal.public-page .link-card.featured .link-icon,
-.world.theme-terminal.public-page .links > .link-card:nth-child(1) .link-icon,
-.world.theme-terminal .phone-preview .link-card.featured .link-icon,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(1) .link-icon {
-  background: #14372d;
-  border-color: #4ef29b66;
-  color: #4ef29b;
-}
-
-.world.theme-terminal.public-page .link-card.featured .link-arrow,
-.world.theme-terminal.public-page .links > .link-card:nth-child(1) .link-arrow,
-.world.theme-terminal .phone-preview .link-card.featured .link-arrow,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(1) .link-arrow {
+.world.theme-terminal .phone-preview .link-card.featured .link-icon {
+  background: #13372d;
+  border-color: #4ef29b77;
   color: #4ef29b;
 }
 
@@ -352,79 +448,122 @@
   letter-spacing: 1.4px;
 }
 
-/* Link 2: Cool cyan bordered dark card */
-.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured),
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(2):not(.featured) {
-  background: linear-gradient(120deg, #11242be0, #0f1e22d8);
-  border-color: #45b6d666;
+/* [02] Cool cyan card */
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 2):not(.featured),
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 2):not(.featured) {
+  --card-accent: #5ed3f3;
+  background: linear-gradient(120deg, #10232a, #0d1b20);
+  border-color: #45b6d677;
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured):hover {
-  background: linear-gradient(120deg, #163039f2, #12252be6);
-  border-color: #5ed3f3;
-  box-shadow: 0 8px 26px #02080a99, 0 0 14px #45b6d62b;
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 2):not(.featured)::after,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 2):not(.featured)::after {
+  content: '[02]';
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured) .link-icon,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(2):not(.featured) .link-icon {
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 2):not(.featured):hover {
+  transform: translateY(-3px);
+  background: linear-gradient(120deg, #152f38, #102229);
+  border-color: #6ce0ff;
+  box-shadow:
+    0 0 0 1px #5ed3f388,
+    0 10px 30px #02080ab8,
+    0 0 26px #45b6d640,
+    0 0 48px #45b6d61f;
+}
+
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 2):not(.featured) .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 2):not(.featured) .link-icon {
   background: #122a33;
-  border-color: #45b6d659;
+  border-color: #45b6d666;
   color: #67d4f2;
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(2):not(.featured) .link-arrow,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(2):not(.featured) .link-arrow {
-  color: #5ec6e4;
+/* [03] Cool teal card */
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 3):not(.featured),
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 3):not(.featured) {
+  --card-accent: #56e0af;
+  background: linear-gradient(120deg, #0f2523, #0c1c1b);
+  border-color: #3db88e77;
 }
 
-/* Link 3: Cool teal bordered dark card */
-.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured),
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(3):not(.featured) {
-  background: linear-gradient(120deg, #102624e0, #0e1e1dd8);
-  border-color: #3db88e66;
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 3):not(.featured)::after,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 3):not(.featured)::after {
+  content: '[03]';
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured):hover {
-  background: linear-gradient(120deg, #15332ff2, #112725e6);
-  border-color: #56e0af;
-  box-shadow: 0 8px 26px #02080a99, 0 0 14px #3db88e2b;
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 3):not(.featured):hover {
+  transform: translateY(-3px);
+  background: linear-gradient(120deg, #14322e, #0f2422);
+  border-color: #6ff0c2;
+  box-shadow:
+    0 0 0 1px #56e0af88,
+    0 10px 30px #02080ab8,
+    0 0 26px #3db88e40,
+    0 0 48px #3db88e1f;
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured) .link-icon,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(3):not(.featured) .link-icon {
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 3):not(.featured) .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 3):not(.featured) .link-icon {
   background: #122e2a;
-  border-color: #3db88e59;
+  border-color: #3db88e66;
   color: #56e0af;
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(3):not(.featured) .link-arrow,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(3):not(.featured) .link-arrow {
-  color: #50cfa2;
+/* [04] Warm amber card */
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 4):not(.featured),
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 4):not(.featured) {
+  --card-accent: #f2aa72;
+  background: linear-gradient(120deg, #241b19, #181617);
+  border-color: #d98d5477;
 }
 
-/* Link 4: Warm amber bordered dark card */
-.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured),
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(4):not(.featured) {
-  background: linear-gradient(120deg, #251c1be0, #19181ad8);
-  border-color: #d98d5466;
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 4):not(.featured)::after,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 4):not(.featured)::after {
+  content: '[04]';
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured):hover {
-  background: linear-gradient(120deg, #312320f2, #211c1ce6);
-  border-color: #f2aa72;
-  box-shadow: 0 8px 26px #02080a99, 0 0 14px #d98d542b;
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 4):not(.featured):hover {
+  transform: translateY(-3px);
+  background: linear-gradient(120deg, #30221e, #201a1a);
+  border-color: #ffbe8a;
+  box-shadow:
+    0 0 0 1px #f2aa7288,
+    0 10px 30px #02080ab8,
+    0 0 26px #d98d5440,
+    0 0 48px #d98d541f;
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured) .link-icon,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(4):not(.featured) .link-icon {
+.world.theme-terminal.public-page .links > .link-card:nth-child(4n + 4):not(.featured) .link-icon,
+.world.theme-terminal .phone-preview .links > .link-card:nth-child(4n + 4):not(.featured) .link-icon {
   background: #2f201d;
-  border-color: #d98d5459;
+  border-color: #d98d5466;
   color: #f2aa72;
 }
 
-.world.theme-terminal.public-page .links > .link-card:nth-child(4):not(.featured) .link-arrow,
-.world.theme-terminal .phone-preview .links > .link-card:nth-child(4):not(.featured) .link-arrow {
-  color: #e49b65;
+/* Floating theme edge elements (.theme-floater tf-1..tf-6) */
+.world.theme-terminal.public-page .theme-floater,
+.world.theme-terminal .phone-preview .theme-floater {
+  color: #4ef29b;
+  filter: drop-shadow(0 0 8px #4ef29b88) drop-shadow(0 2px 6px #02080acc);
+}
+
+.world.theme-terminal.public-page .theme-floater.tf-2,
+.world.theme-terminal.public-page .theme-floater.tf-4,
+.world.theme-terminal.public-page .theme-floater.tf-6,
+.world.theme-terminal .phone-preview .theme-floater.tf-2,
+.world.theme-terminal .phone-preview .theme-floater.tf-4,
+.world.theme-terminal .phone-preview .theme-floater.tf-6 {
+  color: #5ed3f3;
+  filter: drop-shadow(0 0 8px #5ed3f388) drop-shadow(0 2px 6px #02080acc);
+}
+
+.world.theme-terminal.public-page > .profile:hover .theme-floater {
+  filter: drop-shadow(0 0 14px currentColor) drop-shadow(0 4px 10px #02080add);
+}
+
+.world.theme-terminal .phone-preview .theme-floater {
+  filter: drop-shadow(0 0 5px currentColor);
 }
 
 /* Socials & Footer */
@@ -435,6 +574,7 @@
 
 .world.theme-terminal.public-page .socials a:hover {
   color: #4ef29b;
+  filter: drop-shadow(0 0 8px #4ef29b88);
 }
 
 .world.theme-terminal.public-page footer,
@@ -454,11 +594,12 @@
 
 /* Ambient bar & scene caption (public page only) */
 .world.theme-terminal.public-page .ambient-bar {
-  background: #0f1d20d9;
-  border: 1px solid #3c7c6b66;
+  background: #0c171af2;
+  border: 1px solid #3c7c6b77;
   border-radius: 10px;
   color: #9fc4b9;
-  box-shadow: 0 8px 24px #02080a88;
+  backdrop-filter: none;
+  box-shadow: 0 8px 24px #02080a99, 0 0 16px #4ef29b12;
 }
 
 .world.theme-terminal.public-page .ambient-bar button {

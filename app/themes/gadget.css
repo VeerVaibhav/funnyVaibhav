@@ -43,7 +43,7 @@
 .world.theme-gadget.public-page .slow-note {
   color: #1d4e80;
   font-weight: 600;
-  background: rgba(255, 253, 247, 0.9);
+  background: #fffdf7eb;
   border: 1.5px solid rgba(43, 139, 224, 0.55);
   border-radius: 999px;
   padding: 6px 13px;
@@ -55,7 +55,7 @@
 }
 
 .world.theme-gadget.public-page .round-button {
-  background: rgba(255, 253, 247, 0.92);
+  background: #fffdf7f2;
   border: 2px solid #2b8be0;
   color: #1d5d9e;
   box-shadow: 0 3px 10px rgba(24, 78, 138, 0.16);
@@ -75,17 +75,17 @@
   outline-offset: 4px;
 }
 
-/* Main Profile Card (Public & Admin Phone Preview) */
+/* Main Profile Card (Public & Admin Phone Preview) — zero blur */
 .world.theme-gadget.public-page > .profile {
   position: relative;
-  overflow: hidden;
-  background: #fffdf7f7;
+  overflow: visible;
+  background: #fffdf7;
   border: 3px solid #2b8be0;
   border-radius: 24px;
   box-shadow:
-    0 20px 46px rgba(21, 74, 130, 0.22),
-    0 0 0 5px rgba(255, 253, 247, 0.5);
-  backdrop-filter: blur(10px);
+    0 20px 44px rgba(21, 74, 130, 0.2),
+    0 0 0 4px rgba(255, 253, 247, 0.7);
+  backdrop-filter: none;
   color: #2e3746;
 }
 
@@ -95,11 +95,12 @@
 
 .world.theme-gadget .phone-preview .profile {
   position: relative;
-  overflow: hidden;
-  background: #fffdf7f7;
+  overflow: visible;
+  background: #fffdf7;
   border: 2.5px solid #2b8be0;
   border-radius: 20px;
   padding: 22px 12px 16px;
+  backdrop-filter: none;
   color: #2e3746;
   box-shadow: 0 12px 28px rgba(21, 74, 130, 0.22);
 }
@@ -113,8 +114,67 @@
   left: 0;
   right: 0;
   height: 9px;
+  border-radius: 21px 21px 0 0;
   background: linear-gradient(180deg, #2b8be0 0 4.5px, #e5474e 4.5px 9px);
   border-bottom: 1.5px solid rgba(46, 55, 70, 0.12);
+  pointer-events: none;
+}
+
+.world.theme-gadget .phone-preview .profile::before {
+  border-radius: 17px 17px 0 0;
+}
+
+/* Floating Blend Elements (.theme-floater tf-1..tf-6) */
+.world.theme-gadget.public-page .theme-floater,
+.world.theme-gadget .phone-preview .theme-floater {
+  color: #2b8be0;
+  filter:
+    drop-shadow(0 2px 0 #1d5d9e)
+    drop-shadow(0 6px 12px rgba(29, 93, 158, 0.24));
+}
+
+.world.theme-gadget.public-page .theme-floater.tf-2,
+.world.theme-gadget.public-page .theme-floater.tf-5,
+.world.theme-gadget .phone-preview .theme-floater.tf-2,
+.world.theme-gadget .phone-preview .theme-floater.tf-5 {
+  color: #ffd54f;
+  filter:
+    drop-shadow(0 2px 0 #a36a06)
+    drop-shadow(0 6px 12px rgba(217, 150, 22, 0.28));
+}
+
+.world.theme-gadget.public-page .theme-floater.tf-3,
+.world.theme-gadget.public-page .theme-floater.tf-6,
+.world.theme-gadget .phone-preview .theme-floater.tf-3,
+.world.theme-gadget .phone-preview .theme-floater.tf-6 {
+  color: #fb8cb1;
+  filter:
+    drop-shadow(0 2px 0 #a6325b)
+    drop-shadow(0 6px 12px rgba(199, 70, 116, 0.24));
+}
+
+.world.theme-gadget.public-page > .profile:hover .theme-floater.tf-1 {
+  transform: translate(-5px, -7px) rotate(-8deg) scale(1.08);
+}
+
+.world.theme-gadget.public-page > .profile:hover .theme-floater.tf-2 {
+  transform: translate(6px, -8px) rotate(10deg) scale(1.1);
+}
+
+.world.theme-gadget.public-page > .profile:hover .theme-floater.tf-3 {
+  transform: translate(-7px, -4px) rotate(-10deg) scale(1.08);
+}
+
+.world.theme-gadget.public-page > .profile:hover .theme-floater.tf-4 {
+  transform: translate(7px, -5px) rotate(8deg) scale(1.08);
+}
+
+.world.theme-gadget.public-page > .profile:hover .theme-floater.tf-5 {
+  transform: translate(-5px, 5px) rotate(-6deg) scale(1.1);
+}
+
+.world.theme-gadget.public-page > .profile:hover .theme-floater.tf-6 {
+  transform: translate(5px, 5px) rotate(8deg) scale(1.08);
 }
 
 /* Eyebrow Ribbon */
@@ -240,7 +300,7 @@
   text-shadow: 0 1px 0 rgba(122, 81, 8, 0.25);
 }
 
-/* Cheerful Rounded Cards */
+/* Cheerful Rounded Cards — zero blur, gadget motif watermarks */
 .world.theme-gadget.public-page .links {
   gap: 13px;
 }
@@ -248,15 +308,22 @@
 .world.theme-gadget.public-page .link-card,
 .world.theme-gadget .phone-preview .link-card {
   position: relative;
+  overflow: visible;
   border-radius: 18px;
-  border: 2px solid #2979c4;
+  border: 2.5px solid #2979c4;
   color: #162a42;
   backdrop-filter: none;
   box-shadow:
     inset 0 2px 0 rgba(255, 255, 255, 0.55),
-    0 4px 0 rgba(38, 111, 184, 0.22),
+    0 4px 0 rgba(38, 111, 184, 0.24),
     0 8px 18px rgba(38, 111, 184, 0.14);
   transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.25s, filter 0.25s;
+}
+
+.world.theme-gadget.public-page .link-card > *,
+.world.theme-gadget .phone-preview .link-card > * {
+  position: relative;
+  z-index: 1;
 }
 
 /* Gold Bell Emblem Highlight on Top-Left Corner */
@@ -268,6 +335,7 @@
   left: -5px;
   width: 15px;
   height: 15px;
+  z-index: 2;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 32%, #fff8b0 0%, #ffd54f 58%, #d49212 100%);
   border: 1.8px solid #8c5d06;
@@ -275,27 +343,57 @@
   pointer-events: none;
 }
 
-.world.theme-gadget.public-page .link-card:hover,
-.world.theme-gadget .phone-preview .link-card:hover {
-  transform: translateY(-3px) scale(1.01);
-  filter: brightness(1.03);
-  box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.7),
-    0 6px 0 rgba(38, 111, 184, 0.26),
-    0 12px 24px rgba(38, 111, 184, 0.2);
+/* Gadget Motif Watermark Slot */
+.world.theme-gadget.public-page .link-card::after,
+.world.theme-gadget .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  right: 46px;
+  top: 50%;
+  width: 58px;
+  height: 58px;
+  transform: translateY(-50%);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  opacity: 0.26;
+  pointer-events: none;
+  z-index: 0;
+  transition: transform 0.28s ease, opacity 0.28s ease;
+}
+
+.world.theme-gadget.public-page .link-card:hover::after,
+.world.theme-gadget .phone-preview .link-card:hover::after {
+  opacity: 0.42;
+  transform: translateY(-50%) scale(1.08) rotate(-4deg);
 }
 
 .world.theme-gadget.public-page .link-card:active {
   transform: translateY(1px) scale(0.99);
 }
 
-/* Card 1: Sky Blue #63b8f7 */
+/* Card 1: Sky Blue #63b8f7 — 4D-Pocket Arc */
 .world.theme-gadget.public-page .link-card:nth-child(4n+1),
 .world.theme-gadget.public-page .link-card.featured:nth-child(4n+1),
 .world.theme-gadget .phone-preview .link-card:nth-child(4n+1) {
-  background: linear-gradient(135deg, #74c2fa 0%, #63b8f7 55%, #4ea7ec 100%);
+  background: linear-gradient(135deg, #7bc7ff 0%, #63b8f7 55%, #4ca5eb 100%);
   border-color: #2472ba;
   color: #132840;
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+1)::after,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+1)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M8 24h48a24 24 0 0 1-48 0Z' fill='%23fffdf7' stroke='%231d5d9e' stroke-width='3'/%3E%3Cpath d='M13 28h38' stroke='%232b8be0' stroke-width='2.5' stroke-dasharray='4 3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+1):hover,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+1):hover {
+  transform: translateY(-4px) scale(1.014);
+  filter: brightness(1.03);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.72),
+    0 0 0 3px rgba(255, 253, 247, 0.85),
+    0 8px 22px rgba(43, 139, 224, 0.36);
 }
 
 .world.theme-gadget.public-page .link-card:nth-child(4n+1) .link-icon,
@@ -312,16 +410,31 @@
   color: #1a3a5c;
 }
 
-/* Card 2: Bell Gold #ffdc5c */
+/* Card 2: Bell Gold #ffdc5c — Golden Collar Bell */
 .world.theme-gadget.public-page .link-card:nth-child(4n+2),
 .world.theme-gadget .phone-preview .link-card:nth-child(4n+2) {
-  background: linear-gradient(135deg, #ffe57a 0%, #ffdc5c 55%, #f5cb38 100%);
+  background: linear-gradient(135deg, #ffe785 0%, #ffdc5c 55%, #f5cb38 100%);
   border-color: #c98f12;
   color: #3a2906;
   box-shadow:
     inset 0 2px 0 rgba(255, 255, 255, 0.65),
     0 4px 0 rgba(201, 143, 18, 0.24),
     0 8px 18px rgba(201, 143, 18, 0.14);
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+2)::after,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+2)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='20' fill='%23fff8d6' stroke='%238c5d06' stroke-width='3'/%3E%3Cpath d='M13 28h38' stroke='%238c5d06' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='39' r='4.5' fill='%238c5d06'/%3E%3Cpath d='M32 43v9' stroke='%238c5d06' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+2):hover,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+2):hover {
+  transform: translateY(-4px) scale(1.014);
+  filter: brightness(1.03);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.78),
+    0 0 0 3px rgba(255, 253, 247, 0.85),
+    0 8px 22px rgba(217, 150, 22, 0.36);
 }
 
 .world.theme-gadget.public-page .link-card:nth-child(4n+2) .link-icon,
@@ -338,16 +451,31 @@
   color: #543c0c;
 }
 
-/* Card 3: Mint Aqua #6fdcc9 */
+/* Card 3: Mint Aqua #6fdcc9 — Bamboo-Copter Silhouette */
 .world.theme-gadget.public-page .link-card:nth-child(4n+3),
 .world.theme-gadget .phone-preview .link-card:nth-child(4n+3) {
-  background: linear-gradient(135deg, #86e6d5 0%, #6fdcc9 55%, #54cbb6 100%);
+  background: linear-gradient(135deg, #8ee8d8 0%, #6fdcc9 55%, #54cbb6 100%);
   border-color: #269c87;
   color: #103630;
   box-shadow:
     inset 0 2px 0 rgba(255, 255, 255, 0.6),
     0 4px 0 rgba(38, 156, 135, 0.24),
     0 8px 18px rgba(38, 156, 135, 0.14);
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+3)::after,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+3)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='20' rx='24' ry='5' fill='%23fffdf7' stroke='%23103630' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='20' r='4.5' fill='%23ffd54f' stroke='%23103630' stroke-width='2'/%3E%3Cpath d='M32 25v24' stroke='%23103630' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M25 49h14' stroke='%23103630' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+3):hover,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+3):hover {
+  transform: translateY(-4px) scale(1.014);
+  filter: brightness(1.03);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.72),
+    0 0 0 3px rgba(255, 253, 247, 0.85),
+    0 8px 22px rgba(38, 156, 135, 0.34);
 }
 
 .world.theme-gadget.public-page .link-card:nth-child(4n+3) .link-icon,
@@ -364,16 +492,31 @@
   color: #184d45;
 }
 
-/* Card 4: Coral Pink #fb8cb1 */
+/* Card 4: Portal Pink #fb8cb1 — Pink Portal Frame Accent */
 .world.theme-gadget.public-page .link-card:nth-child(4n+4),
 .world.theme-gadget .phone-preview .link-card:nth-child(4n+4) {
-  background: linear-gradient(135deg, #ffa1c1 0%, #fb8cb1 55%, #f0739d 100%);
+  background: linear-gradient(135deg, #ffa6c4 0%, #fb8cb1 55%, #f0739d 100%);
   border-color: #c74674;
   color: #3b1121;
   box-shadow:
     inset 0 2px 0 rgba(255, 255, 255, 0.55),
     0 4px 0 rgba(199, 70, 116, 0.24),
     0 8px 18px rgba(199, 70, 116, 0.14);
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+4)::after,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+4)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='14' y='8' width='28' height='48' rx='2' fill='%23fffdf7' stroke='%23591f34' stroke-width='2.8'/%3E%3Cpath d='M20 14h16v36H20Z' fill='%23bce9ff' stroke='%23591f34' stroke-width='2'/%3E%3Cpath d='M36 14l14 4v32l-14 0Z' fill='%23f88bb0' stroke='%23591f34' stroke-width='2.4'/%3E%3Ccircle cx='47' cy='34' r='2.3' fill='%23fffdf7' stroke='%23591f34' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+
+.world.theme-gadget.public-page .link-card:nth-child(4n+4):hover,
+.world.theme-gadget .phone-preview .link-card:nth-child(4n+4):hover {
+  transform: translateY(-4px) scale(1.014);
+  filter: brightness(1.03);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.72),
+    0 0 0 3px rgba(255, 253, 247, 0.85),
+    0 8px 22px rgba(199, 70, 116, 0.34);
 }
 
 .world.theme-gadget.public-page .link-card:nth-child(4n+4) .link-icon,
@@ -409,8 +552,8 @@
 .world.theme-gadget.public-page .link-card.featured,
 .world.theme-gadget .phone-preview .link-card.featured {
   box-shadow:
-    inset 0 2px 0 rgba(255, 245, 179, 0.75),
-    0 0 0 2px #ffdc5c66,
+    inset 0 2px 0 rgba(255, 245, 179, 0.8),
+    0 0 0 2.5px #ffdc5c99,
     0 5px 0 rgba(38, 111, 184, 0.25),
     0 10px 22px rgba(38, 111, 184, 0.18);
 }
@@ -421,8 +564,8 @@
   width: fit-content;
   padding: 2px 9px;
   border-radius: 999px;
-  background: rgba(255, 253, 247, 0.92);
-  border: 1px solid rgba(29, 93, 158, 0.25);
+  background: #fffdf7eb;
+  border: 1px solid rgba(29, 93, 158, 0.28);
   color: #1d5d9e;
   font-weight: 700;
   margin-bottom: 3px;
@@ -483,11 +626,12 @@
 /* Floating Ambient Bar & Scene Caption (Public Only) */
 .world.theme-gadget.public-page .ambient-bar {
   position: fixed;
-  background: rgba(255, 253, 247, 0.96);
+  background: #fffdf7f7;
   border: 2.5px solid #2b8be0;
   box-shadow:
     inset 0 0 0 2px rgba(229, 71, 78, 0.25),
     0 8px 20px rgba(24, 78, 138, 0.22);
+  backdrop-filter: none;
   color: #2e3746;
 }
 

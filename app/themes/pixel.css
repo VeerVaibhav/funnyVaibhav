@@ -12,8 +12,8 @@
 
 .world.theme-pixel .scene-shade {
   background:
-    linear-gradient(90deg, #120e2b1a, #1b163d33 34%, #1b163d38 66%, #120e2b14),
-    linear-gradient(0deg, #120f2e66, transparent 55%);
+    linear-gradient(90deg, #120e2b0d, #1b163d1f 34%, #1b163d1f 66%, #120e2b0d),
+    linear-gradient(0deg, #120f2e40, transparent 50%);
 }
 
 /* Public page + live preview scope (keeps /admin UI completely isolated) */
@@ -69,9 +69,9 @@
 }
 
 .world.theme-pixel.public-page .round-button {
-  border-radius: 4px;
+  border-radius: 2px;
   border: 2px solid #6b64ad;
-  background: #221e42e6;
+  background: #201c40f5;
   color: #e9f6ff;
   box-shadow:
     inset 0 2px 0 #ffffff2b,
@@ -82,7 +82,7 @@
 
 .world.theme-pixel.public-page .round-button:hover {
   border-color: #5ef2ff;
-  background: #302a5ef2;
+  background: #302a5ef5;
   color: #ffffff;
   transform: translateY(-2px);
 }
@@ -92,36 +92,37 @@
   box-shadow: inset 0 2px 0 #00000044, 0 1px 0 #120e29;
 }
 
-/* Central RPG Dialog Panel */
+/* Central RPG Dialog Panel (crisp, zero blur) */
 .world.theme-pixel.public-page > .profile {
-  background: #221e42ee;
+  background: #201c40f5;
   border: 3px solid #9aa2e6;
-  border-radius: 4px;
+  border-radius: 2px;
+  backdrop-filter: none;
   box-shadow:
     inset 0 0 0 3px #130f2b,
     inset 0 0 0 5px #57528c,
     inset 0 8px 0 #ffffff12,
     0 0 0 3px #130f2b,
-    0 12px 0 #0f0c2499,
-    0 24px 48px #080617cc;
-  backdrop-filter: blur(4px);
+    0 12px 0 #0f0c24b3,
+    0 0 40px #5ef2ff26;
 }
 
 .world.theme-pixel .phone-preview {
   border-radius: 6px;
   border: 3px solid #9aa2e6;
-  background: #221e42;
+  background: #201c40;
   box-shadow:
     inset 0 0 0 3px #130f2b,
     0 10px 0 #100c24;
 }
 
 .world.theme-pixel .phone-preview .profile {
-  background: #221e42d9;
+  background: #201c40f5;
   border: 2px solid #9aa2e6;
-  border-radius: 4px;
+  border-radius: 2px;
   padding: 16px 12px;
-  box-shadow: inset 0 0 0 2px #130f2b;
+  backdrop-filter: none;
+  box-shadow: inset 0 0 0 2px #130f2b, 0 0 24px #5ef2ff22;
 }
 
 .world.theme-pixel.public-page .eyebrow,
@@ -216,7 +217,7 @@
   margin-top: 16px;
   padding: 6px 12px;
   border: 2px solid #7d74bf;
-  border-radius: 3px;
+  border-radius: 2px;
   background: #30295c;
   color: #efeaff;
   font-size: 10px;
@@ -255,29 +256,100 @@
   letter-spacing: 2px;
 }
 
-/* Beveled 8-Bit RPG Link Cards */
+/* Beveled 8-Bit RPG Item-Slot Link Cards */
+@keyframes pixelCursorPrompt {
+  0%, 100% {
+    transform: translate(0, -50%);
+  }
+  50% {
+    transform: translate(3px, -50%);
+  }
+}
+
 .world.theme-pixel.public-page .link-card,
 .world.theme-pixel .phone-preview .link-card {
-  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  padding-left: 26px;
+  border-radius: 2px;
   border: 2px solid #120e29;
   backdrop-filter: none;
   box-shadow:
     inset 0 2px 0 #ffffff4d,
     inset 0 -4px 0 #00000040,
+    inset 2px 0 0 #ffffff24,
+    inset -2px 0 0 #00000024,
     0 4px 0 #120e29;
-  transition: transform 0.12s steps(2), filter 0.15s, box-shadow 0.12s steps(2);
+  transition: transform 0.12s steps(2), filter 0.15s, box-shadow 0.12s steps(2), border-color 0.12s;
+}
+
+.world.theme-pixel .phone-preview .link-card {
+  padding-left: 20px;
+}
+
+/* Animated RPG ▶ selector prompt on hover */
+.world.theme-pixel.public-page .link-card::before,
+.world.theme-pixel .phone-preview .link-card::before {
+  content: '▶';
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Silkscreen', 'JetBrains Mono', monospace;
+  font-size: 10px;
+  line-height: 1;
+  color: #ffffff;
+  text-shadow: 1px 1px 0 #120e29;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.world.theme-pixel .phone-preview .link-card::before {
+  left: 5px;
+  font-size: 8px;
+}
+
+.world.theme-pixel.public-page .link-card:hover::before,
+.world.theme-pixel .phone-preview .link-card:hover::before {
+  opacity: 1;
+  animation: pixelCursorPrompt 0.45s steps(2) infinite;
+}
+
+/* Pixel RPG item-slot emblem watermark */
+.world.theme-pixel.public-page .link-card::after,
+.world.theme-pixel .phone-preview .link-card::after {
+  content: '';
+  position: absolute;
+  right: 46px;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  transform: translateY(-50%);
+  background-repeat: no-repeat;
+  background-size: contain;
+  image-rendering: pixelated;
+  opacity: 0.24;
+  pointer-events: none;
+  transition: opacity 0.15s steps(2), transform 0.15s steps(2);
+}
+
+.world.theme-pixel .phone-preview .link-card::after {
+  right: 34px;
+  width: 20px;
+  height: 20px;
+}
+
+.world.theme-pixel.public-page .link-card:hover::after,
+.world.theme-pixel .phone-preview .link-card:hover::after {
+  opacity: 0.5;
+  transform: translateY(-50%) scale(1.08);
 }
 
 .world.theme-pixel.public-page .link-card:hover,
 .world.theme-pixel .phone-preview .link-card:hover {
   transform: translateY(-3px);
-  filter: brightness(1.07);
-  border-color: #ffffffbb;
-  box-shadow:
-    inset 0 2px 0 #ffffff66,
-    inset 0 -4px 0 #00000045,
-    0 7px 0 #120e29,
-    0 0 18px #ffffff26;
+  filter: brightness(1.06);
+  border-color: #ffffffcc;
 }
 
 .world.theme-pixel.public-page .link-card:active,
@@ -289,49 +361,117 @@
     0 1px 0 #120e29;
 }
 
-/* 1: Arcade Blue */
+/* 1: Arcade Blue — Sword / Connect Slot */
 .world.theme-pixel.public-page .link-card:nth-child(4n+1),
 .world.theme-pixel .phone-preview .link-card:nth-child(4n+1),
 .world.theme-pixel.public-page .link-card.featured:nth-child(4n+1),
 .world.theme-pixel .phone-preview .link-card.featured:nth-child(4n+1) {
-  background: #2a8ce0;
+  background: linear-gradient(180deg, #379cf0 0%, #2a8ce0 55%, #2276c2 100%);
   color: #ffffff;
 }
 
-/* 2: Coin Gold */
+.world.theme-pixel.public-page .link-card:nth-child(4n+1)::after,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+1)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffffff' d='M9 1h2v2h-1v1H9v1H8v1H7v1H6V6h1V5h1V4h1V3H8V2h1zm-5 5h1v1H4zm-1 1h1v1H3zm2 1h1v1H5zM2 8h1v2H2zm2 1h2v1H4z'/%3E%3C/svg%3E");
+}
+
+.world.theme-pixel.public-page .link-card:nth-child(4n+1):hover,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+1):hover {
+  box-shadow:
+    inset 0 2px 0 #ffffff66,
+    inset 0 -4px 0 #00000045,
+    0 7px 0 #120e29,
+    0 0 22px #4cc3ff88;
+}
+
+/* 2: Coin Gold — Coin / Portfolio Slot */
 .world.theme-pixel.public-page .link-card:nth-child(4n+2),
 .world.theme-pixel .phone-preview .link-card:nth-child(4n+2),
 .world.theme-pixel.public-page .link-card.featured:nth-child(4n+2),
 .world.theme-pixel .phone-preview .link-card.featured:nth-child(4n+2) {
-  background: #e5b92f;
+  background: linear-gradient(180deg, #f3ca42 0%, #e5b92f 55%, #cf9e1b 100%);
   color: #221604;
 }
 
-/* 3: Magic Purple */
+.world.theme-pixel.public-page .link-card:nth-child(4n+2)::before,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+2)::before {
+  color: #221604;
+  text-shadow: 0 1px 0 #fff2ad99;
+}
+
+.world.theme-pixel.public-page .link-card:nth-child(4n+2)::after,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+2)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpath fill='%23221604' d='M4 1h4v1h1v1h1v6H9v1H8v1H4v-1H3V9H2V3h1V2h1zm1 2v6h2V3z'/%3E%3C/svg%3E");
+}
+
+.world.theme-pixel.public-page .link-card:nth-child(4n+2):hover,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+2):hover {
+  box-shadow:
+    inset 0 2px 0 #ffffff80,
+    inset 0 -4px 0 #00000040,
+    0 7px 0 #120e29,
+    0 0 22px #ffd84d80;
+}
+
+/* 3: Magic Purple — Crystal / GitHub Slot */
 .world.theme-pixel.public-page .link-card:nth-child(4n+3),
 .world.theme-pixel .phone-preview .link-card:nth-child(4n+3),
 .world.theme-pixel.public-page .link-card.featured:nth-child(4n+3),
 .world.theme-pixel .phone-preview .link-card.featured:nth-child(4n+3) {
-  background: #7e44c7;
+  background: linear-gradient(180deg, #9155de 0%, #7e44c7 55%, #6833ad 100%);
   color: #ffffff;
 }
 
-/* 4: Neon Rose */
+.world.theme-pixel.public-page .link-card:nth-child(4n+3)::after,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+3)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffffff' d='M5 1h2v1h1v2h1v4H8v2H7v1H5v-1H4V8H3V4h1V2h1zm0 3v4h2V4z'/%3E%3C/svg%3E");
+}
+
+.world.theme-pixel.public-page .link-card:nth-child(4n+3):hover,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+3):hover {
+  box-shadow:
+    inset 0 2px 0 #ffffff66,
+    inset 0 -4px 0 #00000045,
+    0 7px 0 #120e29,
+    0 0 22px #b678ff88;
+}
+
+/* 4: Neon Rose — Heart / Social Slot */
 .world.theme-pixel.public-page .link-card:nth-child(4n+4),
 .world.theme-pixel .phone-preview .link-card:nth-child(4n+4),
 .world.theme-pixel.public-page .link-card.featured:nth-child(4n+4),
 .world.theme-pixel .phone-preview .link-card.featured:nth-child(4n+4) {
-  background: #d94b7d;
+  background: linear-gradient(180deg, #ea5b8e 0%, #d94b7d 55%, #bd3868 100%);
   color: #ffffff;
+}
+
+.world.theme-pixel.public-page .link-card:nth-child(4n+4)::after,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+4)::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' shape-rendering='crispEdges'%3E%3Cpath fill='%23ffffff' d='M2 2h3v1h2V2h3v1h1v3h-1v2H9v1H7v1H5V9H3V8H2V6H1V3h1z'/%3E%3C/svg%3E");
+}
+
+.world.theme-pixel.public-page .link-card:nth-child(4n+4):hover,
+.world.theme-pixel .phone-preview .link-card:nth-child(4n+4):hover {
+  box-shadow:
+    inset 0 2px 0 #ffffff66,
+    inset 0 -4px 0 #00000045,
+    0 7px 0 #120e29,
+    0 0 22px #ff6ba688;
 }
 
 .world.theme-pixel.public-page .link-icon,
 .world.theme-pixel .phone-preview .link-icon {
-  border-radius: 4px;
-  background: #0000002e;
-  border: 2px solid #ffffff52;
+  border-radius: 2px;
+  background: #00000033;
+  border: 2px solid #ffffff66;
   color: #ffffff;
-  box-shadow: inset 0 2px 0 #0000002b;
+  box-shadow: inset 0 2px 0 #00000033, 0 2px 0 #00000033;
+  transition: transform 0.12s steps(2);
+}
+
+.world.theme-pixel.public-page .link-card:hover .link-icon,
+.world.theme-pixel .phone-preview .link-card:hover .link-icon {
+  transform: scale(1.06);
 }
 
 .world.theme-pixel.public-page .link-copy strong,
@@ -352,6 +492,8 @@
 
 .world.theme-pixel.public-page .link-arrow,
 .world.theme-pixel .phone-preview .link-arrow {
+  position: relative;
+  z-index: 1;
   color: #ffffffeb;
 }
 
@@ -359,7 +501,7 @@
 .world.theme-pixel.public-page .link-card:nth-child(4n+2) .link-icon,
 .world.theme-pixel .phone-preview .link-card:nth-child(4n+2) .link-icon {
   background: #0000001c;
-  border-color: #2c1c0340;
+  border-color: #2c1c034d;
   color: #221604;
 }
 
@@ -403,6 +545,53 @@
   border-color: #2b1d0455;
 }
 
+/* Floating Pixel Blend Elements (tf-1 .. tf-6) */
+@keyframes pixelSteppedBob {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.world.theme-pixel.public-page .theme-floater,
+.world.theme-pixel .phone-preview .theme-floater {
+  animation: pixelSteppedBob 3.2s steps(4) infinite;
+  transition: transform 0.2s steps(3), filter 0.2s steps(2);
+}
+
+.world.theme-pixel.public-page .theme-floater.tf-1,
+.world.theme-pixel.public-page .theme-floater.tf-3,
+.world.theme-pixel.public-page .theme-floater.tf-5,
+.world.theme-pixel .phone-preview .theme-floater.tf-1,
+.world.theme-pixel .phone-preview .theme-floater.tf-3,
+.world.theme-pixel .phone-preview .theme-floater.tf-5 {
+  filter: drop-shadow(3px 3px 0 #120d29) drop-shadow(0 0 10px #5ef2ff66);
+}
+
+.world.theme-pixel.public-page .theme-floater.tf-2,
+.world.theme-pixel.public-page .theme-floater.tf-4,
+.world.theme-pixel.public-page .theme-floater.tf-6,
+.world.theme-pixel .phone-preview .theme-floater.tf-2,
+.world.theme-pixel .phone-preview .theme-floater.tf-4,
+.world.theme-pixel .phone-preview .theme-floater.tf-6 {
+  animation-delay: -1.6s;
+  filter: drop-shadow(3px 3px 0 #120d29) drop-shadow(0 0 10px #ff61b666);
+}
+
+.world.theme-pixel.public-page > .profile:hover .theme-floater.tf-1,
+.world.theme-pixel.public-page > .profile:hover .theme-floater.tf-3,
+.world.theme-pixel.public-page > .profile:hover .theme-floater.tf-5 {
+  filter: drop-shadow(4px 4px 0 #120d29) drop-shadow(0 0 16px #5ef2ffaa);
+}
+
+.world.theme-pixel.public-page > .profile:hover .theme-floater.tf-2,
+.world.theme-pixel.public-page > .profile:hover .theme-floater.tf-4,
+.world.theme-pixel.public-page > .profile:hover .theme-floater.tf-6 {
+  filter: drop-shadow(4px 4px 0 #120d29) drop-shadow(0 0 16px #ff61b6aa);
+}
+
 /* Socials & Footer */
 .world.theme-pixel.public-page .socials,
 .world.theme-pixel .phone-preview .socials {
@@ -413,7 +602,7 @@
 .world.theme-pixel .phone-preview .socials a {
   padding: 8px;
   border: 2px solid #6b64ad;
-  border-radius: 4px;
+  border-radius: 2px;
   background: #2b2654;
   color: #e4e0ff;
   box-shadow:
@@ -446,12 +635,12 @@
   letter-spacing: 1.5px;
 }
 
-/* Retro Equalizer Ambient Bar */
+/* Retro Equalizer Ambient Bar (crisp, zero blur) */
 .world.theme-pixel.public-page .ambient-bar {
   border: 2px solid #5eeeff;
-  border-radius: 4px;
+  border-radius: 2px;
   padding: 10px 15px;
-  background: #191638eb;
+  background: #191638f5;
   color: #d6f4ff;
   backdrop-filter: none;
   box-shadow:
@@ -495,8 +684,8 @@
 .world.theme-pixel.public-page .scene-caption {
   padding: 10px 14px;
   border: 2px solid #7d76c4;
-  border-radius: 4px;
-  background: #1b173ae8;
+  border-radius: 2px;
+  background: #1b173af2;
   color: #f0edff;
   box-shadow:
     inset 0 2px 0 #ffffff24,

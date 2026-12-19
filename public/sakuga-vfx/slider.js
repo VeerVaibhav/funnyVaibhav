@@ -11,9 +11,11 @@ const { Spring, clamp, rnd, later, at, esc, puff, lines, shards, slash, burst, t
 class SakugaSlider extends fx.Base {
   static delegates = true;
   static formAssociated = true;
-  static observedAttributes = ['value', 'min', 'max', 'step', 'disabled', 'label', 'unit'];
+  static observedAttributes = ['value', 'min', 'max', 'step', 'disabled', 'label', 'unit', 'no-bubble'];
   static css = `
     :host { margin: 30px 0 0; }
+    :host([no-bubble]) { margin: 0; }
+    :host([no-bubble]) .val { display: none; }
     .sld { position: relative; width: var(--sk-slider-width, 230px); max-width: 100%; height: 46px; }
     .trk { position: absolute; left: 0; right: 0; top: 16px; height: 14px; border: var(--sk-bw) solid var(--sk-ink); border-radius: 7px; background: var(--sk-card); overflow: hidden; }
     .trk i { display: block; height: 100%; width: calc(var(--v, 0) * 100% + 6px); max-width: 100%; background: var(--sk-pri); }
@@ -38,7 +40,7 @@ class SakugaSlider extends fx.Base {
   }
   render() {
     const a = (n, d) => esc(this.getAttribute(n) ?? d);
-    return `<div class="sld" part="slider"><div class="trk"><i></i></div><span class="val" aria-hidden="true"></span><span class="th" part="thumb"></span>
+    return `<div class="sld" part="slider"><div class="trk"><i></i></div><span class="val" part="value" aria-hidden="true"></span><span class="th" part="thumb"></span>
       <input type="range" min="${a('min', 0)}" max="${a('max', 100)}" step="${a('step', 1)}" value="${a('value', 50)}" aria-label="${a('label', 'Slider')}"${this.disabled ? ' disabled' : ''}></div>`;
   }
   frac() { const r = this.r, lo = +r.min || 0, hi = r.max === '' ? 100 : +r.max; return hi > lo ? (+r.value - lo) / (hi - lo) : 0; }
